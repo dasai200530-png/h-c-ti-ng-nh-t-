@@ -1,0 +1,1638 @@
+1324|a! (ngạc nhiên)|g
+1325|tình yêu|p
+1327|tình thương, tình cảm|p
+1328|dấu hiệu, tín hiệu|e
+1329|kem lạnh|f
+1330|yêu|p
+1331|đối phương, người cùng làm|p
+1332|không may, tiếc là|d
+1333|bàn là, bàn ủi|h
+1334|ra ngoài, bị loại (thể thao)|e
+1335|ánh đèn, ánh sáng|h
+1336|chỗ trống|m
+1337|rõ ràng|a
+1338|bỏ cuộc, từ bỏ|v
+1339|chán, ngán|v
+1340|bắt tay|g
+1341|ác quỷ|e
+1342|(trời) sáng, hết (năm, kỳ nghỉ)|n
+1343|gửi, giao cho giữ|v
+1344|mồ hôi|b
+1345|cho, ban cho|v
+1346|khu vực quanh đây, vùng|m
+1347|trúng, đúng|v
+1348|đây đó, khắp nơi|m
+1349|xử lý, đối xử, dùng|v
+1350|buổi tụ họp|p
+1351|áp vào, đoán trúng|v
+1352|dấu vết, tàn tích|w
+1353|cái lỗ, hố|w
+1355|dầu|f
+1357|lỗi sai|s
+1358|gần như, hầu như|a
+1359|cơn bão, giông tố|w
+1360|mới, mới mẻ|a
+1361|mọi, tất cả|a
+1362|biểu hiện, diễn tả|e
+1363|làm lộ ra, hiện ra|v
+1364|sự biểu hiện|e
+1365|xuất hiện|v
+1366|cảm ơn|g
+1368|hoặc là|d
+1369|album ảnh, album nhạc|e
+1370|bọt, bong bóng|w
+1371|hợp lại, chỉnh cho khớp|v
+1372|đáng thương|a
+1373|đề án, ý tưởng|s
+1374|học thuộc lòng|s
+1375|ổn định|a
+1376|đến mức như thế|d
+1377|không ... lắm; quá mức|d
+1378|dạ dày|b
+1380|ủy viên|s
+1382|bất ngờ, ngoài dự đoán|a
+1383|lượt đi, chiều đi|m
+1385|hơi thở|b
+1386|khí thế, đà|a
+1387|sinh vật, vật sống|w
+1390|không được, hỏng|a
+1391|bác sĩ|p
+1392|ý định, ý muốn|v
+1393|ý chí|v
+1394|duy trì|v
+1395|ý thức, nhận thức|b
+1396|bất thường|a
+1398|con suối, nguồn nước|w
+1399|sớm muộn gì; cái nào|d
+1400|trước đây|n
+1401|tấm ván, tấm bảng|h
+1402|vĩ đại|a
+1403|ôm ấp (hy vọng, cảm xúc)|v
+1404|trò nghịch ngợm|e
+1405|mời cả nhà, xin phép ăn (nói trước bữa ăn)|g
+1407|cơn đau, nỗi đau|b
+1408|đến, dẫn tới|v
+1410|vị trí|m
+1411|một lúc, một thời; một giờ|n
+1412|cùng một lúc|n
+1413|chợ|m
+1415|một lúc nào đó, một ngày nào đó|n
+1416|một gia đình, cả nhà|p
+1417|một loại|a
+1418|một khoảnh khắc|n
+1419|cả đời|n
+1420|hơn nữa, càng thêm|a
+1421|rốt cuộc là, (cái quái gì) vậy|d
+1422|nhất trí, trùng khớp|a
+1423|bất cứ lúc nào|n
+1424|nói chung, phổ thông|a
+1425|một mặt, một chiều|d
+1426|mãi mãi|n
+1428|di chuyển|m
+1429|anh em họ|p
+1430|cây lúa|w
+1431|ngủ gật|b
+1432|sinh mạng, mạng sống|b
+1433|vi phạm|s
+1434|quần áo|c
+1435|phòng khách, phòng sinh hoạt|h
+1436|rồi sẽ, chẳng bao lâu nữa|n
+1437|sắp sửa, ngay bây giờ|n
+1438|không, không chịu|g
+1439|kể từ đó|n
+1440|nhờ cậy, yêu cầu|s
+1441|bực bội, sốt ruột|a
+1442|xin mời vào, chào mừng|g
+1443|y tế, chữa bệnh|b
+1444|tảng đá|w
+1445|sự chúc mừng, tiệc mừng|e
+1446|chúc mừng|e
+1447|có thể nói là|d
+1448|cái gọi là|d
+1449|mực|s
+1450|in ấn|s
+1451|ấn tượng|e
+1452|giải nghệ, về hưu|s
+1453|trích dẫn|s
+1454|rượu whisky|f
+1457|súc miệng|b
+1458|nhận lấy|v
+1459|làm chuyển động|v
+1460|con thỏ|w
+1461|con bò|w
+1462|mất, đánh mất|v
+1464|nghi ngờ|v
+1465|vũ trụ|w
+1466|bắn|v
+1467|chuyển sang, lây|v
+1468|kiện, kêu gọi|s
+1469|rên rỉ, gầm gừ|v
+1470|cướp, giành lấy|v
+1471|con ngựa|w
+1472|sự ra đời, nơi sinh|p
+1473|cây mơ, quả mơ|w
+1474|phản bội|p
+1477|bán chạy, bán được|s
+1478|tin đồn|e
+1479|vận may, vận số|a
+1480|cán, tay cầm|h
+1481|vĩnh viễn|n
+1482|vĩnh cửu|n
+1483|ảnh hưởng|v
+1484|kinh doanh, mở cửa bán hàng|s
+1485|vệ tinh|w
+1486|dinh dưỡng|f
+1487|khuôn mặt tươi cười|b
+1488|vẽ, miêu tả|e
+1489|thức ăn cho vật nuôi, mồi|w
+1490|năng lượng|w
+1491|có được, thu được|v
+1492|có được; có thể (văn viết)|v
+1493|vòng tròn; yên|n
+1494|hoãn lại|n
+1495|diễn xuất|e
+1496|viện trợ, giúp đỡ|s
+1497|động cơ|m
+1498|bài diễn thuyết|s
+1499|biểu diễn nhạc|e
+1501|tuổi già, sự già đi|p
+1502|đuổi kịp|v
+1503|vua|p
+1504|đuổi theo|v
+1505|nhà vua|p
+1506|hoàng tử|p
+1507|đáp ứng, tùy theo|v
+1508|băng qua (đường)|m
+1509|làm xong, kết thúc|v
+1510|rất nhiều, hết mình|a
+1511|che, phủ|v
+1512|áo khoác; vượt quá|c
+1513|chủ nhà cho thuê|p
+1514|ngọn đồi|w
+1515|ngoài khơi|w
+1516|phía trong cùng|m
+1517|tặng|v
+1518|xảy ra|v
+1519|còn nhỏ, non nớt|a
+1520|thu được, nộp, cất vào|v
+1521|nói chuyện phiếm; người hay nói|e
+1522|ô nhiễm|w
+1523|có lẽ|d
+1524|sợ hãi|v
+1525|đáng sợ, khủng khiếp|a
+1526|lẫn nhau, cả hai bên|p
+1527|ôn hòa, êm ả|a
+1528|người đàn ông|p
+1529|kém hơn, thua|a
+1531|quỷ, yêu tinh|e
+1532|đai lưng (kimono)|c
+1533|buổi trưa, bữa trưa|n
+1534|văn phòng|s
+1535|chết đuối, đắm chìm vào|v
+1536|mày, cậu (suồng sã)|p
+1537|chúc mừng|g
+1538|gặp (khiêm nhường)|g
+1539|kỷ niệm, hồi ức|e
+1540|chủ yếu|a
+1541|bất giác, vô tình|a
+1542|ô, ồ (ngạc nhiên)|g
+1543|sự bơi lội|e
+1544|khoảng, đại khái|a
+1545|gây ra (ảnh hưởng)|v
+1546|ở, có (khiêm nhường)|v
+1547|hạ xuống, rút (tiền)|v
+1548|cho xuống (xe), dỡ xuống|v
+1551|ơn, ân huệ|p
+1552|ấm áp (khí hậu)|w
+1553|nhiệt độ|w
+1555|bài (trong sách), phòng ban|s
+1556|xe ô tô|m
+1557|thẻ, thiếp|h
+1558|cuộc họp, hội|s
+1559|lần|n
+1560|hại, tác hại|a
+1561|hội viên|p
+1562|hội họa, bức tranh|e
+1563|nước ngoài|m
+1564|kế toán, tính tiền|s
+1565|giải quyết|s
+1566|cuộc họp, buổi gặp|s
+1567|ngoại giao|s
+1568|bắt đầu|n
+1569|giải thích, cách hiểu|s
+1570|đi ra ngoài|m
+1571|cải thiện|s
+1572|thoải mái, dễ chịu|a
+1573|hồi phục|b
+1574|nuôi (con vật)|w
+1575|thay, đổi|v
+1576|đổi, trao đổi|v
+1577|hương thơm|a
+1578|họa sĩ|p
+1579|ôm, gánh (vấn đề)|v
+1580|giá cả|n
+1581|hóa học|s
+1582|tỏa sáng, lấp lánh|w
+1583|người phụ trách|s
+1585|giới hạn, chỉ riêng|a
+1586|vẽ|e
+1587|đồ nội thất|h
+1588|học vấn|s
+1589|số tiền; khung tranh|n
+1590|sự sẵn sàng, quyết tâm|v
+1591|chắc chắn|a
+1592|học giả|p
+1593|việc học tập|s
+1594|giấu, che giấu|v
+1595|phóng to, mở rộng|v
+1596|xác nhận|s
+1597|học vấn, môn học thuật|s
+1598|trốn, bị che khuất|v
+1599|cái bóng|w
+1600|bóng râm, phía sau|w
+1601|thiếu, sứt mẻ|v
+1602|mức độ, tình trạng|a
+1603|quá khứ|n
+1604|cái giỏ, lồng|h
+1605|bao quanh, vây quanh|v
+1606|hỏa hoạn|w
+1607|cho vay, khoản cho vay|s
+1608|bánh kẹo|f
+1609|việc nhà|h
+1610|thông minh, khôn|a
+1611|ca sĩ|p
+1612|số lượng, con số|n
+1613|kiếm tiền|s
+1614|đếm|n
+1615|kiểu, mẫu, khuôn|a
+1616|vai|b
+1617|các vị (kính ngữ)|p
+1618|thanh kiếm Nhật|h
+1619|kể, nói chuyện|e
+1620|chiến thắng|e
+1621|giá trị|a
+1622|thất vọng|a
+1623|sức sống, sự nhộn nhịp|a
+1624|học kỳ|s
+1625|hoạt động|v
+1626|tận dụng, vận dụng|v
+1627|đau buồn|v
+1628|(không) nhất thiết|d
+1629|khá, tương đối|a
+1630|tiền|n
+1631|có thể, khả thi|a
+1632|cổ phiếu; gốc cây|s
+1633|đội (mũ), hứng chịu|c
+1635|chịu đựng, nhẫn nhịn|v
+1637|thần, trời|e
+1638|sấm sét|w
+1639|tóc|b
+1640|môn học|s
+1641|có lẽ, có thể là|d
+1642|thứ Ba|n
+1643|trống rỗng|a
+1644|hoa văn; vóc dáng|c
+1645|cắt, gặt|v
+1647|da, vỏ|b
+1648|da thuộc|c
+1649|tội nghiệp|a
+1650|đáng yêu|a
+1651|lon, hộp thiếc|f
+1652|trực giác|b
+1653|suy nghĩ, ý kiến|v
+1654|cảm giác|b
+1655|khán giả|p
+1656|môi trường|w
+1657|chào đón|g
+1658|tham quan, du lịch|m
+1659|quan sát|v
+1660|cảm giác, ấn tượng|a
+1661|lòng biết ơn, cảm tạ|g
+1662|bệnh nhân|b
+1663|tính tiền, thanh toán|n
+1664|tình cảm, cảm xúc|p
+1665|cảm thấy|v
+1666|khâm phục|v
+1667|sự quan tâm|v
+1668|liên quan đến|d
+1669|hoàn thành|s
+1670|hoàn toàn|a
+1671|cảm động|v
+1672|giám sát; đạo diễn, huấn luyện viên|p
+1673|quản lý|s
+1674|hoàn tất|s
+1675|sự liên quan|d
+1676|nghị sĩ|p
+1677|ký ức, trí nhớ|b
+1678|nhiệt độ không khí|w
+1679|máy móc|h
+1680|quốc hội, nghị viện|s
+1681|thời gian, kỳ hạn|n
+1682|cơ quan; động cơ|s
+1683|doanh nghiệp|s
+1684|có hiệu quả|v
+1685|tâm trạng|b
+1686|khí hậu|w
+1687|bờ (sông, biển)|w
+1688|vải; bột nhào|c
+1689|bài báo|s
+1690|kỹ sư|p
+1691|phóng viên|p
+1692|vết thương, vết xước|b
+1693|kỳ vọng|v
+1694|về nhà|h
+1695|quý giá|a
+1696|chủ tịch, chủ tọa|p
+1697|gọn gàng, đàng hoàng|a
+1698|chật; vất vả|a
+1699|nhận ra, để ý thấy|v
+1700|thích, vừa ý|v
+1701|điền vào|s
+1702|kỷ niệm|e
+1703|chức năng|h
+1704|đáng tiếc, đáng thương|a
+1705|quyên góp|s
+1706|hy vọng, nguyện vọng|v
+1707|cơ bản, nền tảng|s
+1708|quy định, luật lệ|s
+1709|cảm giác, vẻ|a
+1710|kỳ lạ|a
+1711|nghĩa vụ|s
+1712|nghi vấn, thắc mắc|s
+1713|ngược lại|a
+1714|đội trưởng|p
+1715|cắm trại|e
+1716|cũ, trước đây|n
+1717|cấp, hạng|s
+1718|quả cầu, bóng|e
+1719|kỳ nghỉ|n
+1720|nghỉ giải lao|n
+1721|đột ngột, dữ dội|a
+1722|hấp thu|v
+1723|cứu trợ, cứu hộ|s
+1724|nhanh chóng|a
+1725|đột nhiên|a
+1726|tiền lương|s
+1727|khéo tay|a
+1728|sách giáo khoa|s
+1729|thi đấu|e
+1730|phép tắc, cách cư xử|p
+1731|cung cấp|s
+1732|giáo viên|p
+1733|giáo sư|p
+1734|nhấn mạnh|e
+1735|chung, giống nhau|a
+1736|chung nhau, cùng làm|s
+1737|nỗi kinh hoàng|a
+1738|hợp tác|s
+1739|mạnh mẽ|a
+1740|cho phép, giấy phép|s
+1741|cục, đài, bưu cục|m
+1742|khổng lồ|a
+1743|ghét|v
+1744|sương mù|w
+1745|mảnh, lát|n
+1746|sắc bén; đứt, hết|v
+1747|ghi chép, kỷ lục|s
+1748|tranh luận|s
+1749|vàng|w
+1750|bạc|w
+1751|cấm hút thuốc|b
+1752|số tiền|n
+1753|két sắt|h
+1754|cấm|s
+1755|tiền bạc|n
+1756|kim loại|w
+1757|cận đại|n
+1758|căng thẳng, hồi hộp|b
+1759|cơ bắp|b
+1760|tài chính|s
+1761|thứ Sáu|n
+1762|cụm từ, câu thơ|s
+1763|ăn (thô)|f
+1764|ngẫu nhiên, tình cờ|a
+1765|hôi, có mùi|a
+1766|dây xích|h
+1767|thối, hỏng|f
+1768|thói quen, tật|b
+1769|ống|h
+1770|cụ thể|a
+1772|chiều đi xuống, chuyến rời thủ đô|m
+1773|đau đớn|b
+1774|ngủ say|b
+1775|phân biệt|s
+1776|tổ, nhóm, lớp|s
+1777|hiệp hội, công đoàn|s
+1778|lắp ráp, bắt chéo, hợp tác|v
+1780|khoảng; cấp bậc|n
+1781|cuộc sống|h
+1782|nhạc cổ điển|e
+1783|sinh sống|h
+1784|cốc thủy tinh|f
+1785|sân vận động, sân bãi|e
+1786|kem|f
+1787|lặp lại|v
+1788|Giáng sinh|e
+1789|phát điên, bị sai lệch|v
+1790|nhóm|p
+1791|khổ sở, khó chịu|a
+1792|đau khổ, vất vả vì|v
+1793|cuối năm; hoàng hôn|n
+1794|vất vả, gian khổ|a
+1795|thêm vào|v
+1796|chi tiết, am hiểu|a
+1797|tham gia, được thêm vào|v
+1798|cách đọc kun|s
+1799|quân đội|s
+1800|quân đội, đội quân|s
+1801|huấn luyện|s
+1803|tổng cộng; kế hoạch|n
+1804|sự kính trọng|p
+1805|điều hành kinh doanh|s
+1806|tình hình kinh tế|s
+1807|khuynh hướng|a
+1808|cảnh cáo|s
+1809|tính toán|n
+1810|thông báo, bảng tin|s
+1811|thanh tra, cảnh sát điều tra|p
+1812|nghệ thuật|e
+1813|hợp đồng|s
+1814|đi qua, quá cảnh|m
+1815|hộp, vỏ; trường hợp|h
+1816|trò chơi|e
+1817|kịch|e
+1818|nhà hát|e
+1819|trang điểm|c
+1820|keo kiệt|a
+1821|kết quả|s
+1822|khuyết tật, lỗi sản phẩm|a
+1823|cuối cùng thì, rốt cuộc|d
+1824|quyết tâm|v
+1825|vắng mặt|s
+1826|quyết định|s
+1827|khuyết điểm|a
+1828|thứ Hai|n
+1829|kết luận|s
+1830|khói|w
+1831|vé, phiếu|m
+1832|tỉnh|m
+1833|căn (đếm nhà)|n
+1834|quan điểm|s
+1835|giới hạn|a
+1836|tiền mặt|n
+1837|ngôn ngữ|s
+1838|sức khỏe, khỏe mạnh|b
+1839|kiểm tra, xét nghiệm|b
+1840|hiện tại|n
+1841|hiện thực|a
+1842|hiện tượng|w
+1843|hiện trạng|a
+1844|xây dựng|s
+1845|hiện đại, thời nay|n
+1846|kiến trúc, xây dựng|s
+1847|ước đoán, phương hướng|a
+1848|xem xét, cân nhắc|s
+1849|hiện trường|m
+1850|hiến pháp|s
+1851|quyền lợi|s
+1852|sau|n
+1853|từ ngữ, tiếng|s
+1854|tình yêu đôi lứa|p
+1855|đậm, đặc|a
+1856|người yêu|p
+1857|may mắn|a
+1858|bài nói chuyện, diễn giảng|s
+1859|hiệu quả|a
+1860|tiền xu|n
+1861|đắt tiền|a
+1862|sang trọng|a
+1863|đỗ, đạt|s
+1864|trao đổi, thay thế|v
+1865|hàng không|m
+1866|quang cảnh|w
+1867|tổng cộng|n
+1868|tấn công|s
+1869|cống hiến|s
+1870|quảng cáo|s
+1871|giao thiệp, hẹn hò|p
+1872|cái sau, người sau|d
+1873|xưởng, nhà máy nhỏ|s
+1874|cấu thành, bố cục|s
+1875|tốc độ cao|m
+1876|hành động|v
+1877|cướp|s
+1878|hạnh phúc|a
+1879|công bằng|a
+1880|ứng cử viên, phương án|s
+1881|cân nhắc, tính đến|v
+1882|vượt qua|m
+1883|huấn luyện viên|p
+1884|dây điện; mã; hợp âm|h
+1885|băng, đá lạnh|w
+1886|đóng băng|w
+1887|đích, bàn thắng|e
+1888|hiểu lầm|p
+1889|việc học ngoại ngữ|s
+1890|hô hấp|b
+1891|quê hương|m
+1892|cực kỳ, rất|a
+1893|quốc ngữ, môn tiếng Nhật|s
+1894|bảng đen|s
+1895|khắc phục, vượt qua|v
+1896|người dân, quốc dân|p
+1897|ngũ cốc|f
+1898|hông, eo lưng|b
+1899|cá nhân|p
+1900|vượt qua, sang (nhà mới)|m
+1901|quốc gia, nhà nước|s
+1902|quốc hội|s
+1903|biên giới|m
+1904|gãy xương|b
+1905|bưu kiện nhỏ|m
+1907|khác nhau|a
+1908|tục ngữ|s
+1909|từ chối|v
+1910|bột|f
+1911|sở thích, gu|a
+1912|thích, ưa|v
+1913|lúa mì|f
+1914|xin lỗi|g
+1915|túp lều, chuồng|h
+1916|những cái này|d
+1917|khoảng, dạo|n
+1918|giết|v
+1919|ngã, té|v
+1920|lần này|n
+1921|từ nay về sau|n
+1922|đông đúc, tắc nghẽn|m
+1923|như thế này, đến mức này|d
+1924|khó khăn|a
+1925|ngày nay|n
+1926|xin chào (ban ngày)|g
+1927|đính hôn|p
+1928|hỗn loạn|a
+1929|sự chênh lệch|n
+1930|dịch vụ, khuyến mãi|s
+1931|khi, dịp|n
+1932|tuyệt nhất, cao nhất|a
+1933|tài sản|s
+1934|cuối cùng|n
+1935|đang giữa lúc|n
+1936|tệ nhất, thấp nhất|a
+1937|tài năng|p
+1938|phiên tòa, xét xử|s
+1939|nguyên liệu|f
+1940|may mắn, may thay|a
+1941|chữ ký, dấu hiệu|e
+1942|ranh giới|m
+1943|chống lại, làm trái|v
+1944|thời kỳ rộ nhất, đỉnh điểm|n
+1945|công việc, thao tác|s
+1946|(ngày, năm) trước|n
+1947|tác phẩm|e
+1948|cây trồng, nông sản|w
+1949|hoa anh đào|w
+1950|rượu|f
+1951|hét, kêu|v
+1952|tránh|v
+1953|nâng đỡ, hỗ trợ|v
+1954|chỉ vào|v
+1955|chỗ ngồi|m
+1956|rủ, mời|p
+1957|tờ tiền giấy, thẻ|n
+1958|nhà văn|p
+1959|sáng tác nhạc|e
+1960|qua loa, khoảng chừng|a
+1961|thanh thoát; hoàn toàn (không)|a
+1962|nào, thế thì|d
+1963|sa mạc|w
+1964|phân biệt đối xử|p
+1965|phép lịch sự|p
+1966|đa dạng, nhiều loại|a
+1967|đánh thức, làm tỉnh|b
+1968|tỉnh giấc|b
+1969|trái phải; chi phối|m
+1970|cái đĩa|f
+1971|hơn nữa|d
+1972|rời đi, qua đi|m
+1973|con khỉ|w
+1974|sự ồn ào, náo động|e
+1975|tham gia|e
+1976|sự tham khảo|s
+1977|tán thành|s
+1978|ôxy|w
+1979|ông, bà (sau họ, văn viết)|p
+1980|bài thơ|e
+1981|hạnh phúc|a
+1982|quần jean|c
+1983|máy bay phản lực|m
+1984|trực tiếp|a
+1985|hơn nữa lại, mà còn|d
+1987|nghi lễ; công thức|e
+1989|thời kỳ|n
+1990|chi trả, cấp phát|s
+1991|liên tục, tha thiết|a
+1992|kích thích|b
+1993|tài nguyên|w
+1994|vụ việc, vụ án|s
+1995|thời khắc, giờ giấc|n
+1996|tự sát|b
+1997|sự thật|d
+1998|chi tiêu, khoản chi|n
+1999|sự tình, hoàn cảnh|d
+2000|nhà thơ|p
+2001|chính bản thân|p
+2002|chìm, lặn; buồn|w
+2003|tự nhiên, thiên nhiên|w
+2004|tư tưởng|s
+2005|lưỡi|b
+2006|tùy vào; ngay khi|d
+2007|tình thế|d
+2008|tuân theo, đi theo|v
+2009|do đó, vì vậy|d
+2010|thân thiết|p
+2011|chất lượng|a
+2012|thất nghiệp|s
+2013|thí nghiệm|s
+2014|thực hiện, thành hiện thực|v
+2015|thực hành, tiến hành|v
+2016|thực tế|a
+2017|thực thi, tiến hành|s
+2018|im, chăm chú|a
+2019|thật sự, quả là|a
+2020|thật ra là|d
+2021|thất vọng|a
+2022|chi nhánh|s
+2023|chỉ đạo, hướng dẫn|s
+2024|tự động|h
+2025|món hàng|h
+2026|thống trị, chi phối|s
+2027|vở kịch, sự đóng kịch|e
+2028|thường xuyên, nhiều lần|n
+2029|bãi cỏ|w
+2030|khoản thanh toán|n
+2031|chi trả|n
+2032|tử vong|b
+2033|vốn, tư bản|s
+2034|sự kết thúc|n
+2035|chị em gái|p
+2036|cất đi; làm xong mất|v
+2037|chết rồi! hỏng rồi!|g
+2038|khoe khoang, tự hào|p
+2039|công việc văn phòng|s
+2040|cho thấy, chỉ ra|v
+2041|chiếm|v
+2043|sương giá|w
+2044|nợ, tiền vay|n
+2045|nói chuyện, tán gẫu|e
+2047|tuần|n
+2048|tiểu bang, châu|m
+2049|súng|h
+2050|xung quanh|m
+2051|thu hoạch|w
+2052|tuần lễ|n
+2053|tôn giáo|e
+2054|coi trọng|v
+2055|xin được việc, đi làm|s
+2056|nước ép|f
+2057|chỉnh sửa|s
+2058|tắc đường|m
+2059|trọng đại, nghiêm trọng|a
+2060|nhà ở|h
+2061|tập thể, nhóm|p
+2062|tập trung|v
+2063|thu nhập|n
+2064|cư dân|p
+2065|quan trọng|a
+2066|sửa chữa|h
+2067|chủ nghĩa|s
+2068|trọ lại, lưu trú|m
+2069|phẫu thuật|b
+2070|thủ tướng|p
+2071|phương tiện, cách thức|s
+2072|chủ trương, khăng khăng|s
+2073|xuất thân, quê|p
+2074|xuất bản|s
+2075|thủ đô|m
+2076|nội trợ|p
+2077|chủ yếu, chính|a
+2078|nhu cầu|s
+2079|chủng loại|a
+2080|thứ tự, lượt|n
+2081|khoảnh khắc|n
+2082|thuận lợi, suôn sẻ|a
+2083|thứ tự, phiên|n
+2084|sử dụng|v
+2086|chương (sách)|s
+2087|giải thưởng|e
+2089|trở ngại; khuyết tật|a
+2090|học bổng|s
+2091|hành khách|m
+2092|lên Tokyo|m
+2093|tình huống, tình hình|d
+2094|điều kiện|s
+2095|giữa trưa, 12 giờ trưa|n
+2096|thật thà, thẳng thắn|p
+2097|lẽ thường, kiến thức chung|s
+2098|thiếu nữ, cô bé|p
+2099|một chút|n
+2100|triệu chứng|b
+2101|phát sinh|v
+2102|trạng thái|a
+2103|tiến bộ, giỏi lên|s
+2104|lời nói đùa|e
+2105|hạng tốt|a
+2106|va chạm, xung đột|m
+2107|thương nhân|p
+2108|chấp thuận|s
+2109|thiếu niên, cậu bé|p
+2110|buôn bán|s
+2111|tiêu dùng, tiêu thụ|n
+2112|hàng hóa|s
+2113|cứu hỏa|s
+2114|thông tin|s
+2115|chứng minh|s
+2116|nữ hoàng|p
+2117|việc làm, nghề|s
+2118|nghề nghiệp|s
+2119|bàn ăn|f
+2120|thực phẩm|f
+2121|thực vật, cây cối|w
+2122|đồ ăn|f
+2123|cảm giác thèm ăn|f
+2124|nguyên liệu thức ăn|f
+2125|lương thực|f
+2126|phòng đọc sách|h
+2127|nữ giới, bé gái|p
+2128|trợ lý|p
+2129|dần dần|n
+2130|ký tên|s
+2131|sách vở|s
+2132|nữ diễn viên|p
+2133|xử lý|s
+2134|giấy tờ|s
+2135|tin báo, thông báo|e
+2136|mông|b
+2137|dấu, ký hiệu|e
+2138|lâu đài|m
+2139|học lên cao|s
+2140|thần kinh|b
+2141|nghiêm túc|a
+2142|tín ngưỡng|e
+2143|đèn giao thông, tín hiệu|m
+2144|nhân tạo|a
+2145|nghiêm trọng|a
+2146|khám bệnh|b
+2147|chủng tộc|p
+2148|tin tưởng|v
+2149|cuộc đời|p
+2150|họ hàng|p
+2151|tươi|f
+2152|trái tim|b
+2153|thân thể|b
+2154|chiều cao|b
+2155|thận trọng|a
+2156|trọng tài, phán xét|e
+2157|nhân vật, con người|p
+2158|tiến bộ|s
+2159|bạn thân|p
+2160|sự tin dùng, tín nhiệm|p
+2161|tin cậy|p
+2162|tâm lý|b
+2163|nhân loại|p
+2164|tổ (chim, ong)|w
+2165|hình vẽ, sơ đồ|s
+2166|tiêu chuẩn, trình độ|s
+2167|giới thiệu, tiến cử|s
+2168|công tắc|h
+2170|giấc ngủ|b
+2171|số, vài|n
+2172|chữ số|n
+2173|súp|f
+2174|cuối (tháng, năm)|n
+2175|hình dáng, bóng dáng|b
+2176|trượt tuyết|e
+2177|cứu giúp|v
+2178|xuất sắc, vượt trội|a
+2179|trượt băng|e
+2181|một chút cũng (không)|n
+2182|trải qua, sống|n
+2183|gân, đường nét; cốt truyện|b
+2184|xúc tiến, đẩy tới|v
+2185|khuyên, mời|e
+2186|ngôi sao|e
+2187|phong cách, dáng|c
+2188|giá đỡ; khán đài|h
+2189|đau đầu|b
+2190|suốt, mãi; hơn hẳn|a
+2191|tuyệt vời, đẹp|a
+2192|đã, rồi|n
+2193|tức là|d
+2195|bài phát biểu|s
+2196|tất cả|n
+2197|làm cho xong|v
+2198|góc|m
+2199|xin lỗi, làm ơn cho hỏi|g
+2200|sắc, nhạy bén|a
+2202|đúng, chính|a
+2203|sự sống|b
+2204|giới tính, tính chất|p
+2205|tại, do (nguyên nhân xấu)|d
+2206|thuế|n
+2207|tính cách|p
+2208|chính xác|a
+2209|thế kỷ|n
+2210|yêu cầu thanh toán|n
+2211|tiền thuế|n
+2212|sạch sẽ|a
+2213|hạn chế|s
+2214|thành công|s
+2215|chính thức|a
+2216|tinh thần|b
+2217|người trưởng thành|p
+2218|tối đa cũng chỉ, cố hết mức|a
+2219|thành tích, điểm số|s
+2220|chế tạo|s
+2221|xa xỉ|a
+2222|trưởng thành, tăng trưởng|v
+2223|chế độ|s
+2224|thanh niên|p
+2225|sản phẩm|s
+2226|chính phủ|s
+2227|sinh vật; môn sinh học|w
+2228|sinh mệnh|b
+2229|sắp xếp gọn|h
+2230|cơn ho|b
+2231|than đá|w
+2232|trách nhiệm|s
+2233|dầu mỏ, dầu hỏa|w
+2234|thế gian, thiên hạ|p
+2235|thuyết, giả thuyết|s
+2236|tích cực, chủ động|a
+2237|thiết kế|s
+2238|tuyệt đối|a
+2239|bộ; cài đặt|h
+2240|thiết bị, trang bị|h
+2241|tuyệt chủng|w
+2242|tiết kiệm|n
+2244|trách móc, đổ lỗi|p
+2245|điều thiện|a
+2246|toàn bộ|n
+2247|toàn thể mọi người|p
+2248|chuyên ngành|s
+2249|toàn quốc|m
+2250|hôm trước|n
+2251|cái trước, người trước|d
+2252|vận động viên|p
+2253|tiến lên|m
+2254|trung tâm|m
+2255|toàn thể|n
+2256|lựa chọn|v
+2258|con voi|w
+2259|tiếng ồn|w
+2260|tăng lên|n
+2261|thao tác, vận hành|h
+2262|tưởng tượng|v
+2263|thừa kế|p
+2264|thiết bị, máy|h
+2265|tương đương; khá là|a
+2266|tốc độ|m
+2267|đáy|m
+2268|vì thế, bèn|d
+2269|tổ chức|s
+2270|rót, đổ vào|f
+2271|lớn lên|p
+2272|giống hệt; toàn bộ|a
+2273|nhẹ nhàng, khẽ|a
+2274|tay áo|c
+2275|chuẩn bị cho, trang bị|v
+2276|chẳng bao lâu nữa|n
+2277|cứ để nguyên như thế|a
+2278|ghế sofa|h
+2279|sơ sài, thô|a
+2280|mỗi, từng cái|n
+2281|dù vậy|d
+2282|còn nữa, thêm nữa|d
+2283|hay là|d
+2284|lỗ, thiệt|n
+2285|thiệt hại|n
+2286|tôn kính|p
+2287|tồn tại|v
+2288|tôn trọng|p
+2289|ruộng lúa|w
+2290|khác, cái khác|d
+2291|đối với, đấu với|d
+2293|cái bệ; chiếc (máy, xe)|h
+2294|đề tài, tựa đề|s
+2295|thể dục|e
+2296|thân nhiệt|b
+2297|đại hội, giải đấu|e
+2298|khí quyển|w
+2299|tiền hàng|n
+2300|buồn chán|a
+2301|lưu lại, ở lại|m
+2302|đại sứ|p
+2303|đáng kể, ghê gớm|a
+2304|đối tượng|d
+2305|bộ trưởng|p
+2306|đối với|d
+2307|đại chiến|s
+2308|thái độ|p
+2309|tổng thống|p
+2310|phần lớn|n
+2311|đại diện|s
+2312|đại bộ phận|n
+2313|máy đánh chữ|h
+2314|bắt giữ|s
+2315|kim cương; biểu đồ giờ tàu|m
+2316|mặt trời|w
+2317|bằng phẳng|a
+2318|người thay mặt, đại lý|s
+2319|lục địa|w
+2320|làm đổ, đánh bại|v
+2321|khăn tắm, khăn mặt|h
+2322|tuy nhiên|d
+2323|lẫn nhau|p
+2324|báu vật|h
+2325|nhà|h
+2326|nhưng mà|d
+2327|kiểm tra lại cho chắc|v
+2328|ít nhiều|n
+2329|giúp, cứu|v
+2330|miễn phí; chỉ|n
+2332|trận chiến|s
+2333|chiến đấu|v
+2334|gõ, đánh, vỗ|v
+2335|ngay lập tức|n
+2336|đứng dậy|v
+2337|lập trường, vị trí|s
+2338|(thời gian) trôi qua|n
+2339|đạt tới|v
+2340|chỉ vỏn vẹn|n
+2341|bởi vì; ngay cả|d
+2342|đầy đủ, dư dả|a
+2343|dù cho; ví dụ|d
+2344|thung lũng|w
+2345|người dưng, người khác|p
+2346|hạt giống|w
+2347|bó|n
+2349|chuyến đi|m
+2350|nhiều lần|n
+2351|viên, hòn, đồng xu|e
+2352|quả bóng, bóng đèn|e
+2353|viên đạn|h
+2355|tình cờ|a
+2356|không chịu nổi|a
+2357|im lặng|v
+2359|sự thử|v
+2360|thử|v
+2361|tin tức, thư từ|e
+2362|dựa vào, trông cậy|p
+2363|bậc, nấc|n
+2364|đơn vị; tín chỉ|s
+2365|từ vựng|s
+2366|nam giới, bé trai|p
+2367|đơn giản|a
+2368|sự ra đời|p
+2369|nhảy, khiêu vũ|e
+2370|đoàn thể|p
+2371|phụ trách|s
+2372|đơn thuần là|a
+2373|chỉ đơn giản là|a
+2374|đất, nơi|w
+2375|địa vị|s
+2376|khu vực|m
+2377|phô mai|f
+2378|đội|e
+2379|trí khôn|b
+2380|dưới lòng đất, tầng hầm|m
+2381|sự khác nhau|a
+2382|chắc chắn là|d
+2383|dạo gần đây|n
+2384|trái đất|w
+2385|quận, khu|m
+2386|đến muộn|s
+2387|tỉnh trưởng|p
+2388|kiến thức|s
+2389|người cha|p
+2390|trí năng, trí thông minh|b
+2391|đường chân trời|w
+2392|địa phương, vùng|m
+2393|trà|f
+2394|cơ hội|a
+2395|đàng hoàng, cẩn thận|a
+2396|ở giữa, trung bình|a
+2397|chú thích|s
+2398|trung ương, chính giữa|m
+2399|trường cấp hai|s
+2400|đồ cũ, đã qua sử dụng|h
+2401|hủy, dừng|v
+2402|đỗ xe|m
+2403|bữa trưa|f
+2404|trung tâm, trọng tâm|m
+2405|sự chú ý|v
+2406|đặt hàng, gọi món|f
+2407|dài hạn|n
+2408|điều tra, khảo sát|s
+2409|tình trạng, phong độ|b
+2410|đỉnh, chóp|w
+2411|cho tôi (thân mật)|g
+2412|tiền tiết kiệm|n
+2413|trực tiếp|a
+2414|tác giả|p
+2415|cuối cùng cũng|n
+2416|đi qua, thông qua|m
+2417|đi học|s
+2418|qua lại, lưu thông|m
+2419|thông tới, hiểu được nhau|v
+2420|truyền thông, liên lạc|e
+2421|bị bắt|v
+2422|nắm lấy|v
+2423|sự mệt mỏi|b
+2424|sự giao du, quan hệ|p
+2425|lần lượt, liên tiếp|n
+2426|nhậm chức, vào (vị trí)|s
+2427|rót|f
+2428|đất|w
+2429|phần tiếp theo|n
+2430|gói, bọc|h
+2431|công việc làm thuê|s
+2432|nhiệm vụ|s
+2433|nối, nắm (tay)|v
+2434|luôn luôn|n
+2435|đôi cánh|w
+2436|nói tóm lại, tức là|d
+2437|tội|s
+2438|nhồi, nhét, đóng gói|v
+2439|chất đống, tích lại|w
+2440|mùa mưa|w
+2441|đau khổ, cay đắng|a
+2443|người đi cùng|p
+2445|cuộc gặp gỡ|p
+2446|gặp gỡ tình cờ|p
+2447|đề xuất|s
+2448|định kỳ|n
+2449|sự chống cự; điện trở|s
+2450|nộp|s
+2451|mức độ|a
+2452|trạm dừng xe|m
+2453|hẹn hò|p
+2454|kẻ địch|p
+2455|sự việc xảy ra|d
+2456|thích hợp|a
+2457|thích đáng, phù hợp|a
+2458|vừa phải|a
+2459|áp dụng|s
+2461|nếu được|g
+2462|ảo thuật|e
+2463|vì thế|d
+2464|sắt|w
+2465|triết học|s
+2466|sự giúp đỡ, người giúp|p
+2467|triệt để|a
+2468|đường sắt|m
+2469|thức trắng đêm|b
+2470|công sức, thời gian bỏ ra|s
+2471|biểu tình|s
+2472|điển hình|a
+2473|thời tiết|w
+2474|điện tử|h
+2475|lều|e
+2476|truyền thống|e
+2477|thiên nhiên, tự nhiên|w
+2478|lần, độ|n
+2479|câu hỏi|s
+2480|đảng|s
+2481|tháp|m
+2483|bài thi, tờ bài làm|s
+2484|giống nhau, đồng nhất|a
+2485|xin hãy, mong sao|g
+2486|lúc bấy giờ|n
+2487|động từ|s
+2488|đồng thời|n
+2489|bằng mọi giá, nhất định|a
+2490|đến nơi|m
+2491|đạo đức|p
+2492|bỏ phiếu|s
+2493|giống như, tương tự|a
+2494|đồng nghiệp|p
+2495|đường sá|m
+2496|cho qua, thông qua|m
+2497|con đường; đúng như|m
+2498|đi quá, vượt qua|m
+2499|thành phố, đô thị|m
+2500|khi, lúc|n
+2501|giải, tháo|v
+2502|chất độc|b
+2503|giỏi, đắc ý|a
+2504|việc đọc sách|e
+2505|độc thân|p
+2506|đặc trưng|a
+2507|độc đáo|a
+2508|độc lập|a
+2509|được giải ra, tuột|v
+2510|ở đâu đó|m
+2511|thế nhưng|d
+2512|nhân tiện|d
+2513|leo núi|e
+2514|đô thị|m
+2515|năm tháng|n
+2516|sách|s
+2517|người già|p
+2518|đóng, khép|v
+2519|ngay khi, vừa mới|n
+2520|mảnh đất|w
+2521|đột nhiên|a
+2522|đứng đầu, đỉnh|a
+2523|đến nơi, với tới|v
+2524|dù sao thì|d
+2525|làm bay, bỏ qua|v
+2526|lao ra, nhảy ra|v
+2527|gắn chặt, giữ lại|v
+2528|bạn bè|p
+2529|cùng với|d
+2530|thứ Bảy|n
+2531|con hổ|w
+2532|lái xe đi chơi|m
+2533|xe tải|m
+2534|phim truyền hình|e
+2535|bài tây|e
+2536|nhặt lên, tước, đề cập|v
+2537|nỗ lực|v
+2538|váy đầm|c
+2539|rơi ra, lấy được|v
+2540|bùn|w
+2542|không có đâu ạ, vớ vẩn|g
+2543|như thế nào, loại gì|d
+2544|dù ... đến đâu|d
+2545|đường hầm|m
+2546|tên|p
+2547|nội dung|s
+2549|quan hệ, tình cảm giữa hai người|p
+2550|làm chảy, xả|w
+2552|giữa chừng, một nửa|n
+2553|bạn bè, đồng bọn|p
+2554|cảnh nhìn ra|w
+2555|ngắm nhìn|v
+2556|dòng chảy|w
+2557|chảy, trôi|w
+2558|không có|a
+2559|vì|d
+2560|bí ẩn, câu đố|e
+2561|đồng ý, bị thuyết phục|v
+2562|vân vân|d
+2563|cái gì đó|d
+2564|không gì cả|d
+2565|cái nồi|f
+2566|sống, tươi|f
+2567|lười biếng|v
+2568|sóng|w
+2569|nước mắt|b
+2570|băn khoăn, phiền muộn|v
+2573|sợi dây thừng|h
+2574|tại sao|d
+2575|bất cứ cái gì|d
+2576|bằng cách nào đó|a
+2577|hợp với|c
+2579|kém, không thích|a
+2580|nắm, cầm|v
+2582|thường ngày|n
+2583|Chủ nhật|n
+2584|ánh nắng|w
+2585|ban ngày|n
+2586|mỉm cười|b
+2587|Nhật Bản|m
+2588|Nhật Bản (trang trọng)|m
+2589|vào cửa, vào hội trường|m
+2590|được yêu thích|e
+2591|con người|p
+2592|rút ra, bỏ bớt|v
+2593|rụng, lọt, thoát ra|v
+2594|vải|c
+2596|giá|n
+2597|rễ|w
+2598|điều ước, lời nhờ|g
+2599|cầu mong, nhờ|v
+2600|con chuột|w
+2603|nhiệt đới|w
+2604|say mê|v
+2605|trong năm, khoảng thời gian năm|n
+2606|năm tháng|n
+2607|quanh năm|n
+2608|niên đại, thập niên|n
+2609|tuổi tác|n
+2610|cánh đồng|w
+2611|năng lực; kịch Noh|e
+2612|nhà nông|s
+2613|nông nghiệp|s
+2614|nông dân|p
+2615|năng lực|s
+2617|mái hiên|h
+2618|để lại, chừa lại|v
+2619|phần còn lại|n
+2620|đặt lên, cho lên xe|v
+2621|loại bỏ, trừ ra|v
+2622|ước muốn, triển vọng|v
+2623|mong muốn|v
+2625|gõ cửa|h
+2626|kéo dài, vươn ra|v
+2627|dài ra, phát triển|v
+2628|trình bày, nêu ra|e
+2629|mọc lên (mặt trời), lên cao|w
+2630|thong thả|a
+2631|nơi, chỗ|m
+2633|phần trăm|n
+2634|tro|w
+2635|mùa mưa (âm On)|w
+2636|đàn violin|e
+2637|đi bộ đường dài|e
+2638|giao hàng|s
+2639|ống; tẩu thuốc|h
+2640|diễn viên|p
+2641|phi công|p
+2642|mộ|m
+2643|ngu ngốc|a
+2644|tiến sĩ|p
+2645|đo, tính|n
+2646|nôn, nhổ ra; thở ra|b
+2647|vỗ tay|e
+2648|khổng lồ (số lượng)|n
+2649|nổ, bùng nổ|w
+2650|viện bảo tàng|m
+2651|mãnh liệt, dữ dội|a
+2652|cái kéo|h
+2653|phá sản|s
+2654|mép, đầu mút|m
+2655|sự bắt đầu|n
+2656|chuyền bóng; đỗ; thẻ|e
+2657|tháo ra, rời (chỗ)|v
+2658|hộ chiếu|m
+2659|lá cờ|e
+2660|da|b
+2661|trần truồng|b
+2662|ruộng cạn, nương|w
+2664|sự làm việc, tác dụng|s
+2665|túi xách|c
+2666|phát hiện|v
+2667|phát hành|s
+2668|xe khởi hành|m
+2669|phạt|s
+2670|phát triển|v
+2671|bất ngờ gặp|a
+2672|sự phát triển|s
+2673|công bố, thuyết trình|s
+2674|phát minh|s
+2675|bàn bạc|e
+2676|tách ra, để xa|v
+2677|thả ra|v
+2678|rời xa, cách xa|m
+2679|lông vũ, cánh|w
+2680|bề rộng|a
+2681|người mẹ|p
+2682|lược bỏ|v
+2683|cảnh, tình huống|e
+2684|bụng|b
+2685|cánh đồng, thảo nguyên|w
+2686|cây kim|h
+2687|căng ra, dán|v
+2690|phạm vi|s
+2691|phản kháng|s
+2692|tội phạm|s
+2693|đẹp trai|a
+2694|phán đoán|v
+2695|thủ phạm|p
+2696|bán hàng|s
+2697|ánh đèn|h
+2698|bia|f
+2699|thiệt hại, bị hại|s
+2700|so sánh|s
+2701|(xe) cán qua|m
+2702|dã ngoại|e
+2703|bi kịch|e
+2704|bay, phi hành|m
+2705|đầu gối|b
+2706|khẩn cấp, bất thường|a
+2707|người đẹp|p
+2708|trán|b
+2709|ngày tháng (ghi trên giấy)|n
+2710|liều mạng, hết sức|a
+2711|vừa khít, đúng y|a
+2712|kéo, lôi|v
+2713|phủ định|s
+2714|video|e
+2715|một lời|e
+2716|đám đông|m
+2717|bằng nhau|n
+2718|một mình|p
+2719|từng người một|p
+2720|phê phán|s
+2721|phê bình, nhận xét|s
+2722|bí mật|e
+2723|tinh tế, khó nói|a
+2724|sợi dây|h
+2725|chi phí|n
+2726|bảng, biểu|s
+2727|giây|n
+2728|đánh giá|s
+2729|sự diễn đạt|e
+2730|nét mặt|b
+2731|bình đẳng|p
+2732|tiếng tăm|e
+2733|bề mặt|m
+2734|lan rộng|v
+2735|phẩm cách; món|a
+2736|chai, lọ|f
+2737|chuyến (bay); bưu phẩm|m
+2738|cái ghim|h
+2739|bất, không (tiền tố)|d
+2743|bất an, lo lắng|a
+2744|phong cảnh|w
+2745|vợ chồng|p
+2746|cây sáo, còi|e
+2747|không được, không đạt|a
+2748|vũ khí|h
+2749|trang phục|c
+2750|bao gồm, chứa|v
+2751|cái túi|h
+2752|bất hạnh|a
+2753|đốt, khớp; giai điệu|b
+2754|bình an vô sự|a
+2755|kỳ lạ, bí ẩn|a
+2756|không tự do, bất tiện|a
+2757|phu nhân|p
+2758|phụ nữ|p
+2759|gian lận, bất chính|s
+2760|phòng ngừa, ngăn chặn|v
+2761|thiếu hụt|n
+2762|sân khấu|e
+2763|cặp sinh đôi|p
+2764|lại một lần nữa|n
+2765|thường ngày, bình thường|n
+2768|vật giá|n
+2769|vật chất|w
+2770|vật lý|s
+2771|bút lông|s
+2772|chợt, bỗng dưng|a
+2773|con tàu, thuyền|m
+2774|bộ phận, phần|n
+2775|sự bất bình|p
+2776|bất mãn|a
+2777|dấu cộng, có lợi|n
+2778|kế hoạch|s
+2779|bất lợi|a
+2780|vẫy, lắc|v
+2781|run rẩy|b
+2782|phanh|m
+2783|chạm vào|v
+2784|chuyên nghiệp|p
+2785|phần|n
+2786|câu văn|s
+2787|bầu không khí|a
+2788|phân tích|s
+2789|văn minh|s
+2790|lĩnh vực|s
+2791|bờ tường, hàng rào|h
+2792|trung bình|n
+2793|hòa bình|s
+2794|không có gì đặc biệt|a
+2795|làm giảm|n
+2796|giảm đi|n
+2797|thắt lưng|c
+2798|sự biến đổi|v
+2799|sơn|h
+2800|thay đổi, chỉnh lại|v
+2801|ghế dài|h
+2802|cơm hộp|f
+2803|luật; phương pháp|s
+2804|cây gậy|h
+2805|mạo hiểm, phiêu lưu|e
+2806|phương hướng|m
+2807|báo cáo|s
+2808|đá quý|c
+2809|phong phú|a
+2810|phương pháp|s
+2811|khắp nơi|m
+2812|viếng thăm|p
+2813|sủa|w
+2814|bồi bàn nam|p
+2815|thuyền nhỏ|m
+2816|sân ga|m
+2817|quả bóng|e
+2818|cái khác|d
+2819|chỗ khác, ngoài ra|d
+2820|niềm tự hào|p
+2821|bụi|h
+2822|bảo hành, bảo đảm|s
+2823|bảo quản, lưu|v
+2824|vỉa hè|m
+2825|Phật|e
+2826|xương|b
+2827|ngọn lửa|w
+2828|má (cách đọc ほほ)|b
+2829|má|b
+2830|mỉm cười|b
+2832|hào nước, kênh đào|m
+2834|chính người đó|p
+2835|đồ thật|a
+2836|lơ đãng, mờ mờ|a
+2837|khoảng trống, thời gian giữa|n
+2838|ừ thì, chà|g
+2839|chợ, thị trường|m
+2840|micro|e
+2841|trẻ lạc|p
+2842|giao phó|v
+2843|màn sân khấu|e
+2844|sự thua|e
+2845|cháu (của ông bà)|p
+2846|không lẽ nào|d
+2847|chính xác là, đúng là|a
+2849|tăng lên|n
+2850|nghèo|a
+2851|chủ quán; nắm vững|p
+2852|ngày càng|a
+2854|khu phố, thị trấn|m
+2855|lỗi, sự nhầm lẫn|s
+2856|cây thông|w
+2857|đỏ rực|a
+2859|hoàn toàn (không)|a
+2860|lễ hội|e
+2861|học hỏi|s
+2862|bắt chước|v
+2863|mời|p
+2864|mẹ|p
+2865|đậu|f
+2866|bảo vệ, tuân thủ|v
+2867|hình tròn|a
+2869|cứ như là|a
+2870|xoay, quay|v
+2871|xung quanh|m
+2872|vạn nhất, lỡ như|d
+2873|hài lòng, thỏa mãn|a
+2874|thân mình|b
+2875|quả, hạt|w
+2876|tiễn đưa|m
+2877|phe mình, đồng minh|p
+2878|tuyệt đẹp, xuất sắc|a
+2879|lỗi, sai sót|s
+2880|đầy, tràn đầy|w
+2882|công nhận, thừa nhận|v
+2884|thăm người ốm|b
+2885|quà (mang về)|m
+2886|kinh đô|m
+2887|kỳ lạ|a
+2889|tương lai|n
+2890|sức hấp dẫn|a
+2891|sữa|f
+2892|không, hư vô|n
+2893|đối diện|m
+2894|sự đón, người đón|m
+2895|hướng về, hợp với|m
+2896|hướng về phía|v
+2897|phớt lờ|p
+2898|răng sâu|b
+2899|đúng hơn là, thà|d
+2900|buộc, kết nối|v
+2901|vô ích, lãng phí|a
+2902|say sưa, mải mê|a
+2903|ngực|b
+2904|miễn phí|n
+2905|mầm, chồi|w
+2906|rõ ràng, minh bạch|a
+2907|ra lệnh|s
+2908|bậc thầy|p
+2909|mệnh lệnh|s
+2910|sự phiền hà|p
+2911|cơm (thô)|f
+2912|hiếm khi|n
+2913|ghi chú|s
+2914|mặt; mặt nạ|b
+2915|bông (cotton)|c
+2916|giấy phép, bằng lái|m
+2917|phiền phức; chăm sóc|a
+2918|thành viên|p
+2919|đăng ký|s
+2920|lời xin lỗi, lời biện bạch|g
+2921|cái chăn|h
+2922|cháy|w
+2923|mục đích|s
+2924|mục tiêu|s
+2925|thứ Năm|n
+2926|chữ viết|s
+2928|nếu lỡ, giả sử|d
+2929|nâng lên|v
+2930|sử dụng|v
+2932|hợp lý; có điều là|a
+2933|gốc, trước đây|n
+2934|cơ sở, nền tảng|s
+2936|trả lại, đưa về chỗ cũ|v
+2937|dựa trên|d
+2938|yêu cầu, tìm kiếm|v
+2940|tiếng động|w
+2941|câu chuyện, truyện kể|e
+2942|sự vật, mọi việc|d
+2943|hoa văn; tình hình|c
+2945|lời than phiền; câu chữ|e
+2946|chẳng mấy chốc|n
+2947|vai, vai trò|s
+2948|khoảng, ước chừng|n
+2950|vai trò|s
+2951|tiền thuê nhà|h
+2952|rắc rối|a
+2953|nhà trọ|m
+2954|thuê (người)|s
+2955|mái nhà|h
+2956|xé, phá vỡ, vi phạm|v
+2957|nghỉ việc|s
+2958|hơi, một chút|a
+2959|duy nhất|n
+2960|dũng khí|p
+2961|có hiệu lực|a
+2962|ưu tú|a
+2963|vô địch|e
+2964|tình bạn|p
+2965|bạn bè|p
+2966|có năng lực|a
+2967|bưu chính, thư từ|m
+2968|buổi tối, tối qua|n
+2969|hài hước|e
+2970|có lợi|a
+2971|sàn nhà|h
+2972|vui vẻ, thú vị|a
+2973|nhường|p
+2974|phong phú, sung túc|a
+2975|tha thứ, cho phép|p
+2976|đêm|n
+2977|rạng đông|n
+2979|say (rượu, xe)|b
+2980|dễ dàng|a
+2981|vui tươi; thời tiết|a
+2982|yêu cầu, đòi hỏi|s
+2983|đề phòng, cẩn thận|v
+2984|tình hình, dáng vẻ|a
+2985|tóm lại là|d
+2986|yếu tố|s
+2987|điểm chính|s
+2988|thứ (trong tuần)|n
+2989|châu Âu|m
+2990|dự liệu, mong đợi|v
+2991|băng ngang qua|m
+2992|ngân sách|n
+2993|thôi, bỏ|v
+2994|dự đoán|s
+2995|thuyền buồm|e
+2996|nửa đêm|n
+2997|thế gian, xã hội|p
+2998|dư thừa|n
+2999|dự báo|w
+3000|phòng ngừa|b
+3001|cách đọc|s
+3002|con dâu, cô dâu|p
+3003|dư dả, thong thả|a
+3004|theo như, tùy vào|d
+3005|niềm vui|a
+3007|xin nhờ, gửi lời hỏi thăm|g
+3008|kể từ (sau từ chỉ thời gian)|n
+3009|bật lửa|h
+3010|thoải mái, dễ dàng|a
+3011|cái vợt|e
+3012|lợi nhuận, lợi ích|s
+3013|lý giải, hiểu|s
+3014|đất liền|w
+3015|khôn, lanh lợi|a
+3016|ly hôn|p
+3017|lý tưởng|a
+3018|tỷ lệ|n
+3019|du học|s
+3020|thịnh hành, mốt|e
+3021|lượng|n
+3022|đổi tiền|n
+3023|tiền phí|n
+3024|ví dụ|s
+3025|lời cảm ơn, lễ nghĩa|g
+3026|lễ nghi, phép lịch sự|p
+3027|bình tĩnh|a
+3028|hàng, dãy|m
+3029|tàu hỏa|m
+3030|liên tưởng|v
+3031|liên tục|n
+3032|người già|p
+3033|lao động|s
+3034|tên lửa|w
+3035|bàn luận|s
+3036|tranh cãi|s
+3037|luận văn, bài báo khoa học|s
+3038|vòng, bánh xe|h
+3039|rượu vang|f
+3040|ích kỷ, bướng|a
+3041|sự chia tay|p
+3042|nách; bên cạnh|b
+3043|chia ra|v
+3044|cố ý|a
+3045|chỉ một chút, ít ỏi|n
+3046|bông gòn|c
+3047|chủ đề câu chuyện|e
+3048|tiếng cười|b
+3049|chia, làm vỡ|v
+3050|nói xấu|p
+3051|chúng ta, chúng tôi|p
+3052|vịnh|w

@@ -1,0 +1,112 @@
+# Hàng A: あ い う え お
+あ|a|Chữ "a" thường có dấu thập trên đầu: a như trong "ba".
+い|i|Hai nét đứng cạnh nhau như hai số 1: "i i".
+う|u|Người khom lưng kêu "ư". Đọc giữa "u" và "ư", môi không chu.
+え|e|Người đang chạy vội, kêu "ê". Đọc như "ê".
+お|o|Quả bóng lăn lên sân cỏ, khán giả hô "ô". Đọc như "ô".
+# Hàng KA: か き く け こ
+か|ka|Lưỡi kéo mở ra "ca" một nhát.
+き|ki|Chiếc chìa khóa có hai răng: "ki".
+く|ku|Mỏ chim mở ra kêu "cu cu".
+け|ke|Cái kệ có thanh đứng bên trái: "kê".
+こ|ko|Hai sợi dây song song buộc "cô".
+# Hàng SA: さ し す せ そ
+さ|sa|Giống き nhưng bớt một gạch: "xa".
+し|shi|Lưỡi câu cá thả xuống: "si". Đọc hơi giữa "si" và "xi".
+す|su|Sợi dây xoắn một vòng: "xư".
+せ|se|Hai người ngồi "xê" lại gần nhau.
+そ|so|Nét gấp khúc như sợi mì "xô" lệch.
+# Hàng TA: た ち つ て と
+た|ta|Chữ "t" bên trái, chữ "a" gọn bên phải: "ta".
+ち|chi|Giống số 5 có gạch ngang: "chi".
+つ|tsu|Con sóng "tsư". Đầu lưỡi chạm răng rồi bật hơi, không đọc thành "chư" hay "xư".
+て|te|Bàn tay chìa ra: 手 đọc là "te".
+と|to|Ngón chân bị gai đâm: "tô" đau.
+# Hàng NA: な に ぬ ね の
+な|na|Người quỳ trước cây thập giá cầu "na".
+に|ni|Thanh đứng bên trái, hai gạch là số 2: "ni" là hai.
+ぬ|nu|Sợi mì cuộn có đuôi vòng: "nư".
+ね|ne|Con mèo có đuôi cuộn tròn: neko, "nê".
+の|no|Biển cấm: "nô".
+# Hàng HA: は ひ ふ へ ほ
+は|ha|Thanh đứng và dấu thập có vòng: cười "ha". Khi làm trợ từ đọc là "wa".
+ひ|hi|Cái miệng cười rộng "hi hi".
+ふ|fu|Ngọn núi Phú Sĩ: "phư". Thổi nhẹ qua hai môi, không cắn môi như chữ "ph".
+へ|he|Ngọn đồi thấp: "hê". Khi làm trợ từ đọc là "e".
+ほ|ho|Giống は nhưng thêm một gạch trên: "hô".
+# Hàng MA: ま み む め も
+ま|ma|Hai gạch ngang và một vòng dưới: "ma".
+み|mi|Số 21 viết liền: "mi" hai mốt tuổi.
+む|mu|Con bò có sừng kêu "mư".
+め|me|Con mắt: 目 đọc là "me". Giống ぬ nhưng không có vòng ở đuôi.
+も|mo|Lưỡi câu móc hai con mồi: "mô".
+# Hàng YA: や ゆ よ
+や|ya|Con trâu yak có sừng: "ya". Đọc "ia" thật nhanh, không đọc thành "da".
+ゆ|yu|Con cá bơi vòng: "yu". Đọc "iu" thật nhanh.
+よ|yo|Người bám vào cột vẫy tay "yô".
+# Hàng RA: ら り る れ ろ
+ら|ra|Con thỏ ngồi: "ra". Lưỡi bật nhẹ một lần, nằm giữa "l" và "r".
+り|ri|Hai cọng cỏ rủ xuống: "ri".
+る|ru|Con đường cuối có vòng xoay: "rư".
+れ|re|Người quỳ, chân đá ra ngoài: "rê".
+ろ|ro|Giống る nhưng hết vòng: "rô".
+# Hàng WA: わ を ん
+わ|wa|Giống ね nhưng đuôi không cuộn: "oa".
+を|wo|Chỉ dùng làm trợ từ, đọc là "ô".
+ん|n|Âm mũi dài trọn một nhịp. Đọc "n", "m" hoặc "ng" tùy chữ đứng sau.
+# Katakana A: ア イ ウ エ オ
+ア|a|Lưỡi rìu bổ xuống: "a!".
+イ|i|Giá vẽ có hai chân: "i".
+ウ|u|Giống う nhưng có góc vuông và cái mũ.
+エ|e|Thanh thép chữ I của thợ xây: "ê".
+オ|o|Diễn viên giang tay hát "ô".
+# Katakana KA: カ キ ク ケ コ
+カ|ka|Giống か nhưng bỏ dấu phẩy.
+キ|ki|Giống き nhưng bỏ nét cong dưới.
+ク|ku|Cái mũ đầu bếp nghiêng: "cư".
+ケ|ke|Chữ K nghiêng: "kê".
+コ|ko|Góc phòng vuông: "cô".
+# Katakana SA: サ シ ス セ ソ
+サ|sa|Hàng rào có ba cọc: "xa".
+シ|shi|Mặt cười ngang: hai chấm nằm dọc, nét dài hất LÊN.
+ス|su|Cái móc áo: "xư".
+セ|se|Giống せ nhưng thẳng nét hơn.
+ソ|so|Một chấm, nét dài kéo XUỐNG. Khác ン.
+# Katakana TA: タ チ ツ テ ト
+タ|ta|Giống ク thêm một gạch bên trong: "ta".
+チ|chi|Số nghìn 千 nghiêng: "chi".
+ツ|tsu|Hai chấm nằm ngang, nét dài kéo XUỐNG. Khác シ.
+テ|te|Cột ăng-ten có hai vạch: "tê".
+ト|to|Cây cột có cành bên phải: "tô".
+# Katakana NA: ナ ニ ヌ ネ ノ
+ナ|na|Con dao cắm xuống: "na".
+ニ|ni|Số hai 二: "ni".
+ヌ|nu|Chữ X có mái che: "nư".
+ネ|ne|Cái cây có cành và rễ: "nê".
+ノ|no|Một nét xiên: "nô".
+# Katakana HA: ハ ヒ フ ヘ ホ
+ハ|ha|Số tám 八 tách đôi: "ha".
+ヒ|hi|Cái thìa: "hi".
+フ|fu|Lá cờ bay: "phư".
+ヘ|he|Giống hệt へ hiragana.
+ホ|ho|Cây thánh giá tỏa sáng: "hô".
+# Katakana MA: マ ミ ム メ モ
+マ|ma|Cái đầu nghiêng: "ma".
+ミ|mi|Ba vạch xiên: "mi".
+ム|mu|Hình tam giác hở, mũi con bò: "mư".
+メ|me|Dấu nhân, mắt nhắm lại: "mê".
+モ|mo|Giống も nhưng thẳng nét.
+# Katakana YA: ヤ ユ ヨ
+ヤ|ya|Giống や nhưng bỏ dấu phẩy.
+ユ|yu|Cái móc nằm trên vạch ngang: "yu".
+ヨ|yo|Chữ E quay ngược: "yô".
+# Katakana RA: ラ リ ル レ ロ
+ラ|ra|Giống ら, nét ngang trên đầu: "ra".
+リ|ri|Giống り nhưng thẳng nét.
+ル|ru|Hai chân rễ cây tách ra: "rư".
+レ|re|Dấu tích: "rê".
+ロ|ro|Hình vuông như cái miệng: "rô".
+# Katakana WA: ワ ヲ ン
+ワ|wa|Cái ly rượu: "oa".
+ヲ|wo|Rất hiếm gặp, đọc là "ô".
+ン|n|Một chấm, nét dài hất LÊN. Khác ソ.

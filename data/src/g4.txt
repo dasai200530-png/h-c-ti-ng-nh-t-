@@ -1,0 +1,296 @@
+# Thể khả năng|có thể làm|Nhóm 1 đổi âm u thành e rồi thêm る: 読む → 読める. Nhóm 2 thêm られる. する → できる, 来る → 来られる. Tân ngữ thường đi với が thay vì を.
+私は漢字が{読めます}。|Tôi đọc được chữ Hán.|読みます;読められます
+ここでは写真が{撮れません}。|Ở đây không chụp ảnh được.|撮りません;撮られません
+明日、早く{起きられます}か。|Mai bạn dậy sớm được không?|起きれらます;起けますか
+# 見えます・聞こえます|nhìn thấy, nghe thấy|Tự nhiên lọt vào mắt, vào tai. Còn 見られる, 聞ける là có điều kiện để xem, nghe.
+窓から海が{見えます}。|Từ cửa sổ nhìn thấy biển.|見ます;見せます
+隣の部屋から声が{聞こえます}。|Nghe thấy giọng nói từ phòng bên.|聞きます;聞けられます
+暗くて、何も{見えません}。|Tối quá, không nhìn thấy gì.|見ません;見せません
+# 〜ながら|vừa làm ... vừa ...|Động từ bỏ ます + ながら. Việc chính đặt ở sau.
+音楽を{聞きながら}、勉強します。|Tôi vừa nghe nhạc vừa học.|聞くながら;聞いてながら
+歩き{ながら}、話しましょう。|Vừa đi vừa nói chuyện nào.|から;たり
+テレビを{見ながら}ご飯を食べないでください。|Đừng vừa ăn vừa xem ti vi.|見てながら;見るながら
+# 〜し、〜し|vừa ... lại vừa ...|Liệt kê nhiều lý do hoặc đặc điểm cùng chiều.
+この店は安い{し}、おいしいし、よく来ます。|Quán này vừa rẻ vừa ngon nên tôi hay đến.|ながら;と か
+彼は親切だ{し}、頭もいいです。|Anh ấy vừa tốt bụng vừa thông minh.|が も;や
+今日は雨だし、寒い{し}、家にいます。|Hôm nay vừa mưa vừa lạnh nên tôi ở nhà.|まで;より
+# 〜て しまいました|lỡ, mất rồi|Làm xong hẳn, hoặc tiếc vì lỡ làm. Khi nói rút gọn thành 〜ちゃった.
+財布を忘れて{しまいました}。|Tôi lỡ quên ví mất rồi.|おきました;みました
+電車に{遅れて}しまいました。|Tôi bị lỡ chuyến tàu rồi.|遅れ;遅れた
+ケーキを全部食べて{しまいました}。|Tôi ăn hết bánh mất rồi.|ありました;ください
+# 〜て おきます|làm sẵn|Làm trước để chuẩn bị cho việc sau.
+パーティーの前に、飲み物を買って{おきます}。|Trước bữa tiệc tôi mua sẵn đồ uống.|しまいます;あります
+旅行の前にホテルを予約して{おきました}。|Tôi đã đặt sẵn khách sạn trước chuyến đi.|いました;みました
+会議の前に、資料を{読んで}おいてください。|Hãy đọc sẵn tài liệu trước cuộc họp.|読み;読んだ
+# 〜て みます|làm thử|Thử làm để xem ra sao. みます ở đây viết bằng kana.
+この料理を食べて{みます}。|Tôi ăn thử món này.|おきます;しまいます
+新しい靴を{履いて}みました。|Tôi đã đi thử giày mới.|履き;履いた
+一度、京都へ行って{みたい}です。|Tôi muốn thử đi Kyoto một lần.|おきたい;ありたい
+# 〜て あります|đã được làm sẵn|Trạng thái do ai đó cố ý làm, dùng ngoại động từ. Vật đi với が.
+壁に絵が{掛けて}あります。|Trên tường có treo tranh.|掛かって;掛けた
+テーブルの上に花が飾って{あります}。|Trên bàn có bày hoa.|おきます;しまいます
+名前が書いて{あります}。|Có ghi tên sẵn.|みます;します
+# Tự động từ + て います|trạng thái của vật|Cửa đang mở là ドアが開いています. So với 開けてあります: có người cố ý mở.
+窓が{開いて}います。|Cửa sổ đang mở.|開けて;開き
+電気が{消えて}います。|Đèn đang tắt.|消して;消え
+この時計は{止まって}います。|Đồng hồ này đang chết (đứng).|止めて;止まり
+# 〜て いきます・〜て きます|làm rồi đi, làm rồi đến|きます: hướng về phía mình hoặc đến hiện tại. いきます: rời xa mình hoặc từ nay về sau.
+飲み物を買って{きます}。|Tôi đi mua đồ uống rồi quay lại.|おります;あります
+傘を{持って}いってください。|Hãy mang ô theo.|持ち;持った
+寒くなって{きました}。|Trời bắt đầu lạnh dần.|おきました;ありました
+# Thể ý định (よう)|định làm, cùng làm nào|Nhóm 1 đổi u thành ō: 行く → 行こう. Nhóm 2 thêm よう. する → しよう, 来る → 来よう (こよう). Là cách nói thân mật của 〜ましょう.
+一緒に{帰ろう}。|Cùng về nào.|帰るよう;帰りよう
+もう少し{待とう}。|Đợi thêm chút nữa nào.|待ちよう;待つよう
+今日は早く{寝よう}。|Hôm nay ngủ sớm thôi.|寝ろう;寝こう
+# 〜(よ)うと 思って います|đang định|Thể ý định + と思っています: dự định đã nghĩ từ trước.
+来年、日本へ{行こう}と思っています。|Tôi định sang năm đi Nhật.|行くよう;行き
+新しい仕事を{探そう}と思っています。|Tôi đang định tìm việc mới.|探し;探すよう
+日本語の勉強を続けよう{と思って}います。|Tôi định học tiếng Nhật tiếp.|にして;をして
+# 〜つもりです|có ý định|Thể từ điển hoặc thể ない + つもりです. Chắc chắn hơn 〜と思っています.
+夏休みに国へ帰る{つもり}です。|Tôi định về nước vào kỳ nghỉ hè.|ため;よう
+もうたばこは{吸わない}つもりです。|Tôi định không hút thuốc nữa.|吸いません;吸わなくて
+大学に{入る}つもりです。|Tôi định vào đại học.|入って;入ります
+# 〜予定です|theo kế hoạch|Lịch đã định sẵn. Động từ thể từ điển, danh từ thêm の.
+来週、大阪へ出張する{予定}です。|Theo lịch tuần sau tôi đi công tác Osaka.|つもりに;ところに
+会議は三時に{終わる}予定です。|Cuộc họp dự kiến kết thúc lúc ba giờ.|終わり;終わって
+飛行機は五時に着く{予定です}。|Máy bay dự kiến đến lúc năm giờ.|予約です;予習です
+# 〜た ほうが いいです|nên|Lời khuyên: thể た + ほうがいい. Khuyên đừng làm: thể ない + ほうがいい.
+薬を{飲んだ}ほうがいいです。|Bạn nên uống thuốc.|飲んで;飲みます
+早く{寝た}ほうがいいですよ。|Bạn nên ngủ sớm đi.|寝て;寝
+今日は外に{出ない}ほうがいいです。|Hôm nay không nên ra ngoài.|出なくて;出ません
+# 〜かもしれません|có thể, không chừng|Khả năng khoảng một nửa. Trước đó dùng thể thường, danh từ và tính từ な bỏ だ.
+明日は雪が降る{かもしれません}。|Mai có thể có tuyết.|ことがあります か;つもりです
+彼はもう{帰った}かもしれません。|Có thể anh ấy đã về rồi.|帰って;帰りました
+あの人は先生{かもしれません}。|Người kia có thể là giáo viên.|だでしょう;だかもしれません
+# Thể mệnh lệnh|làm đi! (ra lệnh)|Nhóm 1 đổi u thành e: 行け. Nhóm 2 thêm ろ: 食べろ. する → しろ, 来る → 来い (こい). Rất mạnh, chủ yếu gặp trên biển báo, lúc cổ vũ hoặc nguy cấp.
+危ない、{逃げろ}！|Nguy hiểm, chạy đi!|逃げれ;逃げりろ
+もっと速く{走れ}！|Chạy nhanh hơn nữa!|走ろ;走りろ
+早く{しろ}！|Làm nhanh lên!|すろ;すれ
+# Thể cấm chỉ (な)|cấm, đừng|Thể từ điển + な. Rất mạnh, dùng trên biển báo.
+ここに{入るな}。|Cấm vào đây.|入りな;入ったな
+約束を{忘れるな}。|Đừng quên lời hứa.|忘れな;忘れてな
+ここで泳ぐ{な}。|Cấm bơi ở đây.|ろ;ない
+# 〜と いう 意味です|có nghĩa là|Giải thích nghĩa của chữ, biển báo.
+この漢字は「止まれ」{という}意味です。|Chữ Hán này có nghĩa là "dừng lại".|とある;にいう
+「禁煙」は、たばこを吸うなという{意味}です。|"Kin'en" nghĩa là cấm hút thuốc.|意見;注意
+これはどういう{意味}ですか。|Cái này nghĩa là gì?|言葉に;漢字で
+# 〜ば|nếu ... thì|Nhóm 1 đổi u thành eba: 行けば. Nhóm 2: 食べれば. する → すれば. Tính từ い: 高ければ. Phủ định: なければ.
+春に{なれば}、花が咲きます。|Đến mùa xuân thì hoa nở.|なりば;なるば
+{安ければ}、買います。|Nếu rẻ thì tôi mua.|安いれば;安くれば
+時間が{なければ}、行きません。|Nếu không có thời gian tôi sẽ không đi.|ないければ;なくれば
+# 〜なら|nếu là, nếu nói về|Bắt lấy điều người kia vừa nói rồi khuyên hoặc đáp lại.
+温泉{なら}、箱根がいいです。|Nếu là suối nước nóng thì Hakone hay đấy.|たら に;と なら
+日本へ{行くなら}、春がいいですよ。|Nếu đi Nhật thì mùa xuân là đẹp.|行きなら;行ってなら
+学生{なら}、安くなります。|Nếu là sinh viên thì sẽ được giảm.|だなら;のなら ば
+# 〜たら|nếu, sau khi|Thể た + ら. Dùng được cho hầu hết trường hợp "nếu", nên khi phân vân cứ dùng たら.
+雨が{降ったら}、行きません。|Nếu mưa tôi không đi.|降るたら;降りたら
+駅に{着いたら}、電話してください。|Khi đến ga hãy gọi cho tôi.|着きたら;着くたら
+お金が{あったら}、旅行したいです。|Nếu có tiền tôi muốn đi du lịch.|あるたら;ありたら
+# 〜と (hệ quả tất yếu)|hễ ... là ...|Thể từ điển + と: hễ A là B xảy ra, như máy móc, tự nhiên, chỉ đường. Vế sau không dùng để nhờ hay rủ.
+このボタンを押す{と}、水が出ます。|Hễ bấm nút này là nước chảy ra.|たら は;を
+右に{曲がると}、銀行があります。|Rẽ phải là có ngân hàng.|曲がりと;曲がったと
+春になる{と}、暖かくなります。|Hễ đến mùa xuân là trời ấm lên.|に;が も
+# 〜ても|dù ... cũng|Thể て + も. Hay đi với いくら, たとえ.
+雨が{降っても}、行きます。|Dù mưa tôi vẫn đi.|降ったら;降れば
+{高くても}、買いたいです。|Dù đắt tôi vẫn muốn mua.|高いても;高ければ
+いくら{考えても}、分かりません。|Nghĩ mấy cũng không hiểu.|考えると;考えたら
+# 〜のに|mặc dù (tiếc, bực)|Vế sau trái với mong đợi, có ý tiếc hoặc trách. Danh từ và tính từ な thêm な.
+約束した{のに}、彼は来ませんでした。|Đã hẹn rồi mà anh ấy không đến.|ので;から
+もう春{なのに}、まだ寒いです。|Đã là mùa xuân mà vẫn lạnh.|だのに;ので
+薬を飲んだ{のに}、治りません。|Đã uống thuốc mà không khỏi.|ので;ために
+# 〜ので|vì (lịch sự, nhẹ)|Mềm hơn から, hợp khi xin phép hoặc xin lỗi. Danh từ và tính từ な thêm な.
+頭が痛い{ので}、帰ってもいいですか。|Vì tôi đau đầu nên tôi về được không ạ?|のに;ても
+今日は日曜日{なので}、銀行は休みです。|Vì hôm nay là Chủ nhật nên ngân hàng nghỉ.|だので;のに
+道が込んでいた{ので}、遅れました。|Vì đường đông nên tôi đến muộn.|のに;まで
+# Thể bị động|bị, được|Nhóm 1 đổi u thành areru: 言われる. Nhóm 2 thêm られる. する → される, 来る → 来られる. Người gây ra đi với に.
+先生に{褒められました}。|Tôi được thầy khen.|褒めました;褒めさせました
+電車で足を{踏まれました}。|Tôi bị giẫm vào chân trên tàu.|踏みました;踏められました
+弟{に}ケーキを食べられました。|Tôi bị em trai ăn mất bánh.|を;が
+# Bị động của vật|được làm ra, được tổ chức|Khi người làm không quan trọng: tòa nhà, sự kiện, sách.
+この寺は五百年前に{建てられました}。|Ngôi chùa này được xây 500 năm trước.|建てました;建ちられました
+この本は世界中で{読まれて}います。|Quyển sách này được đọc trên khắp thế giới.|読んで;読めて
+会議は二階で{行われます}。|Cuộc họp được tổ chức ở tầng hai.|行います;行かれます
+# Thể sai khiến|bắt, cho phép làm|Nhóm 1 đổi u thành aseru: 行かせる. Nhóm 2 thêm させる. する → させる, 来る → 来させる. Tùy ngữ cảnh mà nghĩa là "bắt" hoặc "cho".
+母は弟に野菜を{食べさせます}。|Mẹ bắt em trai ăn rau.|食べられます;食べらせます
+子供を公園で{遊ばせます}。|Tôi cho con chơi ở công viên.|遊びます;遊ばれます
+部長は私に出張{させました}。|Trưởng phòng cử tôi đi công tác.|されました;しられました
+# 〜させて いただけませんか|cho phép tôi ... được không ạ|Cách xin phép rất lịch sự, dùng với cấp trên.
+今日は早く{帰らせて}いただけませんか。|Hôm nay cho phép tôi về sớm được không ạ?|帰って;帰られて
+ここで写真を{撮らせて}いただけませんか。|Cho phép tôi chụp ảnh ở đây được không ạ?|撮って;撮れて
+少し{休ませて}ください。|Cho tôi nghỉ một chút.|休まれて;休めさせて
+# Bị động sai khiến|bị bắt phải làm|Nhóm 1: 飲ませられる, hay rút gọn thành 飲まされる. Nhóm 2: 食べさせられる. Mang ý miễn cưỡng.
+子供の時、母に野菜を{食べさせられました}。|Hồi nhỏ tôi bị mẹ bắt ăn rau.|食べさせました;食べられました
+先輩にお酒を{飲まされました}。|Tôi bị đàn anh ép uống rượu.|飲みました;飲ませました
+一時間も{待たされました}。|Tôi bị bắt đợi tận một tiếng.|待ちました;待たせました
+# 〜て あげます・もらいます・くれます|làm giúp, được giúp|Giống cho và nhận đồ vật, nhưng cho và nhận việc làm. 〜てあげる nghe hơi kể công, tránh nói với người trên.
+友達に写真を撮って{もらいました}。|Tôi nhờ bạn chụp ảnh giúp.|くれました;あげますか
+田中さんが道を教えて{くれました}。|Anh Tanaka chỉ đường giúp tôi.|もらいました;あげました
+妹に本を読んで{あげました}。|Tôi đọc sách cho em gái nghe.|くれました;しまいます
+# 〜て いただけませんか|làm ơn ... giúp được không ạ|Nhờ vả lịch sự, dùng với người lạ hoặc cấp trên.
+もう一度説明して{いただけませんか}。|Anh có thể giải thích lại một lần nữa được không ạ?|あげませんか;おきませんか
+日本語を{直して}いただけませんか。|Anh sửa tiếng Nhật giúp tôi được không ạ?|直し;直した
+駅までの道を{教えて}いただけませんか。|Anh chỉ giúp tôi đường ra ga được không ạ?|教え;教えた
+# 〜そうです (trông có vẻ)|trông có vẻ|Nhìn bề ngoài đoán. Tính từ い bỏ い, tính từ な bỏ な, động từ bỏ ます. いい → よさそう.
+このケーキはおいし{そうです}。|Cái bánh này trông ngon.|いそうです;くそうです
+雨が{降り}そうです。|Trông như sắp mưa.|降る;降って
+彼女は{元気}そうです。|Cô ấy trông khỏe mạnh.|元気だ;元気な
+# 〜そうです (nghe nói)|nghe nói|Kể lại tin nghe được. Trước đó là thể thường đầy đủ: おいしいそうです (nghe nói ngon) khác おいしそうです (trông ngon).
+天気予報によると、明日は{晴れる}そうです。|Theo dự báo thời tiết, mai trời nắng.|晴れ;晴れて
+あの店は{おいしい}そうです。|Nghe nói quán kia ngon.|おいしくて;おいしく
+田中さんは結婚した{そうです}。|Nghe nói anh Tanaka đã kết hôn.|ようにです;ほうです
+# 〜ようです・〜みたいです|hình như, giống như|Đoán từ dấu hiệu mình nhận thấy. みたい thân mật hơn. Danh từ + のよう, danh từ + みたい.
+隣の部屋に誰かいる{ようです}。|Hình như có ai trong phòng bên.|ようにです;ためです
+外は寒い{みたい}です。|Hình như bên ngoài lạnh.|みたいな;のよう
+彼は風邪{の}ようです。|Hình như anh ấy bị cảm.|だ;に
+# 〜らしいです|nghe đâu, đúng chất|Suy đoán từ tin nghe được. Danh từ + らしい còn nghĩa là "đúng chất": 男らしい.
+あの店は来月閉まる{らしい}です。|Nghe đâu quán đó tháng sau đóng cửa.|らしく;のらしい
+彼は会社を{辞めた}らしいです。|Nghe đâu anh ấy đã nghỉ việc.|辞めて;辞めます
+今日は春{らしい}天気です。|Hôm nay thời tiết đúng chất mùa xuân.|そうな;らしく
+# 〜はずです|chắc hẳn|Có căn cứ để tin. Danh từ thêm の, tính từ な thêm な.
+彼は今日来る{はずです}。|Hôm nay chắc hẳn anh ấy sẽ đến.|はずいます;はずだです
+もう駅に{着いた}はずです。|Chắc hẳn đã đến ga rồi.|着いて;着きました
+彼女は学生{の}はずです。|Cô ấy chắc hẳn là sinh viên.|だ;に
+# 〜はずが ありません|không thể nào|Tin chắc là không xảy ra.
+彼がそんなことを言う{はずが}ありません。|Không thể nào anh ấy nói thế.|はずを;つもりが
+こんなに簡単な{はずが}ありません。|Không thể nào đơn giản thế này.|はずに;ほうが
+あの人が犯人の{はずがない}。|Người đó không thể là thủ phạm.|はずではいない;はずにない
+# 〜ために (mục đích)|để, vì|Mục đích mình chủ động làm được: thể từ điển + ために, danh từ + のために.
+日本で{働く}ために、日本語を勉強しています。|Tôi học tiếng Nhật để làm việc ở Nhật.|働いて;働き
+家族{の}ために、働きます。|Tôi làm việc vì gia đình.|に;を
+家を買う{ために}、お金をためています。|Tôi để dành tiền để mua nhà.|ように;のに
+# 〜ために (nguyên nhân)|do, vì|Văn viết, tin tức. Vế trước là thể thường.
+事故の{ために}、電車が止まっています。|Do tai nạn nên tàu đang dừng.|ように;のに
+台風が{来た}ために、学校が休みになりました。|Vì có bão nên trường nghỉ.|来て;来ます
+雪{の}ために、飛行機が遅れました。|Do tuyết nên máy bay trễ.|に;が
+# 〜ように (mục tiêu)|để có thể|Đi với thể khả năng, thể ない hoặc việc ngoài ý chí. Khác ために là việc mình chủ động.
+よく{見える}ように、前に座ります。|Tôi ngồi phía trước để nhìn rõ.|見て;見た
+{忘れない}ように、メモします。|Tôi ghi lại để không quên.|忘れなくて;忘れる
+早く治る{ように}、薬を飲みます。|Tôi uống thuốc để mau khỏi.|ために;のに
+# 〜ように なりました|đã trở nên có thể|Thay đổi về khả năng hoặc thói quen: trước không, giờ có.
+日本語が話せる{ように}なりました。|Tôi đã nói được tiếng Nhật.|ために;ことに は
+漢字が{読める}ようになりました。|Tôi đã đọc được chữ Hán.|読んで;読めて
+自転車に{乗れる}ようになりました。|Tôi đã đi được xe đạp.|乗って;乗れて
+# 〜ように して います|cố gắng (thành thói quen)|Luôn cố giữ một việc.
+毎日運動する{ように}しています。|Tôi cố gắng vận động mỗi ngày.|ために;ことが
+甘い物を{食べない}ようにしています。|Tôi cố không ăn đồ ngọt.|食べなくて;食べません
+約束の時間に{遅れない}ようにしてください。|Hãy cố đừng trễ giờ hẹn.|遅れません;遅れなくて
+# 〜ことに します|quyết định (tự mình)|Tự mình quyết. Thể từ điển hoặc thể ない + ことにする.
+来月から一人で住む{ことに}しました。|Tôi quyết định từ tháng sau sống một mình.|ように は;ものに
+お酒を{やめる}ことにしました。|Tôi quyết định bỏ rượu.|やめて;やめた
+車を買わない{ことに}します。|Tôi quyết định không mua xe.|ことが;ために
+# 〜ことに なりました|được quyết định là|Kết quả do người khác, tổ chức hoặc hoàn cảnh quyết định.
+来年、大阪で働く{ことに}なりました。|Tôi được cử sang năm làm việc ở Osaka.|ものに;ために
+会議は金曜日に{行う}ことになりました。|Cuộc họp được quyết định tổ chức vào thứ Sáu.|行って;行います
+三月に{結婚する}ことになりました。|Chúng tôi sẽ kết hôn vào tháng Ba.|結婚して;結婚し
+# 〜すぎます|quá|Động từ bỏ ます, tính từ bỏ い, な rồi thêm すぎる.
+昨夜、お酒を{飲みすぎました}。|Tối qua tôi uống quá nhiều rượu.|飲むすぎました;飲んですぎました
+この靴は{大きすぎます}。|Đôi giày này to quá.|大きいすぎます;大きくすぎます
+この問題は難し{すぎます}。|Bài này khó quá.|いすぎます;くすぎます
+# 〜やすい・〜にくい|dễ làm, khó làm|Động từ bỏ ます + やすい hoặc にくい, sau đó chia như tính từ い.
+この本は{読みやすい}です。|Quyển sách này dễ đọc.|読むやすい;読んでやすい
+この薬は{飲みにくい}です。|Thuốc này khó uống.|飲むにくい;飲んでにくい
+雨の日は道が滑り{やすい}です。|Ngày mưa đường dễ trơn trượt.|安くて;たい
+# 〜方|cách làm|Động từ bỏ ます + 方 (かた). Tân ngữ を đổi thành の: 漢字の読み方.
+この漢字の{読み方}を教えてください。|Hãy chỉ tôi cách đọc chữ Hán này.|読む方;読んで方
+箸の{使い方}が分かりません。|Tôi không biết cách dùng đũa.|使う方;使って方
+料理の作り{方}を習っています。|Tôi đang học cách nấu ăn.|物;人
+# 〜始めます・〜終わります・〜続けます|bắt đầu, xong, tiếp tục|Ghép sau động từ bỏ ます.
+雨が降り{始めました}。|Trời bắt đầu mưa.|終わるました;あげました
+やっと本を{読み}終わりました。|Cuối cùng tôi cũng đọc xong sách.|読んで;読む
+三時間も歩き{続けました}。|Tôi đi bộ liền tận ba tiếng.|続いて;続きます か
+# 〜出します|bỗng bắt đầu|Đột ngột, không ngờ tới: 泣き出す, 降り出す.
+赤ちゃんが急に泣き{出しました}。|Em bé bỗng òa khóc.|終わりました;出ました
+急に雨が{降り}出しました。|Bỗng trời đổ mưa.|降って;降る
+みんなが{笑い}出しました。|Mọi người bỗng bật cười.|笑って;笑う
+# 〜ところです|sắp, đang, vừa xong|Thể từ điển: sắp làm. ている: đang làm. Thể た: vừa làm xong.
+今から{出かける}ところです。|Tôi sắp ra ngoài đây.|出かけた;出かけて
+今、料理を{作っている}ところです。|Bây giờ tôi đang nấu ăn.|作って;作ります
+ちょうど仕事が{終わった}ところです。|Tôi vừa xong việc.|終わって;終わります
+# 〜た ばかりです|vừa mới|Vừa mới theo cảm nhận của mình, có thể đã vài tháng. 〜たところ thì đúng nghĩa đen là vừa xong.
+先月、日本に来た{ばかり}です。|Tôi mới đến Nhật tháng trước.|だけに;しか
+さっき{起きた}ばかりです。|Tôi vừa mới dậy lúc nãy.|起きる;起きて
+この車は買った{ばかり}なのに、壊れました。|Xe này vừa mới mua mà đã hỏng.|しか;まで
+# 〜か どうか|có ... hay không|Lồng câu hỏi có/không vào câu lớn. Trước đó dùng thể thường.
+彼が来る{かどうか}、分かりません。|Tôi không biết anh ấy có đến hay không.|どうかか;のどうか
+おいしい{かどうか}、食べてみます。|Tôi ăn thử xem có ngon không.|ようにか;とどうか
+答えが{正しい}かどうか、調べます。|Tôi kiểm tra xem câu trả lời có đúng không.|正しく;正しくて
+# Từ để hỏi + か|câu hỏi lồng|Lồng câu hỏi có từ để hỏi vào câu lớn.
+会議がいつ始まる{か}、教えてください。|Hãy cho tôi biết khi nào cuộc họp bắt đầu.|と;を
+彼がどこに{住んでいる}か、知りません。|Tôi không biết anh ấy sống ở đâu.|住んでいて;住み
+何を買えばいい{か}、分かりません。|Tôi không biết nên mua gì.|が;は
+# 〜しか 〜ません|chỉ có (ít)|Luôn đi với phủ định nhưng nghĩa là khẳng định "chỉ". だけ thì trung tính, đi với khẳng định.
+財布に百円{しか}ありません。|Trong ví chỉ có 100 yên.|だけが;まで
+日本語は少し{しか}分かりません。|Tôi chỉ hiểu một chút tiếng Nhật.|も;ほど
+朝はコーヒーしか{飲みません}。|Buổi sáng tôi chỉ uống cà phê.|飲みます;飲みました
+# 〜だけ|chỉ|Giới hạn, không có ý chê ít.
+一つ{だけ}ください。|Cho tôi một cái thôi.|しか;ほど
+日曜日{だけ}休みです。|Chỉ nghỉ Chủ nhật.|しか;でも
+見る{だけ}でもいいですか。|Chỉ xem thôi có được không?|しか;まで
+# Số lượng + も・は|tận, ít nhất|も sau số lượng nghĩa là "tận, những". は nghĩa là "ít nhất cũng".
+昨日は十時間{も}寝ました。|Hôm qua tôi ngủ tận mười tiếng.|しか;だけに
+駅まで三十分{は}かかります。|Ra ga mất ít nhất 30 phút.|しか;に
+ビールを五本{も}飲みました。|Tôi uống tận năm chai bia.|しか;や
+# 〜ほど 〜ない|không bằng|A は B ほど〜ない = A không ... bằng B.
+今日は昨日{ほど}暑くないです。|Hôm nay không nóng bằng hôm qua.|から;だけ
+私は兄ほど背が{高くない}です。|Tôi không cao bằng anh tôi.|高い;高くて
+バスは電車{ほど}速くないです。|Xe buýt không nhanh bằng tàu điện.|でも;しか
+# 〜でも・〜とか|... chẳng hạn|お茶でも: trà hoặc thứ gì đó tương tự, dùng khi mời. とか liệt kê ví dụ, dùng khi nói.
+お茶{でも}飲みませんか。|Uống trà hay gì đó không?|しか;ほど
+休みの日は映画{とか}本とかを見ます。|Ngày nghỉ tôi xem phim, đọc sách chẳng hạn.|しか;ほど
+この問題は子供{でも}分かります。|Bài này đến trẻ con cũng hiểu.|しか;だけは
+# 〜の (danh từ hóa)|việc mà|の biến cả cụm động từ thành danh từ. Với 見る, 聞く, 手伝う thì dùng の, không dùng こと.
+本を読む{の}が好きです。|Tôi thích đọc sách.|と;を
+鍵をかける{の}を忘れました。|Tôi quên khóa cửa.|に;と
+子供たちが遊んでいる{の}を見ています。|Tôi đang nhìn bọn trẻ chơi.|こと;もの
+# 〜のに (dùng để)|để, dùng vào việc|Nói công dụng, thời gian, chi phí cần cho việc gì. Hay đi với 使う, 便利, かかる.
+このはさみは紙を切る{のに}使います。|Cái kéo này dùng để cắt giấy.|ので;ように
+ここは買い物する{のに}便利です。|Chỗ này tiện để mua sắm.|から;ので
+駅へ行く{のに}二十分かかります。|Đi ra ga mất 20 phút.|まで;ので
+# 〜のは 〜です|cái mà ... là ...|Đảo câu để nhấn mạnh phần cuối.
+生まれた{のは}ハノイです。|Nơi tôi sinh ra là Hà Nội.|ことを;もの が
+一番大切な{のは}健康です。|Điều quan trọng nhất là sức khỏe.|ことに;とは を
+この絵をかいた{のは}誰ですか。|Người vẽ bức tranh này là ai?|ものが を;ことに
+# 〜んです|(giải thích) là vì, số là|Nêu hoặc hỏi lý do, hoàn cảnh. Danh từ và tính từ な thêm な: 病気なんです.
+どうしたんですか。頭が痛い{んです}。|Bạn sao thế? Số là tôi đau đầu.|なんです;のます
+今日は用事が{ある}んです。|Hôm nay tôi có việc bận.|あって;あります
+日本語が好き{なんです}。|Là vì tôi thích tiếng Nhật.|だんです;んです
+# 〜んですが、〜|... thì phải làm sao ạ?|Mở lời nhẹ nhàng trước khi hỏi hoặc nhờ.
+切符を買いたい{んですが}、どうすればいいですか。|Tôi muốn mua vé thì phải làm thế nào ạ?|んですから;なんですが
+駅へ{行きたい}んですが。|Tôi muốn đến ga (chỉ giúp tôi với).|行きます;行って
+パソコンが動かない{んですが}、見てもらえませんか。|Máy tính không chạy, xem giúp tôi được không?|のに;なんですが
+# 〜て すみません・〜て よかった|xin lỗi vì, may mà|Thể て nêu nguyên nhân cho cảm xúc ở vế sau.
+{遅れて}すみません。|Xin lỗi vì đến muộn.|遅れ;遅れた
+試験に合格{できて}よかったです。|May mà tôi đỗ kỳ thi.|できる;できた
+ニュースを{聞いて}、びっくりしました。|Nghe tin tôi giật mình.|聞き;聞く
+# 〜が します|có (mùi, vị, tiếng, cảm giác)|Cảm nhận bằng giác quan: におい, 味, 音, 声, 気 đi với がする.
+いいにおい{が}しますね。|Có mùi thơm nhỉ.|を;に
+変な音が{します}。|Có tiếng lạ.|あります か;なります
+このスープは変な味{が}します。|Món súp này có vị lạ.|を;で
+# Tôn kính ngữ đặc biệt|nói về hành động của người trên|いらっしゃる (đi, đến, ở), 召し上がる (ăn, uống), おっしゃる (nói), ご覧になる (xem), なさる (làm). Không dùng cho bản thân.
+社長は何時に{いらっしゃいますか}。|Giám đốc mấy giờ đến ạ?|参りますか;おりますか
+どうぞ{召し上がって}ください。|Xin mời dùng ạ.|いただいて;食べられて
+先生は何と{おっしゃいました}か。|Thầy đã nói gì ạ?|申しました;申し上げました
+# お〜に なります|tôn kính ngữ có quy tắc|お + động từ bỏ ます + になる. Danh từ Hán + する thì dùng ご〜になる.
+先生はもうお{帰り}になりました。|Thầy đã về rồi ạ.|帰って;帰る
+社長がお{書き}になった本です。|Đây là sách do giám đốc viết.|書いて;書く
+新聞を{お読みに}なりますか。|Ông có đọc báo không ạ?|お読むに;読みに
+# Khiêm nhường ngữ đặc biệt|nói về hành động của mình|参る (đi, đến), いただく (ăn, nhận), 申す (nói, tên là), 拝見する (xem), 伺う (hỏi, thăm). Hạ mình xuống để tôn người nghe.
+私はグエンと{申します}。|Tôi tên là Nguyễn ạ.|おっしゃいます;なさいます
+明日、三時に{伺います}。|Mai ba giờ tôi sẽ đến thăm ạ.|いらっしゃいます;なさいます
+お手紙を{拝見しました}。|Tôi đã đọc thư của ngài ạ.|ご覧になりました;召し上がりました
+# お〜します|khiêm nhường ngữ có quy tắc|お + động từ bỏ ます + する: mình làm gì đó cho người nghe.
+荷物をお{持ち}します。|Để tôi xách hành lý cho ạ.|持って;持つ
+あとで{お電話}します。|Lát nữa tôi sẽ gọi điện ạ.|電話に;ご電話に
+ここで{お待ち}します。|Tôi sẽ đợi ở đây ạ.|待って;お待って
+# 〜ば 〜ほど|càng ... càng ...|Thể ば + thể từ điển + ほど.
+勉強すれば{するほど}面白くなります。|Càng học càng thấy thú vị.|しほど;してほど
+駅に近ければ近い{ほど}高いです。|Càng gần ga càng đắt.|まで;だけは
+日本語は{話せば}話すほど上手になります。|Tiếng Nhật càng nói càng giỏi.|話して;話したら
+# 〜まま|để nguyên trạng thái|Thể た + まま, danh từ + のまま: giữ nguyên trạng thái đáng lẽ phải đổi.
+電気をつけた{まま}寝てしまいました。|Tôi ngủ quên mà vẫn để đèn.|から;ながら
+靴を{履いた}まま入らないでください。|Xin đừng để nguyên giày mà vào.|履いて;履く
+窓を開けた{まま}出かけました。|Tôi ra ngoài mà để cửa sổ mở.|ながら;たり
+# 〜がります・〜たがります|(người khác) cảm thấy, muốn|Nói cảm xúc của người khác thì không dùng thẳng ほしい, たい mà dùng ほしがる, たがる.
+子供がおもちゃを{欲しがって}います。|Đứa trẻ đang đòi đồ chơi.|欲しい;欲しくて
+弟は外で{遊びたがって}います。|Em trai tôi muốn chơi bên ngoài.|遊びたい;遊びがって
+犬が雷を{怖がって}います。|Con chó đang sợ sấm.|怖い;怖くて

@@ -1,0 +1,309 @@
+# nghĩa của từ có trong câu nhưng không nằm trong danh sách JLPT
+お|tiền tố lịch sự
+ご|tiền tố lịch sự
+よう|cách, dáng vẻ; ý định
+時|khi, lúc; giờ
+日本|Nhật Bản
+日本語|tiếng Nhật
+の|của; cái, việc
+ん|cái, việc (nhấn mạnh lời giải thích)
+母|mẹ (của mình)
+父|bố (của mình)
+さん|anh, chị, ông, bà (sau tên)
+かばん|cặp, túi
+ラーメン|mì ramen
+ありがとう|cảm ơn
+面白い|thú vị
+しまう|lỡ, làm xong hẳn
+れる|bị, được (thể bị động)
+られる|bị, được; có thể
+せる|bắt, cho làm (thể sai khiến)
+させる|bắt, cho làm (thể sai khiến)
+田中|Tanaka (họ)
+円|yên
+一番|nhất, số một
+ほう|phía, bên
+みる|thử làm
+酒|rượu
+コーヒー|cà phê
+パソコン|máy tính cá nhân
+ケーキ|bánh ngọt
+おく|làm sẵn
+ございます|có, là (rất lịch sự)
+ござる|có, là (rất lịch sự)
+ございました|đã có, đã là (rất lịch sự)
+どんな|như thế nào
+すぎる|quá mức
+ところ|chỗ; lúc
+すみません|xin lỗi
+ナム|Nam (tên người Việt)
+バス|xe buýt
+よい|tốt
+東京|Tokyo
+大阪|Osaka
+京都|Kyoto
+いける|không được (đi với phủ định)
+とき|khi, lúc
+くる|đến; dần trở nên
+しれる|có lẽ (かもしれない)
+ない|không
+まま|giữ nguyên
+ベトナム|Việt Nam
+よろしくお願いします|mong được giúp đỡ
+りんご|táo
+昨夜|tối qua
+椅子|ghế
+ペン|bút
+タクシー|taxi
+誕生|sự ra đời
+日|ngày
+いつ|khi nào
+シャツ|áo sơ mi
+うち|nhà mình; trong số
+富士山|núi Phú Sĩ
+ビール|bia
+年|năm
+みたい|giống như
+出張|công tác
+いう|nói, gọi là
+やすい|dễ làm
+作り方|cách làm
+かかる|tốn, mất
+かける|gọi (điện); đeo
+合格|đỗ
+お待ち|chờ (kính ngữ)
+つける|bật
+がる|tỏ ra (với người khác)
+ミミ|Mimi (tên mèo)
+郵便|bưu chính
+局|cục, bưu điện
+本当に|thật sự
+ラジオ|radio
+はじめまして|rất vui được gặp
+回|lần
+トイレ|nhà vệ sinh
+サッカー|bóng đá
+レストラン|nhà hàng
+冊|cuốn (đếm sách)
+テスト|bài kiểm tra
+人|người
+デパート|cửa hàng bách hóa
+シャワー|vòi sen
+浴びる|tắm
+レポート|bản báo cáo
+すし|sushi
+テレビ|tivi
+パーティー|tiệc
+ホテル|khách sạn
+資料|tài liệu
+テーブル|bàn
+もう少し|thêm một chút
+禁煙|cấm hút thuốc
+どういう|như thế nào
+温泉|suối nước nóng
+箱根|Hakone (địa danh)
+ボタン|nút
+褒める|khen
+世界中|khắp thế giới
+二階|tầng hai
+飲ます|cho uống
+間|khoảng; giữa
+待たす|bắt chờ
+降り|xuống; rơi
+予報|dự báo
+よる|theo, tùy
+辞める|nghỉ việc
+やめる|bỏ, thôi
+こんなに|đến mức này
+犯人|thủ phạm
+メモ|ghi chú
+にくい|khó làm
+読み方|cách đọc
+使い方|cách dùng
+赤ちゃん|em bé
+さっき|vừa nãy
+たち|những (số nhiều)
+はさみ|kéo
+ハノイ|Hà Nội
+健康|sức khỏe
+かく|vẽ, viết
+ニュース|tin tức
+スープ|súp
+何と|cái gì; như thế nào
+お帰り|về (kính ngữ)
+お書き|viết (kính ngữ)
+グエン|Nguyễn (họ)
+あとで|sau, lát nữa
+雷|sấm
+怖がる|sợ
+新宿|Shinjuku (địa danh)
+顔|mặt
+スーパー|siêu thị
+カレー|cà ri
+コンビニ|cửa hàng tiện lợi
+アルバイト|việc làm thêm
+お客|khách
+店長|cửa hàng trưởng
+レジ|quầy tính tiền
+駅員|nhân viên nhà ga
+部品|linh kiện
+夜中|nửa đêm
+頂上|đỉnh núi
+朝日|mặt trời buổi sáng
+味噌汁|canh miso
+一日中|suốt cả ngày
+懐中|bỏ túi (懐中電灯: đèn pin)
+届く|được gửi tới
+ちゃんと|đàng hoàng
+お正月|Tết (năm mới)
+面接|phỏng vấn
+緊張|căng thẳng
+考え|suy nghĩ
+ある日|một ngày nọ
+春休み|kỳ nghỉ xuân
+新幹線|tàu siêu tốc
+お寺|chùa
+いくつか|vài cái
+迷う|lạc, phân vân
+注文|gọi món, đặt hàng
+千円|một nghìn yên
+ごちそうさまでした|cảm ơn vì bữa ăn
+分|phút
+いたしまして|(どういたしまして) không có gì
+失礼|thất lễ
+探し|tìm
+もしもし|a lô
+少々|một chút
+お願い|nhờ, xin
+お疲れさま|bạn đã vất vả rồi
+開い|mở
+行ける|đi được
+読める|đọc được
+話せる|nói được
+撮れる|chụp được
+乗れる|đi (xe) được, lên được
+もらえる|nhận được, xin được
+だける|(いただける) nhận được
+いく|dần đi
+行く|đi
+# N3
+わけ|lẽ, lý do
+つく|dính, có, sáng (đèn)
+とる|lấy, thêm (tuổi)
+もと|gốc, cơ sở
+ほしい|muốn
+日本人|người Nhật
+とおり|đúng như
+かわり|sự thay thế
+とたん|đúng lúc vừa mới
+ごみ|rác
+すぐ|ngay
+くせ|tật; (くせに) thế mà
+たび|mỗi lần
+ついで|dịp tiện thể
+もの|vật, thứ
+対す|đối với
+対する|đối với
+ともに|cùng với
+はじめ|trước hết là
+わたる|trải suốt
+か月|(số) tháng
+がち|hay bị
+ずつ|mỗi, từng
+っぱなし|cứ để nguyên
+反面|mặt trái
+わり|tỉ lệ, so với
+恐れ|nguy cơ
+ふり|sự giả vờ
+だらけ|đầy, toàn là
+関す|liên quan
+体力|thể lực
+つれる|đi theo; (につれて) càng
+インターネット|internet
+後悔|hối hận
+きれる|làm hết được
+向け|dành cho
+向き|hợp với
+ぶり|sau (bao lâu)
+ごと|mỗi
+枚|tờ, tấm
+きり|chỉ, từ đó
+立ち|đứng
+お知らせ|thông báo
+しかた|cách làm
+わざわざ|cất công
+働ける|làm việc được
+以後|từ sau đó
+書ける|viết được
+歩ける|đi bộ được
+中国語|tiếng Trung
+楽しめる|thưởng thức được
+寝不足|thiếu ngủ
+仲良く|thân thiết
+お腹|bụng
+書|sách, giấy
+組み立てる|lắp ráp
+様|ngài, quý
+多く|nhiều
+家|nhà; người làm nghề
+造る|xây, chế tạo
+考え方|cách nghĩ
+さまざま|đa dạng
+おける|ở, trong
+たつ|trôi qua
+悲しみ|nỗi buồn
+咲き始める|bắt đầu nở
+知り合う|quen nhau
+木村|Kimura (họ người)
+停電|mất điện
+寿司|sushi
+さくら|hoa anh đào; tên quán
+コンビニエンスストア|cửa hàng tiện lợi
+一晩中|suốt đêm
+貯める|để dành
+頑張る|cố gắng
+マラソン|chạy marathon
+きる|làm đến hết
+飲みかける|uống dở
+読みかける|đọc dở
+言いかける|định nói
+水っぽい|nhạt, loãng
+忘れっぽい|hay quên
+っぽい|có vẻ
+初心者|người mới bắt đầu
+コース|khóa học
+おき|cách (quãng)
+ジム|phòng tập
+配る|phát, chia
+二人きり|chỉ hai người
+つけ|bật (điện)
+開けっぱなし|để mở toang
+逃げ出す|bỏ chạy
+歳|tuổi
+たまる|chịu được (たまらない: không chịu nổi)
+富士見|Fujimi (tên nơi)
+一人暮らし|sống một mình
+値段|giá cả
+お答え|câu trả lời
+かねる|khó mà làm
+得る|có thể
+大嫌い|rất ghét
+気がつく|nhận ra
+ころ|hồi, dạo
+あと|sau
+扇風機|quạt máy
+番|lượt
+写る|được chụp vào ảnh
+二枚目|tấm thứ hai
+宝物|báu vật
+今まで|từ trước tới giờ
+自信|sự tự tin
+日当たり|độ đón nắng
+ご案内|sự hướng dẫn
+機|máy
+電源|nguồn điện
+保証書|phiếu bảo hành
+レシート|hóa đơn
+かしこまる|vâng ạ (khiêm nhường)
+届け|giao tới
+助かる|được giúp, may quá

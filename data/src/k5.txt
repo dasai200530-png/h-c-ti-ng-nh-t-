@@ -1,0 +1,103 @@
+一|nhất|một|一|Một nét ngang là số một.
+二|nhị|hai|二|Hai nét ngang là số hai.
+三|tam|ba|三|Ba nét ngang là số ba.
+四|tứ|bốn|囗 儿|Cái khung có hai chân bên trong, bốn góc vuông vức.
+五|ngũ|năm|五|Viết gọn trong bốn nét, đọc là ngũ như trong "ngũ quả".
+六|lục|sáu|亠 八|Cái nắp đậy trên số tám, bớt đi còn sáu.
+七|thất|bảy|七|Giống số 7 viết ngược có gạch ngang.
+八|bát|tám|八|Hai nét tách ra hai bên như số tám chia đôi.
+九|cửu|chín|九|Gần đủ mười, nét cong móc lại vì còn thiếu một.
+十|thập|mười|十|Dấu cộng là số mười, như "chữ thập".
+百|bách|trăm|一 白|Một gạch trên chữ bạch: một trăm, như "bách hóa".
+千|thiên|nghìn|千|Chữ thập thêm một phẩy trên đầu thành nghìn.
+万|vạn|mười nghìn|一|Vạn là mười nghìn, như "vạn sự như ý".
+円|viên|yên Nhật, tròn|冂|Cái quầy thu tiền có ngăn: đồng yên.
+日|nhật|ngày, mặt trời|日|Mặt trời vẽ thành ô vuông có vạch giữa.
+月|nguyệt|tháng, mặt trăng|月|Trăng khuyết có hai vệt mây.
+火|hỏa|lửa|火|Ngọn lửa ở giữa, hai tia lửa bắn hai bên.
+水|thủy|nước|水|Dòng nước chảy giữa, nước tóe hai bên.
+木|mộc|cây|木|Thân cây, cành ngang và hai rễ xòe.
+金|kim|vàng, tiền|金|Dưới mái có đất và hai hạt vàng lấp lánh.
+土|thổ|đất|土|Mầm cây nhú lên khỏi mặt đất.
+人|nhân|người|人|Một người đang đứng dạng hai chân.
+男|nam|đàn ông|田 力|Người dùng sức (力) ngoài ruộng (田) là đàn ông.
+女|nữ|phụ nữ|女|Dáng người phụ nữ ngồi khép tay.
+子|tử|con, đứa trẻ|子|Đứa bé quấn tã giang hai tay.
+父|phụ|bố|父|Hai tay cầm hai cái rìu đi làm: người bố.
+母|mẫu|mẹ|母|Người mẹ với hai chấm là bầu sữa.
+友|hữu|bạn|又|Hai bàn tay chìa ra bắt nhau là bạn.
+先|tiên|trước|儿|Có đôi chân (儿) bước đi trước.
+生|sinh|sống, sinh ra|生|Mầm cây mọc lên từ đất (土) là sự sống.
+学|học|học|冖 子|Đứa trẻ (子) ngồi dưới mái nhà (冖) để học.
+校|hiệu|trường|木 交|Nhà gỗ (木) nơi mọi người giao (交) lưu là trường học.
+本|bản|sách, gốc|木|Gạch một vạch ở gốc cây (木): gốc rễ, rồi thành quyển sách.
+名|danh|tên|夕 口|Buổi tối (夕) không thấy mặt, phải mở miệng (口) xưng tên.
+語|ngữ|ngôn ngữ|言 五 口|Năm (五) cái miệng (口) cùng nói (言) thành ngôn ngữ.
+大|đại|to, lớn|大|Người giang rộng tay chân cho thấy to lớn.
+小|tiểu|nhỏ|小|Một vật bị chẻ sang hai bên thành nhỏ.
+中|trung|giữa, trong|口 丨|Mũi tên xuyên qua chính giữa cái ô.
+上|thượng|trên|上|Vạch đứng nhô lên trên mặt đất.
+下|hạ|dưới|下|Vạch đứng thòng xuống dưới mặt đất.
+左|tả|trái|工|Bàn tay trái cầm thước thợ (工).
+右|hữu|phải|口|Bàn tay phải đưa cơm vào miệng (口).
+前|tiền|trước|月 刂|Có dao (刂) đi trước mở đường.
+後|hậu|sau|彳 夂|Bước (彳) chậm chạp nên ở phía sau.
+外|ngoại|ngoài|夕 卜|Buổi tối (夕) ra ngoài xem bói (卜).
+東|đông|phía đông|木 日|Mặt trời (日) mọc sau thân cây (木) ở phía đông.
+西|tây|phía tây|西|Chim về tổ khi mặt trời lặn đằng tây.
+南|nam|phía nam|十 冂|Phương nam ấm, như trong "Việt Nam" 越南.
+北|bắc|phía bắc|匕|Hai người quay lưng vào nhau tránh gió bắc.
+口|khẩu|miệng, cửa|口|Cái miệng mở vuông.
+目|mục|mắt|目|Con mắt dựng đứng có con ngươi.
+耳|nhĩ|tai|耳|Hình vành tai.
+手|thủ|tay|手|Bàn tay với các ngón xòe.
+足|túc|chân, đủ|口|Đầu gối (口) ở trên, bàn chân ở dưới.
+山|sơn|núi|山|Ba đỉnh núi, đỉnh giữa cao nhất.
+川|xuyên|sông|川|Ba dòng nước chảy song song.
+天|thiên|trời|一 大|Một vạch phía trên người to lớn (大) là trời.
+空|không|bầu trời, trống|穴 工|Cái hang (穴) đào bằng thước thợ (工) thì trống không.
+雨|vũ|mưa|雨|Mây che phía trên, bốn giọt nước rơi.
+電|điện|điện|雨|Tia chớp lóe dưới cơn mưa (雨) là điện.
+車|xa|xe|車|Thùng xe nhìn từ trên xuống, hai bánh hai đầu trục.
+駅|dịch|nhà ga|馬 尺|Trạm đổi ngựa (馬) ngày xưa, nay là nhà ga.
+道|đạo|con đường|辶 首|Cái đầu (首) dẫn bước chân (辶) đi trên đường.
+花|hoa|hoa|艹 化|Cỏ (艹) biến hóa (化) thành hoa.
+魚|ngư|cá|灬 田|Đầu cá, thân có vảy (田) và đuôi (灬).
+行|hành|đi|彳|Hình ngã tư, nơi người ta đi lại.
+来|lai|đến|来|Cây (木) trĩu hạt báo mùa gặt đang đến.
+出|xuất|ra|凵|Mầm cây chui ra khỏi hố (凵).
+入|nhập|vào|入|Hai nét chụm lại như cửa lều để chui vào.
+立|lập|đứng|立|Người đứng thẳng trên mặt đất.
+休|hưu|nghỉ|亻 木|Người (亻) dựa gốc cây (木) để nghỉ.
+食|thực|ăn|食|Dưới mái có đồ ngon (良) để ăn.
+飲|ẩm|uống|食 欠|Ăn (食) mà há miệng (欠) là uống.
+見|kiến|nhìn|目 儿|Con mắt (目) có chân (儿) đi khắp nơi để nhìn.
+聞|văn|nghe, hỏi|門 耳|Ghé tai (耳) vào cửa (門) để nghe.
+読|độc|đọc|言 売|Người bán (売) hàng nói (言) to như đang đọc.
+書|thư|viết, sách|聿 日|Tay cầm bút (聿) viết ra lời.
+話|thoại|nói chuyện|言 舌|Lời nói (言) từ cái lưỡi (舌).
+言|ngôn|nói|言|Miệng (口) ở dưới, lời bay lên thành từng nét.
+買|mãi|mua|貝|Lấy lưới gom tiền vỏ sò (貝) đi mua hàng.
+会|hội|gặp|人 云|Người (人) tụ dưới một mái là gặp gỡ.
+時|thời|giờ, thời gian|日 寺|Chuông chùa (寺) báo giờ theo mặt trời (日).
+分|phân|phút, chia, hiểu|八 刀|Dao (刀) chia đôi (八) là phân.
+半|bán|một nửa|半|Vạch dọc cắt đôi mọi thứ: một nửa.
+今|kim|bây giờ|人|Dưới mái nhà (人) ngay lúc này.
+年|niên|năm|年|Mỗi năm một vụ lúa chín.
+午|ngọ|buổi trưa|午|Giờ Ngọ là mười hai giờ trưa.
+毎|mỗi|mỗi|毎|Người mẹ (母) lo cho con mỗi ngày.
+週|chu|tuần|辶 周|Đi (辶) hết một vòng (周) bảy ngày là một tuần.
+間|gian|khoảng giữa|門 日|Ánh mặt trời (日) lọt qua khe cửa (門).
+何|hà|cái gì|亻 可|Người (亻) hỏi "có thể (可) là gì?".
+高|cao|cao, đắt|高|Hình tòa lầu nhiều tầng cao vút.
+安|an|rẻ, yên|宀 女|Người phụ nữ (女) dưới mái nhà (宀) thì yên ổn.
+新|tân|mới|立 木 斤|Lấy rìu (斤) chặt cây (木) lấy gỗ mới.
+古|cổ|cũ|十 口|Chuyện truyền qua mười (十) đời miệng (口) là chuyện cổ.
+長|trường|dài|長|Hình ông lão có mái tóc dài.
+多|đa|nhiều|夕|Hai buổi tối (夕) chồng lên nhau là nhiều.
+少|thiểu|ít|小|Nhỏ (小) mà còn phẩy bớt đi thì ít.
+白|bạch|trắng|白|Mặt trời (日) lóe một tia sáng trắng.
+気|khí|khí, tinh thần|气|Hơi nước (气) bốc lên.
+国|quốc|đất nước|囗 玉|Viên ngọc (玉) quý trong bờ cõi (囗) là đất nước.
+社|xã|công ty, đền|礻 土|Thờ thần (礻) đất (土) là nơi cộng đồng tụ họp.
+店|điếm|cửa hàng|广 占|Mái nhà (广) chiếm (占) chỗ bán hàng.

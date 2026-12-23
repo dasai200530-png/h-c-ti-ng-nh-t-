@@ -1,0 +1,452 @@
+[
+ {
+  "id": "ramen",
+  "lv": 5,
+  "t": "Gọi món ở quán ramen",
+  "role": "nhân viên quán ramen",
+  "goal": "Gọi một món, một đồ uống rồi hỏi giá",
+  "s": [
+   [
+    "いらっしゃいませ。お一人ですか。",
+    "Xin mời vào. Quý khách đi một mình ạ?",
+    "はい、一人です。",
+    "Vâng, một mình."
+   ],
+   [
+    "ご注文は何ですか。",
+    "Quý khách gọi món gì ạ?",
+    "ラーメンを一つください。",
+    "Cho tôi một bát ramen."
+   ],
+   [
+    "はい。お飲み物は？",
+    "Vâng. Quý khách uống gì ạ?",
+    "お水をください。",
+    "Cho tôi nước."
+   ],
+   [
+    "ラーメンはいかがですか。",
+    "Ramen thế nào ạ?",
+    "とてもおいしいです。",
+    "Rất ngon."
+   ],
+   [
+    "ありがとうございます。",
+    "Cảm ơn quý khách.",
+    "いくらですか。",
+    "Bao nhiêu tiền ạ?"
+   ],
+   [
+    "八百円です。",
+    "Tám trăm yên ạ.",
+    "はい、千円です。ごちそうさまでした。",
+    "Vâng, một nghìn yên đây. Cảm ơn vì bữa ăn."
+   ]
+  ]
+ },
+ {
+  "id": "intro",
+  "lv": 5,
+  "t": "Tự giới thiệu ở chỗ làm thêm",
+  "role": "đồng nghiệp mới ở chỗ làm thêm",
+  "goal": "Nói tên, quê, công việc và sở thích",
+  "s": [
+   [
+    "はじめまして。田中です。お名前は？",
+    "Rất vui được gặp. Tôi là Tanaka. Bạn tên gì?",
+    "はじめまして。ナムです。",
+    "Rất vui được gặp. Tôi là Nam."
+   ],
+   [
+    "ナムさんのお国はどちらですか。",
+    "Nam là người nước nào?",
+    "ベトナムです。",
+    "Việt Nam."
+   ],
+   [
+    "お仕事は何ですか。",
+    "Bạn làm nghề gì?",
+    "学生です。",
+    "Tôi là sinh viên."
+   ],
+   [
+    "趣味は何ですか。",
+    "Sở thích của bạn là gì?",
+    "写真を撮ることです。",
+    "Là chụp ảnh."
+   ],
+   [
+    "いいですね。これからよろしくお願いします。",
+    "Hay nhỉ. Từ nay mong được giúp đỡ.",
+    "こちらこそ、よろしくお願いします。",
+    "Tôi cũng vậy, mong được giúp đỡ."
+   ]
+  ]
+ },
+ {
+  "id": "way",
+  "lv": 5,
+  "t": "Hỏi đường ra ga",
+  "role": "người đi đường",
+  "goal": "Hỏi đường ra ga và mất bao lâu",
+  "s": [
+   [
+    "はい、何ですか。",
+    "Vâng, gì thế ạ?",
+    "すみません、駅はどこですか。",
+    "Xin lỗi, nhà ga ở đâu ạ?"
+   ],
+   [
+    "この道をまっすぐ行って、右に曲がってください。",
+    "Đi thẳng đường này rồi rẽ phải.",
+    "ここから遠いですか。",
+    "Từ đây có xa không ạ?"
+   ],
+   [
+    "いいえ、歩いて五分です。",
+    "Không, đi bộ năm phút.",
+    "ありがとうございます。",
+    "Cảm ơn ạ."
+   ],
+   [
+    "どういたしまして。気をつけて。",
+    "Không có gì. Đi cẩn thận nhé.",
+    "はい、失礼します。",
+    "Vâng, tôi xin phép."
+   ]
+  ]
+ },
+ {
+  "id": "shop",
+  "lv": 5,
+  "t": "Mua áo ở cửa hàng",
+  "role": "nhân viên cửa hàng quần áo",
+  "goal": "Tìm áo, hỏi cỡ khác và giá",
+  "s": [
+   [
+    "いらっしゃいませ。何をお探しですか。",
+    "Xin chào. Quý khách tìm gì ạ?",
+    "シャツを探しています。",
+    "Tôi đang tìm áo sơ mi."
+   ],
+   [
+    "こちらはいかがですか。",
+    "Cái này thế nào ạ?",
+    "もっと大きいのはありますか。",
+    "Có cái to hơn không ạ?"
+   ],
+   [
+    "はい、ございます。どうぞ。",
+    "Vâng, có ạ. Xin mời.",
+    "着てみてもいいですか。",
+    "Tôi mặc thử được không?"
+   ],
+   [
+    "はい、もちろんです。",
+    "Vâng, tất nhiên ạ.",
+    "これはいくらですか。",
+    "Cái này bao nhiêu ạ?"
+   ],
+   [
+    "三千円です。",
+    "Ba nghìn yên ạ.",
+    "じゃあ、これをください。",
+    "Vậy cho tôi cái này."
+   ]
+  ]
+ },
+ {
+  "id": "plan",
+  "lv": 5,
+  "t": "Rủ bạn đi chơi cuối tuần",
+  "role": "người bạn Nhật",
+  "goal": "Rủ đi chơi, chọn ngày giờ và chỗ gặp",
+  "s": [
+   [
+    "もしもし、どうしましたか。",
+    "A lô, có chuyện gì thế?",
+    "日曜日、一緒に映画を見ませんか。",
+    "Chủ nhật cùng xem phim không?"
+   ],
+   [
+    "いいですね。何時に会いましょうか。",
+    "Hay đấy. Mấy giờ gặp nhau?",
+    "二時はどうですか。",
+    "Hai giờ thì sao?"
+   ],
+   [
+    "大丈夫です。どこで会いますか。",
+    "Được. Gặp ở đâu?",
+    "駅の前で会いましょう。",
+    "Gặp nhau trước ga nhé."
+   ],
+   [
+    "分かりました。楽しみです。",
+    "Rõ rồi. Mong quá.",
+    "じゃあ、日曜日に。",
+    "Vậy Chủ nhật nhé."
+   ]
+  ]
+ },
+ {
+  "id": "doctor",
+  "lv": 4,
+  "t": "Khám bệnh",
+  "role": "bác sĩ",
+  "goal": "Tả triệu chứng và hỏi về thuốc",
+  "s": [
+   [
+    "今日はどうしましたか。",
+    "Hôm nay anh bị sao?",
+    "昨日から頭が痛いんです。",
+    "Từ hôm qua tôi bị đau đầu."
+   ],
+   [
+    "熱はありますか。",
+    "Có sốt không?",
+    "はい、少しあります。",
+    "Vâng, có một chút."
+   ],
+   [
+    "風邪のようですね。薬を出しておきます。",
+    "Có vẻ là cảm. Tôi sẽ kê thuốc.",
+    "一日に何回飲めばいいですか。",
+    "Một ngày uống mấy lần ạ?"
+   ],
+   [
+    "一日三回、食事の後で飲んでください。",
+    "Ngày ba lần, uống sau bữa ăn.",
+    "お風呂に入ってもいいですか。",
+    "Tôi tắm được không ạ?"
+   ],
+   [
+    "今日は入らないほうがいいですね。お大事に。",
+    "Hôm nay không nên tắm. Giữ sức khỏe nhé.",
+    "ありがとうございました。",
+    "Cảm ơn bác sĩ."
+   ]
+  ]
+ },
+ {
+  "id": "lost",
+  "lv": 4,
+  "t": "Báo mất đồ ở nhà ga",
+  "role": "nhân viên nhà ga",
+  "goal": "Kể mất gì, ở đâu, trông thế nào",
+  "s": [
+   [
+    "どうなさいましたか。",
+    "Có chuyện gì vậy ạ?",
+    "電車の中にかばんを忘れてしまいました。",
+    "Tôi bỏ quên cặp trên tàu."
+   ],
+   [
+    "どんなかばんですか。",
+    "Cặp như thế nào ạ?",
+    "黒くて、大きいかばんです。",
+    "Cặp màu đen, to."
+   ],
+   [
+    "中に何が入っていますか。",
+    "Trong đó có gì ạ?",
+    "財布とパソコンが入っています。",
+    "Có ví và máy tính."
+   ],
+   [
+    "調べますので、少々お待ちください。",
+    "Tôi sẽ kiểm tra, xin đợi một chút.",
+    "はい、お願いします。",
+    "Vâng, nhờ anh."
+   ],
+   [
+    "見つかりましたよ。次の駅にあるそうです。",
+    "Tìm thấy rồi. Nghe nói ở ga kế tiếp.",
+    "よかった。本当にありがとうございます。",
+    "May quá. Thật sự cảm ơn anh."
+   ]
+  ]
+ },
+ {
+  "id": "boss",
+  "lv": 4,
+  "t": "Xin nghỉ làm",
+  "role": "trưởng nhóm ở công ty",
+  "goal": "Xin nghỉ một ngày và nêu lý do",
+  "s": [
+   [
+    "お疲れさま。何か用ですか。",
+    "Vất vả rồi. Có việc gì thế?",
+    "すみません、来週の金曜日に休ませていただけませんか。",
+    "Xin lỗi, thứ Sáu tuần sau cho tôi nghỉ được không ạ?"
+   ],
+   [
+    "どうしたんですか。",
+    "Có chuyện gì vậy?",
+    "家族が日本に来るんです。",
+    "Gia đình tôi sang Nhật ạ."
+   ],
+   [
+    "そうですか。仕事は大丈夫ですか。",
+    "Vậy à. Công việc ổn chứ?",
+    "はい、木曜日までに終わらせます。",
+    "Vâng, tôi sẽ làm xong trước thứ Năm."
+   ],
+   [
+    "分かりました。ゆっくりしてください。",
+    "Tôi hiểu rồi. Cứ thong thả nhé.",
+    "ありがとうございます。",
+    "Cảm ơn anh."
+   ]
+  ]
+ },
+ {
+  "id": "interview",
+  "lv": 3,
+  "t": "Phỏng vấn xin việc làm thêm",
+  "role": "quản lý cửa hàng tiện lợi",
+  "goal": "Nói lý do ứng tuyển, kinh nghiệm và lịch làm",
+  "s": [
+   [
+    "どうしてこの店で働きたいと思いましたか。",
+    "Vì sao bạn muốn làm ở cửa hàng này?",
+    "家から近いですし、日本語を使う仕事がしたいからです。",
+    "Vì gần nhà, và tôi muốn làm việc có dùng tiếng Nhật."
+   ],
+   [
+    "今までに、アルバイトをした経験はありますか。",
+    "Trước giờ bạn đã làm thêm chưa?",
+    "はい、レストランで一年間働いたことがあります。",
+    "Vâng, tôi từng làm ở nhà hàng một năm."
+   ],
+   [
+    "一週間に何日ぐらい働けますか。",
+    "Một tuần bạn làm được mấy ngày?",
+    "授業があるので、週に三日なら働けます。",
+    "Vì có giờ học nên tôi làm được ba ngày một tuần."
+   ],
+   [
+    "忙しい時間に入ってもらうこともありますが、大丈夫ですか。",
+    "Có khi phải làm vào giờ đông khách, được không?",
+    "はい、体力には自信がありますから、大丈夫です。",
+    "Vâng, tôi tự tin về thể lực nên không sao ạ."
+   ],
+   [
+    "分かりました。結果は来週、電話でお知らせします。",
+    "Tôi hiểu rồi. Kết quả tôi sẽ báo qua điện thoại tuần sau.",
+    "ありがとうございます。どうぞよろしくお願いいたします。",
+    "Cảm ơn anh. Rất mong được giúp đỡ."
+   ]
+  ]
+ },
+ {
+  "id": "room",
+  "lv": 3,
+  "t": "Thuê phòng trọ",
+  "role": "nhân viên văn phòng nhà đất",
+  "goal": "Nói điều kiện mong muốn và hỏi chi phí",
+  "s": [
+   [
+    "どのような部屋をお探しですか。",
+    "Anh chị tìm phòng như thế nào?",
+    "駅から歩いて十分以内の部屋を探しています。",
+    "Tôi tìm phòng cách ga dưới 10 phút đi bộ."
+   ],
+   [
+    "家賃はどのくらいをお考えですか。",
+    "Tiền thuê khoảng bao nhiêu ạ?",
+    "できれば、五万円以下がいいです。",
+    "Nếu được thì dưới 50.000 yên."
+   ],
+   [
+    "この部屋は古いですが、広くて日当たりもいいですよ。",
+    "Phòng này cũ nhưng rộng và nhiều nắng.",
+    "家賃のほかに、どんな費用がかかりますか。",
+    "Ngoài tiền thuê còn tốn những chi phí gì?"
+   ],
+   [
+    "最初の月に、保証金として一か月分が必要です。",
+    "Tháng đầu cần một tháng tiền đặt cọc.",
+    "分かりました。部屋を見せていただけませんか。",
+    "Tôi hiểu rồi. Cho tôi xem phòng được không?"
+   ],
+   [
+    "もちろんです。これからご案内しましょうか。",
+    "Tất nhiên. Tôi dẫn đi xem ngay nhé?",
+    "はい、ぜひお願いします。",
+    "Vâng, nhờ anh ạ."
+   ]
+  ]
+ },
+ {
+  "id": "trouble",
+  "lv": 3,
+  "t": "Báo hàng mua bị hỏng",
+  "role": "nhân viên tổng đài cửa hàng điện máy",
+  "goal": "Tả lỗi của máy và nhờ đổi hoặc sửa",
+  "s": [
+   [
+    "お電話ありがとうございます。どうなさいましたか。",
+    "Cảm ơn đã gọi. Có chuyện gì ạ?",
+    "先週買った掃除機が、急に動かなくなりました。",
+    "Cái máy hút bụi mua tuần trước tự nhiên không chạy nữa."
+   ],
+   [
+    "申し訳ございません。電源は入りますか。",
+    "Thành thật xin lỗi. Máy có lên nguồn không ạ?",
+    "ボタンを押しても、電気がつきません。",
+    "Bấm nút mà đèn không sáng."
+   ],
+   [
+    "保証書はお持ちでしょうか。",
+    "Anh chị có giữ phiếu bảo hành không?",
+    "はい、レシートと一緒に持っています。",
+    "Có, tôi giữ cùng với hóa đơn."
+   ],
+   [
+    "修理と交換と、どちらがよろしいですか。",
+    "Anh chị muốn sửa hay đổi máy?",
+    "できるだけ早く使いたいので、交換してほしいです。",
+    "Tôi muốn dùng sớm nên mong được đổi máy."
+   ],
+   [
+    "かしこまりました。明日、新しい物をお届けします。",
+    "Tôi hiểu rồi. Mai chúng tôi giao máy mới.",
+    "助かります。よろしくお願いします。",
+    "May quá. Nhờ anh chị giúp."
+   ]
+  ]
+ },
+ {
+  "id": "story",
+  "lv": 5,
+  "t": "Kể lại truyện vừa đọc",
+  "role": "người bạn Nhật tò mò",
+  "goal": "Kể lại truyện bằng câu ngắn",
+  "s": [
+   [
+    "どんな話でしたか。",
+    "Truyện thế nào?",
+    "友達とラーメンを食べる話です。",
+    "Truyện về ăn ramen với bạn."
+   ],
+   [
+    "誰が出ましたか。",
+    "Có những ai?",
+    "ナムさんと友達です。",
+    "Anh Nam và bạn."
+   ],
+   [
+    "それから、どうなりましたか。",
+    "Rồi sao nữa?",
+    "ラーメンはとてもおいしかったです。",
+    "Ramen rất ngon."
+   ],
+   [
+    "面白いですね。あなたはどう思いますか。",
+    "Hay nhỉ. Bạn nghĩ sao?",
+    "私も食べたいです。",
+    "Tôi cũng muốn ăn."
+   ]
+  ]
+ }
+]

@@ -1,0 +1,176 @@
+# 5|はじめまして|Rất vui được gặp|Nam sang Nhật đi học ở đâu?;Tokyo;Osaka;Kyoto
+私はナムです。|Tôi là Nam.
+ベトナムの学生です。|Tôi là sinh viên Việt Nam.
+今、東京の大学で勉強しています。|Bây giờ tôi đang học ở một trường đại học tại Tokyo.
+趣味は写真です。|Sở thích của tôi là chụp ảnh.
+どうぞよろしくお願いします。|Rất mong được giúp đỡ.
+# 5|はじめてのラーメン|Bát ramen đầu tiên|Nam thấy ramen thế nào?;Rất ngon;Quá cay;Quá đắt
+昨日、友達と新宿へ行きました。|Hôm qua tôi đi Shinjuku với bạn.
+昼ご飯はラーメンでした。|Bữa trưa là ramen.
+店は小さかったですが、人が多かったです。|Quán nhỏ nhưng đông người.
+ラーメンはとてもおいしかったです。|Ramen rất ngon.
+また行きたいです。|Tôi muốn đi lần nữa.
+# 5|私の部屋|Căn phòng của tôi|Trên bàn có gì?;Máy tính và sách;Con mèo;Bình hoa
+私の部屋は小さいです。|Phòng của tôi nhỏ.
+でも、明るくて静かです。|Nhưng sáng và yên tĩnh.
+机の上にパソコンと本があります。|Trên bàn có máy tính và sách.
+窓から公園が見えます。|Từ cửa sổ nhìn thấy công viên.
+私はこの部屋が好きです。|Tôi thích căn phòng này.
+# 5|朝の時間|Buổi sáng|Mấy giờ bạn ấy ra khỏi nhà?;Tám giờ;Bảy giờ;Chín giờ
+毎朝七時に起きます。|Mỗi sáng tôi dậy lúc bảy giờ.
+顔を洗って、パンを食べます。|Tôi rửa mặt rồi ăn bánh mì.
+コーヒーも飲みます。|Tôi cũng uống cà phê.
+八時に家を出ます。|Tám giờ tôi ra khỏi nhà.
+駅まで十分歩きます。|Tôi đi bộ mười phút đến ga.
+# 5|雨の日|Ngày mưa|Ai cho mượn ô?;Người bạn;Thầy giáo;Người bán hàng
+今日は朝から雨が降っています。|Hôm nay trời mưa từ sáng.
+私は傘を忘れました。|Tôi quên ô.
+友達が傘を貸してくれました。|Bạn tôi cho tôi mượn ô.
+「ありがとう」と言いました。|Tôi nói "cảm ơn".
+明日は晴れるでしょう。|Chắc ngày mai trời nắng.
+# 5|スーパーで|Ở siêu thị|Tổng cộng hết bao nhiêu?;Tám trăm yên;Một nghìn yên;Ba trăm yên
+土曜日にスーパーへ行きました。|Thứ Bảy tôi đi siêu thị.
+肉と野菜と卵を買いました。|Tôi mua thịt, rau và trứng.
+全部で八百円でした。|Tổng cộng hết tám trăm yên.
+とても安かったです。|Rất rẻ.
+晩ご飯はカレーを作りました。|Tôi nấu cà ri cho bữa tối.
+# 5|猫のミミ|Con mèo Mimi|Mimi thích gì nhất?;Cá;Sữa;Thịt gà
+うちに猫がいます。|Nhà tôi có mèo.
+名前はミミです。|Tên nó là Mimi.
+白くて、目が大きいです。|Nó trắng và mắt to.
+ミミは魚が一番好きです。|Mimi thích cá nhất.
+今、椅子の下で寝ています。|Bây giờ nó đang ngủ dưới ghế.
+# 5|道を聞く|Hỏi đường|Bưu điện ở đâu?;Bên cạnh ngân hàng;Trước nhà ga;Sau trường học
+すみません、郵便局はどこですか。|Xin lỗi, bưu điện ở đâu ạ?
+この道をまっすぐ行ってください。|Hãy đi thẳng đường này.
+それから、右に曲がってください。|Sau đó hãy rẽ phải.
+郵便局は銀行の隣です。|Bưu điện ở bên cạnh ngân hàng.
+分かりました。ありがとうございます。|Tôi hiểu rồi. Cảm ơn anh.
+# 5|日曜日|Chủ nhật|Buổi chiều họ làm gì?;Chụp ảnh ở công viên;Xem phim;Đi bơi
+日曜日は仕事がありません。|Chủ nhật tôi không có việc làm.
+午前は掃除をしたり、洗濯をしたりします。|Buổi sáng tôi dọn nhà, giặt đồ.
+午後は友達と公園へ行きました。|Buổi chiều tôi đi công viên với bạn.
+花がきれいでしたから、写真をたくさん撮りました。|Vì hoa đẹp nên tôi chụp rất nhiều ảnh.
+楽しい一日でした。|Một ngày thật vui.
+# 5|誕生日のケーキ|Bánh sinh nhật|Ai làm bánh?;Chị gái;Mẹ;Bạn bè
+今日は弟の誕生日です。|Hôm nay là sinh nhật em trai tôi.
+姉がケーキを作りました。|Chị tôi làm bánh.
+私は弟に本をあげました。|Tôi tặng em quyển sách.
+弟は「うれしい」と言いました。|Em nói "em vui quá".
+みんなで歌を歌いました。|Cả nhà cùng hát.
+# 4|アルバイト|Việc làm thêm|Vì sao ban đầu vất vả?;Nói nhanh nên không hiểu;Cửa hàng quá xa;Lương thấp
+先月からコンビニでアルバイトを始めました。|Từ tháng trước tôi bắt đầu làm thêm ở cửa hàng tiện lợi.
+最初は、お客さんの日本語が速くて、よく分かりませんでした。|Lúc đầu khách nói tiếng Nhật nhanh nên tôi không hiểu rõ.
+店長が優しく教えてくれました。|Cửa hàng trưởng chỉ dạy tôi rất nhẹ nhàng.
+今は一人でレジができるようになりました。|Giờ tôi đã tự đứng quầy thu ngân được.
+もっと日本語が上手になりたいと思っています。|Tôi muốn giỏi tiếng Nhật hơn nữa.
+# 4|電車に忘れ物|Bỏ quên đồ trên tàu|Cái cặp được tìm thấy ở đâu?;Nhà ga cuối;Đồn cảnh sát;Trong lớp học
+今朝、電車の中にかばんを忘れてしまいました。|Sáng nay tôi bỏ quên cặp trên tàu.
+かばんの中には財布もパソコンも入っていました。|Trong cặp có cả ví lẫn máy tính.
+すぐに駅員に話して、調べてもらいました。|Tôi báo ngay cho nhân viên nhà ga và nhờ kiểm tra.
+かばんは最後の駅で見つかったそうです。|Nghe nói cặp được tìm thấy ở ga cuối.
+本当に安心しました。|Tôi thật sự nhẹ người.
+# 4|古いラジオ|Chiếc radio cũ|Vì sao người ông vui?;Radio phát ra tiếng;Có radio mới;Cháu về thăm
+祖父の家に、壊れたラジオがありました。|Ở nhà ông tôi có một chiếc radio hỏng.
+祖父は捨てようと思っていました。|Ông định vứt đi.
+私は中を開けて、古い部品を取り替えてみました。|Tôi mở ra và thử thay linh kiện cũ.
+すると、ラジオから音楽が聞こえました。|Thế là nghe thấy tiếng nhạc từ radio.
+祖父はとても喜んでくれました。|Ông tôi rất vui.
+# 4|富士山|Núi Phú Sĩ|Vì sao họ không lên tới đỉnh?;Gió quá mạnh;Hết nước;Trời tối
+去年の夏、友達と富士山に登りました。|Mùa hè năm ngoái tôi leo núi Phú Sĩ với bạn.
+夜中に出発して、ゆっくり歩き続けました。|Chúng tôi xuất phát lúc nửa đêm và đi bộ chậm rãi mãi.
+風が強くなったので、頂上までは行けませんでした。|Vì gió mạnh lên nên không lên tới đỉnh được.
+でも、途中で見た朝日は忘れられません。|Nhưng tôi không thể quên mặt trời mọc ngắm giữa đường.
+来年、もう一度登るつもりです。|Tôi định sang năm leo lại lần nữa.
+# 4|料理教室|Lớp học nấu ăn|Món nào được làm hôm nay?;Cá nướng và súp miso;Sushi;Cà ri
+日本料理の作り方を習っています。|Tôi đang học cách nấu món Nhật.
+今日は魚を焼いて、味噌汁を作りました。|Hôm nay tôi nướng cá và nấu súp miso.
+先生に「塩を入れすぎないように」と注意されました。|Tôi được cô nhắc "đừng cho quá nhiều muối".
+食べてみると、思ったよりおいしかったです。|Ăn thử thì ngon hơn tôi nghĩ.
+今度、家族に作ってあげたいです。|Lần tới tôi muốn nấu cho gia đình.
+# 4|台風の日|Ngày bão|Anh ấy làm gì khi mất điện?;Đọc sách bằng đèn pin;Đi ngủ;Ra ngoài
+昨日、大きい台風が来ました。|Hôm qua có cơn bão lớn.
+会社は休みになり、一日中家にいました。|Công ty cho nghỉ, tôi ở nhà cả ngày.
+夕方、急に電気が消えてしまいました。|Chiều tối điện bỗng tắt.
+仕方がないので、懐中電灯で本を読んでいました。|Không còn cách nào nên tôi đọc sách bằng đèn pin.
+こんな時のために、水や食べ物を準備しておいたほうがいいです。|Nên chuẩn bị sẵn nước và đồ ăn cho những lúc thế này.
+# 4|母の手紙|Lá thư của mẹ|Mẹ lo điều gì?;Con có ăn uống đủ không;Con hết tiền;Con học kém
+国の母から手紙が届きました。|Có thư từ mẹ ở quê gửi đến.
+「ちゃんと食べていますか。寒くないですか。」と書いてありました。|Trong thư viết "Con có ăn uống đàng hoàng không? Có lạnh không?".
+母はいつも私のことを心配しています。|Mẹ lúc nào cũng lo cho tôi.
+私は電話をかけて、元気だと伝えました。|Tôi gọi điện báo là mình khỏe.
+お正月には国へ帰ることにしました。|Tôi quyết định Tết sẽ về nước.
+# 4|面接|Buổi phỏng vấn|Vì sao anh ấy được nhận?;Vì thái độ chăm chỉ;Vì nói tiếng Anh;Vì nhà gần
+昨日、日本の会社の面接を受けました。|Hôm qua tôi đi phỏng vấn ở một công ty Nhật.
+緊張して、うまく話せませんでした。|Tôi hồi hộp nên không nói trôi chảy được.
+でも、自分の考えを一生懸命説明しました。|Nhưng tôi đã hết sức giải thích suy nghĩ của mình.
+今日、会社から電話があって、合格だと言われました。|Hôm nay công ty gọi điện, bảo là tôi đỗ.
+まじめなところが良かったそうです。|Nghe nói họ thích điểm nghiêm túc của tôi.
+# 4|隣の人|Người hàng xóm|Người hàng xóm tặng gì?;Rau tự trồng;Bánh ngọt;Áo ấm
+引っ越したばかりの時、友達が一人もいませんでした。|Khi mới chuyển nhà, tôi không có một người bạn nào.
+ある日、隣の人が野菜を持ってきてくれました。|Một hôm, người hàng xóm mang rau sang cho.
+自分の庭で育てた野菜だそうです。|Nghe nói là rau tự trồng trong vườn.
+お礼に、ベトナムのコーヒーをあげました。|Để cảm ơn, tôi tặng cà phê Việt Nam.
+それから、時々一緒にお茶を飲むようになりました。|Từ đó thỉnh thoảng chúng tôi uống trà cùng nhau.
+# 4|京都旅行|Du lịch Kyoto|Vì sao nhân vật muốn quay lại vào mùa thu?;Lá đỏ đẹp;Khách sạn rẻ;Ít người
+春休みに、新幹線で京都へ行きました。|Kỳ nghỉ xuân tôi đi Kyoto bằng tàu Shinkansen.
+古いお寺をいくつか見て、写真をたくさん撮りました。|Tôi xem vài ngôi chùa cổ và chụp nhiều ảnh.
+道に迷った時、町の人が親切に案内してくれました。|Khi lạc đường, người dân đã tốt bụng dẫn đường.
+秋になると、山が赤くなってもっときれいだそうです。|Nghe nói đến mùa thu núi đỏ rực còn đẹp hơn.
+次は秋に来ようと思っています。|Lần tới tôi định đến vào mùa thu.
+# 3|忘れ物|Đồ bỏ quên|Ai đã giữ cái túi?;Người lái taxi;Cảnh sát;Nhân viên khách sạn
+空港に着いたとたん、かばんがないことに気がつきました。|Vừa đến sân bay, tôi nhận ra không thấy cái túi.
+かばんには、財布もパスポートも入っていました。|Trong túi có cả ví lẫn hộ chiếu.
+困っているところに、電話がかかってきました。|Đang lúc lúng túng thì có điện thoại gọi đến.
+さっき乗ったタクシーの運転手からでした。|Là người lái chiếc taxi tôi vừa đi lúc nãy.
+運転手はわざわざ空港まで戻ってきてくれました。|Bác tài đã cất công quay lại tận sân bay.
+おかげで、飛行機に間に合いました。|Nhờ vậy tôi kịp chuyến bay.
+# 3|祖母の味|Hương vị của bà|Vì sao món ăn không giống của bà?;Thiếu một nguyên liệu;Nấu quá lâu;Dùng nồi mới
+祖母が亡くなって以来、あのスープを飲んでいませんでした。|Từ khi bà mất, tôi chưa được uống lại món canh ấy.
+ある日、古いノートをもとに、自分で作ってみました。|Một hôm, dựa theo cuốn sổ cũ, tôi thử tự nấu.
+書いてあるとおりに作ったのに、味が違います。|Tôi nấu đúng như đã ghi, vậy mà vị vẫn khác.
+母に相談したところ、材料が一つ足りないと言われました。|Hỏi mẹ thì mẹ bảo thiếu một nguyên liệu.
+もう一度作って、一口飲んだとき、涙が出ました。|Tôi nấu lại, và khi uống một ngụm thì nước mắt trào ra.
+私にとって、それは家族の思い出の味なのです。|Đối với tôi, đó là hương vị của ký ức gia đình.
+# 3|会社を辞める日|Ngày nghỉ việc|Sau khi nghỉ việc, nhân vật làm gì?;Mở quán cà phê nhỏ;Đi du học;Chuyển công ty khác
+十年働いた会社を、今日辞めることになりました。|Hôm nay tôi nghỉ ở công ty đã làm suốt mười năm.
+安定した仕事だから、両親は反対しました。|Vì là công việc ổn định nên bố mẹ tôi phản đối.
+しかし、若いうちに夢を実現したかったのです。|Nhưng tôi muốn thực hiện ước mơ khi còn trẻ.
+来月から、小さな喫茶店を始めるつもりです。|Từ tháng sau tôi định mở một quán cà phê nhỏ.
+失敗するかもしれませんが、後悔はしないでしょう。|Có thể sẽ thất bại, nhưng chắc tôi sẽ không hối hận.
+同僚が花をくれて、笑顔で送ってくれました。|Đồng nghiệp tặng hoa và tươi cười tiễn tôi.
+# 3|ごみの日|Ngày đổ rác|Vì sao túi rác bị để lại?;Phân loại sai;Đổ muộn giờ;Túi bị rách
+日本へ来たばかりのころ、ごみの出し方が分かりませんでした。|Hồi mới sang Nhật, tôi không biết cách đổ rác.
+この町では、ごみを種類によって分けることになっています。|Ở khu này có quy định phân loại rác theo từng loại.
+ある朝、私の袋だけが残されていました。|Một buổi sáng, chỉ có túi của tôi bị để lại.
+燃えるごみに、瓶を入れてしまったせいです。|Là do tôi lỡ bỏ chai vào rác đốt được.
+隣の人が、親切に表を見せながら説明してくれました。|Người hàng xóm tốt bụng vừa cho xem bảng vừa giải thích.
+今では、私が新しい留学生に教えています。|Bây giờ thì tôi là người chỉ cho các du học sinh mới.
+# 3|山の天気|Thời tiết trên núi|Họ làm gì khi trời xấu đi?;Dừng lại rồi quay về;Tiếp tục leo;Gọi cứu hộ
+友人と二人で、初めて高い山に登りました。|Tôi cùng một người bạn lần đầu leo một ngọn núi cao.
+天気予報によると、一日中晴れるということでした。|Theo dự báo thời tiết thì cả ngày sẽ nắng.
+ところが、途中で急に空が暗くなってきました。|Thế nhưng giữa đường trời bỗng tối sầm lại.
+頂上はもう近かったので、私は登り続けたかったです。|Vì đỉnh đã gần nên tôi muốn leo tiếp.
+友人は「命より大切なものはない」と言って、止めました。|Bạn tôi nói "Không gì quý hơn mạng sống" rồi ngăn lại.
+私たちが戻ったあと、山はひどい嵐になったそうです。|Nghe nói sau khi chúng tôi quay về, trên núi có bão lớn.
+# 3|機械を直す人|Người sửa máy|Ông Mori sửa đồ bằng gì?;Linh kiện lấy từ máy hỏng;Linh kiện mới mua;Đồ khách mang tới
+近所の森さんは、壊れた機械を何でも直してしまいます。|Ông Mori gần nhà tôi, máy hỏng gì cũng sửa được.
+新しい部品を買うかわりに、古い機械の部品を使います。|Thay vì mua linh kiện mới, ông dùng linh kiện của máy cũ.
+「捨てるくらいなら、直して使うほうがいい」と言います。|Ông nói "Nếu phải vứt đi thì thà sửa mà dùng".
+私も扇風機を持っていって、直し方を教えてもらいました。|Tôi cũng mang cái quạt máy đến và được ông chỉ cách sửa.
+自分で直した物は、買った物より大切に感じます。|Đồ tự mình sửa, tôi thấy quý hơn đồ đi mua.
+それ以来、壊れてもすぐには捨てないことにしています。|Từ đó, tôi giữ lệ là đồ hỏng cũng không vứt ngay.
+# 3|満員電車|Tàu đông|Người phụ nữ đã làm gì?;Nhường ghế cho nhân vật;Xin lỗi vì giẫm chân;Hỏi đường
+その日は朝から熱があって、気分が悪かったです。|Hôm đó tôi sốt từ sáng, trong người khó chịu.
+しかし、大事な会議があるので、休むわけにはいきませんでした。|Nhưng có cuộc họp quan trọng nên tôi không thể nghỉ.
+電車は込んでいて、ずっと立ちっぱなしでした。|Tàu đông, tôi phải đứng suốt.
+倒れそうになったとき、女の人が席を譲ってくれました。|Lúc tôi sắp ngã thì một người phụ nữ nhường ghế cho.
+お礼を言おうとしたら、もう次の駅で降りていました。|Tôi định cảm ơn thì người ấy đã xuống ở ga kế tiếp.
+今度は私が誰かを助ける番だと思っています。|Tôi nghĩ lần tới là đến lượt mình giúp ai đó.
+# 3|写真の中の町|Thị trấn trong ảnh|Nhân vật tìm thấy thị trấn nhờ đâu?;Hình ngọn tháp trong ảnh;Lời kể của mẹ;Tên ghi sau ảnh
+父の机の中から、古い写真が一枚出てきました。|Từ trong ngăn bàn của bố lộ ra một tấm ảnh cũ.
+若い父が、知らない町の前で笑っています。|Bố lúc trẻ đang cười trước một thị trấn lạ.
+場所を聞いても、父はもう忘れたと言うだけでした。|Hỏi ở đâu, bố chỉ nói là quên rồi.
+写真に写っている塔をもとに、インターネットで調べました。|Tôi tra trên internet, dựa vào ngọn tháp trong ảnh.
+そして去年の秋、父と一緒にその町を訪ねました。|Rồi mùa thu năm ngoái, tôi cùng bố đến thăm thị trấn đó.
+同じ場所で撮った二枚目の写真は、私の宝物です。|Tấm ảnh thứ hai chụp ở đúng chỗ cũ là báu vật của tôi.

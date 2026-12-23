@@ -1,0 +1,684 @@
+0|gặp|v
+1|màu xanh dương|a
+2|xanh dương, xanh|a
+3|màu đỏ|a
+4|đỏ|a
+5|sáng sủa, sáng|a
+6|mùa thu|w
+7|mở ra (tự mở)|v
+8|mở (cái gì)|v
+9|nâng lên, đưa lên|v
+10|buổi sáng|n
+11|bữa sáng|f
+12|ngày kia|n
+13|chân|b
+14|ngày mai|n
+15|chỗ kia, đằng kia|d
+16|chơi|v
+17|ấm áp|a
+18|đầu|b
+19|mới|a
+20|phía kia (lịch sự)|d
+21|nóng (thời tiết)|a
+22|nóng (sờ vào)|a
+23|dày|a
+24|phía kia (thân mật)|d
+25|sau, sau đó|n
+26|bạn, anh, chị|p
+27|anh trai (của mình)|p
+28|chị gái (của mình)|p
+29|kia (đứng trước danh từ)|d
+30|căn hộ cho thuê|h
+31|tắm (vòi sen), dội|v
+32|nguy hiểm|a
+33|ngọt|a
+34|không ... lắm|d
+35|mưa|w
+36|kẹo|f
+37|rửa, giặt|v
+38|có (đồ vật)|v
+39|đi bộ|v
+40|cái kia|d
+41|tốt, được|a
+42|tốt|a
+43|không|g
+44|nói|v
+45|nhà|h
+46|thế nào (lịch sự)|g
+47|đi|v
+48|mấy cái, mấy tuổi|n
+49|bao nhiêu tiền|n
+50|cái ao|w
+51|bác sĩ|b
+52|cái ghế|h
+53|bận rộn|a
+54|đau|b
+55|một|n
+56|một ngày|n
+57|nhất, số một|d
+58|khi nào|n
+59|ngày mồng 5, 5 ngày|n
+60|cùng nhau|d
+61|năm cái|n
+62|luôn luôn|d
+63|con chó|w
+64|bây giờ|n
+65|ý nghĩa|s
+66|em gái (của mình)|p
+67|ghét, khó chịu|a
+68|lối vào|m
+69|có, ở (người, con vật)|v
+70|cần|v
+71|cho vào|v
+72|màu sắc|a
+73|nhiều loại, đủ thứ|d
+74|trên|m
+75|phía sau|m
+76|mỏng, nhạt|a
+77|bài hát|e
+78|hát|e
+79|được sinh ra|v
+80|biển|w
+81|bán|v
+82|ồn ào|a
+83|áo khoác, áo ngoài|c
+84|bức tranh|e
+85|phim|e
+86|rạp chiếu phim|e
+87|tiếng Anh|s
+88|vâng, ừ|g
+89|nhà ga|m
+90|thang máy|m
+91|bút chì|s
+92|ngon|f
+93|nhiều|a
+94|to, lớn|a
+95|to, lớn (đứng trước danh từ)|a
+96|đông người|p
+97|mẹ|p
+98|bánh kẹo|f
+99|tiền|e
+100|thức dậy|v
+101|đặt, để|v
+102|vợ (của người khác)|p
+103|rượu|f
+104|cái đĩa|f
+105|ông|p
+106|dạy, chỉ cho|v
+107|chú, bác, cậu|p
+108|đẩy, ấn|v
+109|chậm, muộn|a
+110|trà|f
+111|nhà vệ sinh|h
+112|bố|p
+113|em trai (của mình)|p
+114|đàn ông, nam|p
+115|bé trai|p
+116|hôm kia|n
+117|năm kia|n
+118|người lớn|p
+119|bụng|b
+120|giống nhau|a
+121|anh trai (lịch sự)|p
+122|chị gái (lịch sự)|p
+123|bà|p
+124|cô, dì, bác gái|p
+125|bồn tắm, việc tắm|h
+126|cơm hộp|f
+127|nhớ, ghi nhớ|v
+128|chú cảnh sát|p
+129|nặng|a
+130|thú vị, hay|a
+131|bơi|e
+132|xuống (xe)|v
+133|kết thúc|v
+134|âm nhạc|e
+135|phụ nữ, nữ|p
+136|bé gái|p
+137|nước ngoài|m
+138|người nước ngoài|p
+139|công ty|s
+140|cầu thang|h
+141|mua sắm|e
+142|mua|v
+143|trả lại|v
+144|về (nhà)|v
+145|tốn, mất (tiền, thời gian)|v
+146|chìa khóa|h
+147|viết|v
+148|sinh viên, học sinh|s
+149|gọi (điện), treo, đeo (kính)|v
+150|cái ô, cái dù|c
+151|cho mượn|v
+152|gió|w
+153|cảm lạnh|b
+154|gia đình|p
+155|vị, người (lịch sự); cách làm|p
+156|trường học|s
+157|cốc, tách|f
+158|hộ gia đình|p
+159|góc, góc đường|m
+160|cặp, túi xách|c
+161|bình hoa|h
+162|giấy|s
+163|máy ảnh|e
+164|thứ Ba|n
+165|cay|f
+166|cơ thể|b
+167|mượn, vay|v
+168|nhẹ|a
+169|cà ri|f
+170|lịch|n
+171|sông|w
+172|sông lớn|w
+173|dễ thương|a
+174|chữ Hán|s
+175|cây|w
+176|màu vàng|a
+177|vàng (màu)|a
+178|tắt, biến mất|v
+179|nghe, hỏi|v
+180|phía bắc|m
+181|đàn ghi ta|e
+182|bẩn|a
+183|quán cà phê, quán nước|f
+184|tem thư|e
+185|vé|m
+186|hôm qua|n
+187|chín|n
+188|chín (九時, 九月)|n
+189|thịt bò|f
+190|sữa bò|f
+191|hôm nay|n
+192|phòng học|s
+193|anh chị em|p
+194|năm ngoái|n
+195|ghét, không thích|a
+196|cắt|v
+197|mặc (áo)|c
+198|đẹp, sạch|a
+199|ki-lô|n
+200|ki-lô-gam|n
+201|ki-lô-mét|n
+202|ngân hàng|m
+203|thứ Sáu|n
+204|thuốc|b
+205|hãy cho tôi|g
+206|trái cây|f
+207|miệng|b
+208|giày|c
+209|tất, vớ|c
+210|đất nước, quê|m
+211|trời nhiều mây|w
+212|trời trở mây|w
+213|tối|a
+214|lớp|s
+215|gam|n
+216|đến|v
+217|ô tô, xe|m
+218|màu đen|a
+219|đen|a
+220|cảnh sát|p
+221|sáng nay|n
+222|tắt, xóa|v
+223|đủ rồi, khá tốt|g
+224|kết hôn|p
+225|thứ Hai|n
+226|sảnh vào nhà|h
+227|khỏe mạnh|b
+228|năm (số 5)|n
+229|công viên|m
+230|ngã tư|m
+231|hồng trà, trà đen|f
+232|đồn cảnh sát nhỏ|m
+233|giọng nói|b
+234|áo khoác dài|c
+235|cà phê|f
+236|chỗ này, ở đây|d
+237|buổi chiều (sau 12 giờ)|n
+238|ngày mồng 9, 9 ngày|n
+239|chín cái|n
+240|buổi sáng (trước 12 giờ)|n
+241|trả lời|v
+242|phía này (lịch sự)|d
+243|phía này (thân mật)|d
+244|cốc thủy tinh|f
+245|năm nay|n
+246|từ, lời nói|s
+247|trẻ con|p
+248|này (đứng trước danh từ)|d
+249|cơm, bữa ăn|f
+250|bản sao, phô tô|s
+251|gặp khó khăn, bối rối|v
+252|cái này|d
+253|tháng này|n
+254|tuần này|n
+255|như thế này|d
+256|tối nay|n
+257|nào, để xem|g
+258|ví tiền|c
+259|cá|f
+260|trước, phía trước|m
+261|nở (hoa)|w
+262|bài văn|s
+263|giương (ô), che (ô)|v
+264|tạp chí|e
+265|đường (ăn)|f
+266|lạnh (thời tiết)|a
+267|năm sau nữa|n
+268|ba|n
+269|đi dạo|e
+270|bốn (四月)|n
+271|bốn|n
+272|muối|f
+273|tuy nhiên|d
+274|thời gian|n
+275|công việc|s
+276|từ điển|s
+277|yên tĩnh|a
+278|dưới|m
+279|bảy (七時, 七月)|n
+280|bảy|n
+281|câu hỏi|s
+282|xe đạp|m
+283|ô tô|m
+284|chết|v
+285|từ điển (từ cũ)|s
+286|bản thân|p
+287|đóng (tự đóng)|v
+288|đóng (cái gì)|v
+289|thắt, buộc|c
+290|vậy thì|g
+291|vậy thì (thân mật)|g
+292|bức ảnh|e
+293|áo sơ mi|c
+294|vòi sen|h
+295|mười|n
+296|mười cái|n
+297|giờ học|s
+298|bài tập về nhà|s
+299|giỏi|a
+300|bền, chắc|a
+301|nước tương|f
+302|nhà ăn|f
+303|biết|v
+304|màu trắng|a
+305|trắng|a
+306|báo|e
+307|thứ Tư|n
+308|hút, hít|v
+309|váy|c
+310|thích|a
+311|ít|a
+312|ngay lập tức|d
+313|một chút|d
+314|mát mẻ|a
+315|lò sưởi|h
+316|cái thìa|f
+317|thể thao|e
+318|quần dài|c
+319|sống (ở đâu)|v
+320|dép đi trong nhà|c
+321|làm|v
+322|ngồi|v
+323|lưng, chiều cao|b
+324|học sinh|s
+325|áo len|c
+326|xà phòng|h
+327|bộ vest|c
+328|chật, hẹp|a
+329|số không|n
+330|nghìn|n
+331|tháng trước|n
+332|tuần trước|n
+333|thầy cô, bác sĩ|s
+334|giặt giũ|h
+335|toàn bộ|d
+336|dọn dẹp|h
+337|và rồi|d
+338|và, rồi|d
+339|chỗ đó|d
+340|phía đó (lịch sự)|d
+341|phía đó (thân mật)|d
+342|bên ngoài|m
+343|đó (đứng trước danh từ)|d
+344|bên cạnh, gần|m
+345|bầu trời|w
+346|cái đó|d
+347|sau đó|d
+348|vậy thì (lịch sự)|g
+349|trường đại học|s
+350|đại sứ quán|m
+351|không sao, ổn|g
+352|rất thích|a
+353|quan trọng, quý|a
+354|nhà bếp|h
+355|vất vả, gay go|a
+356|cao, đắt|a
+357|nhiều|d
+358|taxi|m
+359|lấy ra, nộp|v
+360|đứng|v
+361|chiều dọc|m
+362|tòa nhà|m
+363|vui|a
+364|nhờ, gọi món|v
+365|thuốc lá|e
+366|có lẽ|d
+367|đồ ăn|f
+368|ăn|v
+369|trứng|f
+370|ai|p
+371|ai đó|p
+372|sinh nhật|n
+373|dần dần|d
+374|nhỏ|a
+375|nhỏ (đứng trước danh từ)|a
+376|gần|a
+377|khác, sai|v
+378|chỗ gần|m
+379|tàu điện ngầm|m
+380|bản đồ|m
+381|màu nâu|a
+382|bát ăn cơm|f
+383|vừa đúng|d
+384|một chút, hơi|d
+385|ngày mồng 1|n
+386|dùng|v
+387|mệt|v
+388|tiếp theo|n
+389|đến nơi|v
+390|cái bàn (học)|h
+391|làm ra, nấu|v
+392|bật (điện), gắn|v
+393|làm việc (cho công ty)|s
+394|chán, dở|a
+395|lạnh (sờ vào)|a
+396|mạnh|a
+397|tay|b
+398|băng, băng dính|h
+399|bàn (ăn)|h
+400|máy ghi âm băng|e
+401|ra ngoài|v
+402|lá thư|e
+403|có thể, làm được|v
+404|lối ra|m
+405|bài kiểm tra|s
+406|vậy thì|g
+407|trung tâm thương mại|m
+408|nhưng|d
+409|ra khỏi, đi ra|v
+410|ti vi|e
+411|thời tiết|w
+412|điện, đèn điện|h
+413|tàu điện|m
+414|điện thoại|e
+415|cửa (kiểu Nhật)|h
+416|cửa ra vào|h
+417|nhà vệ sinh|h
+418|như thế nào|d
+419|tại sao|d
+420|xin mời|g
+421|động vật|w
+422|cảm ơn (ngắn)|g
+423|xa|a
+424|ngày mồng 10, 10 ngày|n
+425|thỉnh thoảng|d
+426|đồng hồ|n
+427|ở đâu|d
+428|chỗ, nơi|m
+429|năm, tuổi|n
+430|thư viện|s
+431|phía nào (lịch sự)|d
+432|cái nào (trong hai)|d
+433|rất|d
+434|vị nào (lịch sự)|p
+435|bên cạnh, hàng xóm|m
+436|nào (đứng trước danh từ)|d
+437|bay|v
+438|dừng lại|v
+439|bạn bè|p
+440|thứ Bảy|n
+441|chim|w
+442|thịt gà|f
+443|lấy, cầm|v
+444|chụp (ảnh)|v
+445|cái nào (từ ba trở lên)|d
+446|con dao|f
+447|bên trong|m
+448|dài|a
+449|kêu, hót|v
+450|làm mất|v
+451|vì sao|d
+452|mùa hè|w
+453|nghỉ hè|n
+454|vân vân|d
+455|bảy cái|n
+456|ngày mồng 7, 7 ngày|n
+457|tên|p
+458|học (từ ai đó)|v
+459|xếp hàng|v
+460|xếp, bày ra|v
+461|trở thành|v
+462|cái gì (trước です, の)|d
+463|cái gì|d
+464|hai|n
+465|nhộn nhịp|a
+466|thịt|f
+467|phía tây|m
+468|Chủ nhật|n
+469|hành lý|c
+470|tin tức|e
+471|sân, vườn|h
+472|cởi|c
+473|nguội, âm ấm|a
+474|cà vạt|c
+475|con mèo|w
+476|ngủ|v
+477|quyển vở|s
+478|leo, trèo|v
+479|đồ uống|f
+480|uống|v
+481|lên xe, đi (xe)|v
+482|răng|b
+483|bữa tiệc|e
+484|vâng|g
+485|gạt tàn|h
+486|đi vào|v
+487|bưu thiếp|e
+488|mặc (quần), đi (giày)|c
+489|cái hộp|h
+490|cây cầu|m
+491|đũa|f
+492|bắt đầu (tự bắt đầu)|v
+493|lúc đầu|n
+494|sự bắt đầu|n
+495|lần đầu tiên|d
+496|chạy|v
+497|xe buýt|m
+498|bơ|f
+499|20 tuổi|n
+500|làm việc|s
+501|tám|n
+502|ngày 20, 20 ngày|n
+503|hoa|w
+504|mũi|b
+505|câu chuyện|e
+506|nói chuyện|v
+507|sớm|a
+508|nhanh|a
+509|mùa xuân|w
+510|dán|v
+511|trời nắng đẹp|w
+512|trời quang, nắng lên|w
+513|rưỡi, nửa|n
+514|buổi tối|n
+515|bánh mì|f
+516|khăn tay|c
+517|số, số hiệu|n
+518|bữa tối|f
+519|một nửa|n
+520|phía đông|m
+521|kéo|v
+522|chơi (đàn)|e
+523|thấp|a
+524|máy bay|m
+525|bên trái|m
+526|người|p
+527|một cái|n
+528|một tháng|n
+529|một người, một mình|p
+530|rảnh rỗi|a
+531|trăm|n
+532|bệnh viện|b
+533|bệnh|b
+534|buổi trưa, ban ngày|n
+535|bữa trưa|f
+536|rộng|a
+537|cuộn phim|e
+538|phong bì|e
+539|bể bơi|e
+540|cái nĩa|f
+541|thổi|w
+542|quần áo|c
+543|hai cái|n
+544|thịt lợn|f
+545|hai người|p
+546|ngày mồng 2, 2 ngày|n
+547|béo, to (tròn)|a
+548|mùa đông|w
+549|rơi (mưa, tuyết)|w
+550|cũ|a
+551|bồn tắm|h
+552|đoạn văn, câu văn|s
+553|trang (sách)|s
+554|kém, dở|a
+555|giường|h
+556|thú cưng|w
+557|căn phòng|h
+558|vùng, khu quanh đây|m
+559|cây bút|s
+560|việc học|s
+561|tiện lợi|a
+562|mũ, nón|c
+563|bút bi|s
+564|cái khác, ngoài ra|d
+565|túi áo, túi quần|c
+566|muốn có|a
+567|hòm thư|m
+568|gầy, mảnh|a
+569|cúc áo, nút bấm|c
+570|khách sạn|m
+571|quyển sách|s
+572|giá sách|h
+573|sự thật, thật|d
+574|mỗi sáng|n
+575|hàng tháng|n
+576|mỗi tháng|n
+577|mỗi tuần|n
+578|mỗi ngày|n
+579|hàng năm|n
+580|mỗi năm|n
+581|mỗi tối|n
+582|trước, phía trước|m
+583|rẽ, cong|m
+584|dở, không ngon|f
+585|lại, lần nữa|d
+586|vẫn, chưa|d
+587|thị trấn, khu phố|m
+588|đợi|v
+589|thẳng|m
+590|que diêm|h
+591|cửa sổ|h
+592|tròn (hình cầu)|a
+593|tròn (hình phẳng)|a
+594|vạn, mười nghìn|n
+595|bút máy|s
+596|đánh (răng), chà|v
+597|bên phải|m
+598|ngắn|a
+599|nước|f
+600|cửa hàng|m
+601|cho xem|v
+602|con đường|m
+603|ngày mồng 3, 3 ngày|n
+604|ba cái|n
+605|màu xanh lá|a
+606|mọi người (lịch sự)|p
+607|phía nam|m
+608|tai|b
+609|nhìn, xem|v
+610|xem (phim, kịch)|e
+611|mọi người, tất cả|p
+612|ngày mồng 6, 6 ngày|n
+613|bên kia, phía đối diện|m
+614|khó|a
+615|sáu cái|n
+616|làng|m
+617|mắt|b
+618|mét|n
+619|kính mắt|c
+620|đã, rồi|d
+621|một lần nữa|d
+622|thứ Năm|n
+623|cầm, có|v
+624|hơn nữa|d
+625|đồ vật|h
+626|cổng|m
+627|vấn đề, bài toán|s
+628|cửa hàng rau|m
+629|rau|f
+630|dễ|a
+631|rẻ|a
+632|ngày nghỉ|n
+633|nghỉ|v
+634|tám cái|n
+635|núi|w
+636|làm (thân mật)|v
+637|chiều tối|n
+638|bữa tối|f
+639|bưu điện|m
+640|tối qua|n
+641|nổi tiếng|a
+642|tuyết|w
+643|đi (văn viết)|v
+644|chậm rãi, thong thả|d
+645|ngày mồng 8, 8 ngày|n
+646|quần áo kiểu Âu|c
+647|thường, tốt|d
+648|bên cạnh, chiều ngang|m
+649|ngày mồng 4, 4 ngày|n
+650|bốn cái|n
+651|gọi, mời|v
+652|đọc|v
+653|ban đêm, buổi tối|n
+654|yếu|a
+655|tháng sau|n
+656|tuần sau|n
+657|năm sau|n
+658|đài ra-đi-ô|e
+659|máy cát-xét có đài|e
+660|máy cát-xét có đài|e
+661|tuyệt vời, lộng lẫy|a
+662|du học sinh|s
+663|bố mẹ|p
+664|món ăn, việc nấu ăn|f
+665|du lịch|e
+666|số không|n
+667|tủ lạnh|h
+668|đĩa hát|e
+669|nhà hàng|f
+670|luyện tập|s
+671|hành lang|h
+672|sáu|n
+673|áo sơ mi công sở|c
+674|trẻ|a
+675|hiểu|v
+676|quên|v
+677|tôi (trang trọng)|p
+678|tôi|p
+679|đưa, trao|v
+680|băng qua|v
+681|xấu, tệ|a
+682|hơn (so sánh)|d
+683|phía, hướng (so sánh)|d

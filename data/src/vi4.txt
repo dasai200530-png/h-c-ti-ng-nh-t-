@@ -1,0 +1,640 @@
+684|a, à|g
+685|như thế kia|d
+686|chào hỏi|g
+687|khoảng giữa, trong lúc|n
+688|hợp, khớp|v
+689|em bé|p
+690|lên, tăng lên|v
+691|em bé sơ sinh|p
+692|trống ra|v
+693|phụ kiện, trang sức|c
+694|cho, tặng|v
+695|nông|a
+696|vị|f
+697|châu Á|m
+698|ngày mai (trang trọng)|n
+699|trò chơi, việc chơi|e
+700|tụ tập|v
+701|thu thập, tập hợp|v
+702|phát thanh viên|s
+703|châu Phi|m
+704|nước Mỹ|m
+705|xin lỗi|v
+706|cồn, đồ uống có cồn|f
+707|việc làm thêm|s
+708|yên tâm|a
+709|an toàn|a
+710|như thế kia (đứng trước danh từ)|d
+711|hướng dẫn|m
+712|trở xuống|n
+713|ngoài ra, trừ|d
+714|y học|s
+715|sống|v
+716|ý kiến|s
+717|hòn đá|w
+718|bắt nạt|v
+719|trở lên|n
+720|vội, gấp|v
+721|làm (khiêm nhường)|v
+722|nhận, ăn uống (khiêm nhường)|v
+723|một lần|n
+724|hết sức mình|d
+725|đầy; một cốc|d
+726|sợi chỉ|h
+727|trong vòng|n
+728|vùng quê|m
+729|cầu nguyện|v
+730|đi, đến, ở (tôn kính)|v
+731|trồng (cây)|w
+732|thăm, hỏi (khiêm nhường)|v
+733|quầy tiếp tân|m
+734|nhận, dự (thi)|s
+735|chuyển động, chạy (máy)|v
+736|lời nói dối|g
+737|bên trong, nhà mình|h
+738|đánh, gõ|v
+739|đẹp|a
+740|chép lại, chụp|v
+741|chuyển sang|v
+742|cánh tay|b
+743|ngon, giỏi|a
+744|mặt sau|m
+745|quầy bán hàng|m
+746|vui mừng|a
+747|ừ|g
+748|lái xe|m
+749|tài xế|m
+750|vận động, tập thể dục|e
+751|thang cuốn|m
+752|cành cây|w
+753|chọn|v
+754|ngại, giữ ý|g
+755|đi, đến, ở (tôn kính)|v
+756|lời chúc mừng, quà mừng|e
+757|xe máy|m
+758|nhờ có|d
+759|buồn cười, lạ|a
+760|trăm triệu|n
+761|sân thượng|h
+762|món quà|e
+763|gửi, tiễn|v
+764|bị muộn|v
+765|đánh thức|v
+766|tổ chức, tiến hành|v
+767|nổi giận|v
+768|tủ âm tường|h
+769|cô gái, con gái (của người khác)|p
+770|nhà (của ông/bà)|h
+771|rơi, trượt (thi)|v
+772|nói (tôn kính)|v
+773|chồng (của mình)|p
+774|tiền thối lại|e
+775|âm thanh, tiếng động|e
+776|đánh rơi|v
+777|điệu múa|e
+778|nhảy múa|e
+779|ngạc nhiên|v
+780|lễ hội|e
+781|thăm người ốm|b
+782|quà lưu niệm|e
+783|nhớ ra|v
+784|nghĩ|v
+785|đồ chơi|e
+786|mặt trước|m
+787|cha mẹ|p
+788|xuống|v
+789|bẻ gãy, gấp|v
+790|lời cảm ơn, quà cảm ơn|g
+791|bị gãy|v
+792|kết thúc, phần cuối|n
+793|rèm cửa|h
+794|bờ biển|w
+795|cuộc họp|s
+796|phòng họp|s
+797|hội trường, nơi tổ chức|m
+798|hội thoại|s
+799|lúc về, đường về|m
+800|thay đổi (cái gì)|v
+801|khoa học|s
+802|cái gương|h
+803|trang trí|h
+804|hỏa hoạn|w
+805|khí ga|h
+806|xăng|m
+807|trạm xăng|m
+808|cứng, chắc|a
+809|cứng (đá, kim loại)|a
+810|cứng, đặc|a
+811|hình dạng|a
+812|dọn cất|h
+813|trưởng nhóm, trưởng khoa phòng|s
+814|thắng|e
+815|dáng vẻ, bộ dạng|c
+816|vợ (của mình)|p
+817|buồn|a
+818|nhất định|d
+819|người giàu|p
+820|người giàu|p
+821|cô ấy, bạn gái|p
+822|bức tường|h
+823|bận tâm|v
+824|tóc|b
+825|nhai, cắn|v
+826|đi học, đi làm (đều đặn)|v
+827|kính (cửa)|h
+828|anh ấy, bạn trai|p
+829|họ|p
+830|khô|v
+831|thay cho, đổi lại|d
+832|thay đổi (tự đổi)|v
+833|suy nghĩ|v
+834|quan hệ, liên quan|p
+835|nữ y tá (từ cũ)|b
+836|đơn giản|a
+837|tinh thần, tâm trạng|b
+838|cơ hội|s
+839|nguy hiểm|a
+840|nghe thấy|v
+841|tàu hỏa hơi nước|m
+842|kỹ thuật|s
+843|mùa|w
+844|quy tắc|s
+845|chắc chắn|d
+846|lụa|c
+847|nghiêm khắc|a
+848|tâm trạng, cảm giác trong người|b
+849|được quyết định|v
+850|cậu, em|p
+851|quyết định|v
+852|cảm xúc|b
+853|áo kimono|c
+854|khách|p
+855|gấp, đột ngột|a
+856|tàu nhanh|m
+857|giáo dục|s
+858|nhà thờ|m
+859|cạnh tranh|s
+860|sự hứng thú|e
+861|hàng xóm, gần nhà|m
+862|tình trạng, sức khỏe|b
+863|không khí|w
+864|sân bay|m
+865|cỏ|w
+866|cho tôi (tôn kính)|v
+867|cổ|b
+868|đám mây|w
+869|so sánh|v
+870|cho tôi|v
+871|trời tối, hết (năm)|w
+872|cậu (gọi sau tên)|p
+873|lông, tóc|b
+874|kế hoạch|s
+875|kinh nghiệm|s
+876|kinh tế|s
+877|cảnh sát|p
+878|bánh ngọt|f
+879|vết thương|b
+880|phong cảnh|w
+881|cục tẩy|s
+882|nhà trọ|h
+883|tuyệt đối không|d
+884|tuy nhiên|d
+885|tuy nhiên|d
+886|nguyên nhân|s
+887|cãi nhau, đánh nhau|p
+888|nghiên cứu|s
+889|phòng nghiên cứu|s
+890|tham quan|e
+891|đứa con, đứa trẻ|p
+892|như thế này|d
+893|ngoại ô|m
+894|bài giảng|s
+895|công nghiệp|s
+896|trường cấp ba|s
+897|học sinh cấp ba|s
+898|nhà máy|s
+899|hiệu trưởng|s
+900|giao thông|m
+901|giảng đường|s
+902|trường trung học phổ thông|s
+903|công chức|s
+904|quốc tế|s
+905|trái tim, tấm lòng|b
+906|chồng (của người khác)|p
+907|hỏng hóc|h
+908|biết (tôn kính)|v
+909|câu trả lời|s
+910|bữa thịnh soạn|f
+911|việc, chuyện|d
+912|chim nhỏ|w
+913|hôm trước, mới đây|n
+914|dạo này|n
+915|nhỏ, chi tiết|a
+916|rác|h
+917|đông đúc|m
+918|gạo|f
+919|xem (tôn kính)|v
+920|từ bây giờ|n
+921|đáng sợ|a
+922|làm hỏng|v
+923|bị hỏng|v
+924|buổi hòa nhạc|e
+925|lần tới, lần này|n
+926|máy tính|s
+927|máy tính|s
+928|đêm nay|n
+929|gần đây|n
+930|cuối cùng|n
+931|đầu tiên|n
+932|con dốc|m
+933|tìm|v
+934|hạ xuống, giảm|v
+935|thịnh hành, sôi nổi|a
+936|hạ (cái gì) xuống|v
+937|biếu, tặng (khiêm nhường)|v
+938|lúc nãy|n
+939|cô đơn, buồn|a
+940|tháng sau nữa|n
+941|tuần sau nữa|n
+942|món rau trộn|f
+943|làm ồn|v
+944|sờ, chạm|v
+945|ngành công nghiệp|s
+946|dép xăng đan|c
+947|bánh mì kẹp|f
+948|đáng tiếc|a
+949|thành phố|m
+950|chữ|s
+951|trận đấu|e
+952|cách làm|s
+953|mắng|v
+954|kỳ thi|s
+955|tai nạn|m
+956|động đất|w
+957|thời đại|n
+958|đồ lót|c
+959|sự chuẩn bị|h
+960|chắc chắn, vững vàng|d
+961|thất bại|s
+962|từ điển|s
+963|hàng hóa|m
+964|một lúc|n
+965|hòn đảo|w
+966|người dân thành phố|p
+967|văn phòng|s
+968|xã hội|s
+969|giám đốc|s
+970|vướng, làm phiền|g
+971|mứt|f
+972|tự do|a
+973|tập quán, thói quen|s
+974|địa chỉ|m
+975|nhu đạo|e
+976|đủ|d
+977|tham dự, có mặt|s
+978|xuất phát|m
+979|sở thích|e
+980|chuẩn bị|s
+981|giới thiệu|g
+982|trường tiểu học|s
+983|tiểu thuyết|e
+984|lời mời|e
+985|đồng ý, nắm rõ|g
+986|tương lai|n
+987|bữa ăn, dùng bữa|f
+988|thực phẩm|f
+989|phụ nữ|p
+990|thông báo|v
+991|tra cứu, điều tra|v
+992|dân số|s
+993|đền thần đạo|m
+994|tốt bụng|a
+995|lo lắng|a
+996|tòa soạn báo|s
+997|bơi lội|e
+998|nước máy|h
+999|khá là, rất|d
+1000|toán học|s
+1001|bộ com lê|c
+1002|va li|c
+1003|quá, vượt quá|v
+1004|vắng, trống; đói (bụng)|v
+1005|màn chiếu|e
+1006|kinh khủng, tuyệt|a
+1007|tiến lên|v
+1008|hoàn toàn|d
+1009|thẳng một mạch, vụt|d
+1010|bít tết|f
+1011|vứt bỏ|v
+1012|dàn âm thanh|e
+1013|cát|w
+1014|tuyệt vời|a
+1015|trượt|v
+1016|góc (trong phòng)|h
+1017|xong|v
+1018|kẻ móc túi|p
+1019|thế là, liền|d
+1020|sinh hoạt, cuộc sống|h
+1021|sản xuất|s
+1022|chính trị|s
+1023|phương Tây|m
+1024|thế giới|m
+1025|chỗ ngồi|m
+1026|giải thích|s
+1027|lưng|b
+1028|nhất định (mong muốn)|d
+1029|chăm sóc|p
+1030|đường kẻ, tuyến|m
+1031|hoàn toàn không|d
+1032|chiến tranh|s
+1033|đàn anh, đàn chị|p
+1034|như vậy|d
+1035|bàn bạc, xin lời khuyên|s
+1036|nuôi, trồng|v
+1037|tốt nghiệp|s
+1038|ông (của mình)|p
+1039|phần mềm; mềm|s
+1040|bà (của mình)|p
+1041|vì thế|d
+1042|hơn nữa|d
+1043|đến mức đó|d
+1044|sắp, sắp sửa|d
+1045|như thế|d
+1046|đến thế|d
+1047|xuất viện|b
+1048|sinh viên đại học|s
+1049|quan trọng|a
+1050|đại khái|d
+1051|thường thường|d
+1052|kiểu, loại|d
+1053|khá, đáng kể|d
+1054|bão|w
+1055|ngã, đổ|v
+1056|vì vậy|d
+1057|chắc chắn, hình như|a
+1058|cộng thêm|v
+1059|đến thăm|v
+1060|hỏi|v
+1061|đúng|a
+1062|chiếu tatami|h
+1063|dựng lên|v
+1064|xây|v
+1065|ví dụ|d
+1066|cái kệ|h
+1067|niềm vui, sự mong chờ|e
+1068|tận hưởng|v
+1069|thi thoảng|d
+1070|vì, để|d
+1071|không được|g
+1072|đủ|v
+1073|nam giới|p
+1074|sưởi ấm|h
+1075|máu|b
+1076|kiểm tra|s
+1077|sức, lực|b
+1078|chẳng chút nào|d
+1079|bé (gọi sau tên)|p
+1080|chú ý|g
+1081|trường cấp hai|s
+1082|tiêm|b
+1083|bãi đỗ xe|m
+1084|địa lý|s
+1085|bắt giữ|v
+1086|mặt trăng|w
+1087|dính, có kèm|v
+1088|ngâm, muối|f
+1089|điều kiện, sự thuận tiện|s
+1090|truyền đạt|v
+1091|tiếp tục (tự tiếp diễn)|v
+1092|tiếp tục (làm)|v
+1093|gói, bọc|v
+1094|vợ (của mình)|p
+1095|dự định|d
+1096|câu (cá)|e
+1097|dẫn theo|v
+1098|lịch sự, cẩn thận|a
+1099|sách giáo khoa|s
+1100|phù hợp|a
+1101|hết mức có thể|d
+1102|giúp đỡ|v
+1103|quần vợt|e
+1104|găng tay|c
+1105|chùa|m
+1106|điểm|s
+1107|nhân viên cửa hàng|s
+1108|dự báo thời tiết|w
+1109|đèn điện|h
+1110|điện báo|e
+1111|triển lãm|e
+1112|thủ đô (Tokyo)|m
+1113|dụng cụ|h
+1114|cuối cùng thì|d
+1115|vườn thú|e
+1116|đằng xa|m
+1117|đi qua|m
+1118|đặc biệt là|d
+1119|đặc biệt|a
+1120|tiệm cắt tóc nam|m
+1121|giữa đường, giữa chừng|m
+1122|tàu tốc hành|m
+1123|giao đến|v
+1124|trọ lại|v
+1125|dừng (cái gì) lại|v
+1126|đổi, thay|v
+1127|kẻ trộm|p
+1128|ào ào, liên tục|d
+1129|sửa|v
+1130|được sửa xong|v
+1131|khỏi bệnh|b
+1132|khá, mãi (không)|d
+1133|khóc|v
+1134|bị mất, hết|v
+1135|qua đời|v
+1136|ném|v
+1137|làm (tôn kính)|v
+1138|reo, kêu|v
+1139|càng ... càng tốt|d
+1140|ra là vậy|g
+1141|quen với|v
+1142|mùi|f
+1143|đắng|f
+1144|nhà hai tầng|h
+1145|chạy trốn|v
+1146|nhật ký|s
+1147|nhập viện|b
+1148|nhập học|s
+1149|giống|v
+1150|búp bê|e
+1151|ăn trộm|v
+1152|bôi, sơn|v
+1153|bị ướt|v
+1154|giá cả|e
+1155|sốt, nhiệt|b
+1156|nhiệt tình, chăm chú|a
+1157|ngủ dậy muộn|h
+1158|buồn ngủ|b
+1159|ngủ|v
+1160|còn lại|v
+1161|cổ họng|b
+1162|đổi tàu xe|m
+1163|phương tiện đi lại|m
+1164|lá cây|w
+1165|trường hợp|d
+1166|việc bán thời gian|s
+1167|gấp đôi|n
+1168|xem (khiêm nhường)|v
+1169|nha sĩ|b
+1170|vận chuyển|v
+1171|bắt đầu (việc gì)|v
+1172|địa điểm|m
+1173|chắc hẳn là|d
+1174|xấu hổ|a
+1175|máy tính cá nhân|s
+1176|phát âm|s
+1177|rõ ràng|d
+1178|ngắm hoa anh đào|e
+1179|rừng thưa|w
+1180|trả tiền|v
+1181|chương trình (ti vi)|e
+1182|phản đối, ngược lại|s
+1183|túi xách tay|c
+1184|ngày, mặt trời|n
+1185|lửa|w
+1186|đàn piano|e
+1187|lạnh đi, nguội|v
+1188|ánh sáng|w
+1189|tỏa sáng|w
+1190|ngăn kéo|h
+1191|rút ra (tiền)|v
+1192|râu|b
+1193|sân bay|m
+1194|lâu rồi mới|g
+1195|bảo tàng mỹ thuật|e
+1196|vô cùng|d
+1197|giật mình|v
+1198|chuyển nhà|h
+1199|cần thiết|a
+1200|tồi tệ|a
+1201|mở ra, tổ chức|v
+1202|tòa nhà cao tầng|m
+1203|ban ngày|n
+1204|nghỉ trưa|n
+1205|nhặt|v
+1206|máy fax|s
+1207|tăng lên|v
+1208|sâu|a
+1209|phức tạp|a
+1210|ôn tập|s
+1211|trưởng phòng|s
+1212|bình thường|a
+1213|quả nho|f
+1214|béo lên|b
+1215|chăn đệm|h
+1216|thuyền|m
+1217|bất tiện|a
+1218|giẫm lên|v
+1219|bắt đầu mưa|w
+1220|quà tặng|e
+1221|văn hóa|s
+1222|văn học|s
+1223|ngữ pháp|s
+1224|khác, riêng|a
+1225|chuông|h
+1226|lạ, kỳ quặc|a
+1227|hồi âm, trả lời|g
+1228|ngoại thương|s
+1229|phát sóng|e
+1230|luật pháp|s
+1231|tôi, tớ (nam)|p
+1232|ngôi sao|w
+1233|mức độ|d
+1234|hầu hết|d
+1235|khen|v
+1236|biên dịch|s
+1237|đi, đến (khiêm nhường)|v
+1238|thua|e
+1239|nghiêm túc, chăm chỉ|a
+1240|trước tiên|d
+1241|hoặc là|d
+1242|nhầm|v
+1243|kịp giờ|v
+1244|xung quanh|m
+1245|quay, đi vòng|v
+1246|truyện tranh|e
+1247|chính giữa|m
+1248|nhìn thấy được|v
+1249|hồ nước|w
+1250|tương miso|f
+1251|được tìm thấy|v
+1252|tìm thấy|v
+1253|mọi người|p
+1254|cảng|m
+1255|hướng tới|v
+1256|đón|v
+1257|ngày xưa|n
+1258|côn trùng|w
+1259|con trai (của mình)|p
+1260|con gái (của mình)|p
+1261|quá sức, không thể|a
+1262|ăn, uống (tôn kính)|v
+1263|hiếm|a
+1264|thưa, nói (khiêm nhường)|v
+1265|tên là, nói (khiêm nhường)|v
+1266|sắp|d
+1267|nếu|d
+1268|tất nhiên|d
+1269|nhất (trang trọng)|d
+1270|quay lại|v
+1271|vải bông|c
+1272|nhận|v
+1273|rừng|w
+1274|nướng|f
+1275|lời hứa, cuộc hẹn|g
+1276|có ích|v
+1277|cháy, chín (nướng)|f
+1278|hiền, dịu dàng|a
+1279|gầy đi|b
+1280|cuối cùng cũng|d
+1281|quả nhiên|d
+1282|quả nhiên (thân mật)|d
+1283|tạnh, ngừng|w
+1284|bỏ, thôi|v
+1285|mềm|a
+1286|nước nóng|h
+1287|xuất khẩu|s
+1288|nhập khẩu|s
+1289|ngón tay|b
+1290|nhẫn|c
+1291|giấc mơ, ước mơ|b
+1292|rung lắc|w
+1293|việc, công dụng|s
+1294|chuẩn bị sẵn|s
+1295|việc bận|s
+1296|bị bẩn|v
+1297|chuẩn bị bài|s
+1298|dự định, lịch|s
+1299|đặt trước|s
+1300|ghé vào|v
+1301|vui mừng|v
+1302|được, tốt (lịch sự)|g
+1303|lý do|s
+1304|sử dụng|s
+1305|cả hai|d
+1306|nhà trọ kiểu Nhật|m
+1307|vắng nhà|h
+1308|máy lạnh|h
+1309|lịch sử|s
+1310|quầy thu ngân|m
+1311|báo cáo|s
+1312|báo cáo|s
+1313|liên lạc|s
+1314|máy đánh chữ điện tử|s
+1315|đun sôi|v
+1316|chia tay|v
+1317|sôi|v
+1318|lý do, ý nghĩa|d
+1319|đồ bỏ quên|h
+1320|cười|v
+1321|tỉ lệ|n
+1322|bị vỡ|v
+1323|cách bơi|e

@@ -1,0 +1,17 @@
+name = "ai-tieng-nhat"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[ai]
+binding = "AI"
+
+[vars]
+# Đổi thành địa chỉ trang của bạn, chỉ phần tên miền, ví dụ https://tenban.github.io
+ORIGINS = "https://dasai200530-png.github.io,http://localhost:4173"
+MODEL = "@cf/google/gemma-4-26b-a4b-it"
+
+# mỗi địa chỉ mạng được 12 lượt mỗi phút
+[[ratelimits]]
+name = "LIMIT"
+namespace_id = "1001"
+simple = { limit = 12, period = 60 }
