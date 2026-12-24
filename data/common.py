@@ -101,6 +101,9 @@ def load_vocab(levels):
         rows = []
         for r in csv.DictReader(open(f"{OPEN}/jlpt/original_data/n{lv}.csv", encoding="utf8")):
             key = (nf(r["kana"]), nf(r["kanji"] or ""))
+            # nghĩa tiếng Việt đi theo số thứ tự dòng: chỗ này đã soạn cho ほぼ, đổi đi là lệch nghĩa mọi từ phía sau
+            if lv == 3 and key == ("あら", "粗"):
+                key = ("ほぼ", "略")
             if key in seen:
                 continue
             seen.add(key)

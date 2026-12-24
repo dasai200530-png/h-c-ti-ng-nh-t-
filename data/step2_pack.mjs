@@ -23,7 +23,7 @@ await Promise.all(Array.from({ length: 4 }, async () => {
     const x = list[k++], o = `${W}/mp3/${x.ref}.mp3`;
     if (existsSync(o)) continue;
     const f = x.human ? `${O}/tofugu/lib/mp3/${x.human}` : `${W}/wav/${x.ref}.wav`;
-    await run(["-v", "error", "-y", "-i", f, "-af", "loudnorm=I=-18:TP=-2", "-ac", "1", "-ar", "24000", "-c:a", "libmp3lame", "-b:a", "32k", o]);
+    await run(["-v", "error", "-y", "-i", f, "-af", "loudnorm=I=-18:TP=-2", "-ac", "1", "-ar", "24000", "-c:a", "libmp3lame", "-b:a", "64k", o]);
   }
 }));
 const idx = {}, v0 = existsSync(W + "/v0.json") ? JSON.parse(readFileSync(W + "/v0.json", "utf8")) : {};

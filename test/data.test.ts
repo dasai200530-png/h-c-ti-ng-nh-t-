@@ -15,7 +15,8 @@ function spoken(x: Spoken, name: string) {
   const [p, off, len, v0] = x.a;
   expect(size.has(p), name + " gói " + p).toBe(true);
   expect(off + len, name).toBeLessThanOrEqual(size.get(p)!);
-  expect(len, name).toBeGreaterThan(300);
+  // nén dưới khoảng 48 kbps là tiếng méo, người mới không nghe ra âm
+  expect(len / (x.g.reduce((s, d) => s + d, 0) / 100), name + " bị nén quá mạnh").toBeGreaterThan(6000);
   expect(v0, name).toBeGreaterThanOrEqual(0);
   expect(x.g.length, name + " mốc nhịp").toBe(x.m.length + 1);
   expect(Math.min(...x.g.slice(1)), name + " nhịp dài hơn 0").toBeGreaterThan(0);
