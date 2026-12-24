@@ -24,7 +24,7 @@ function Offline() {
   const all = course.packs.length;
   if (inClaude()) return <p>Bản chạy thử trong Claude luôn cần mạng. Bản đặt trên trang web riêng mới cài và dùng được khi mất mạng.</p>;
   if (!canSave()) return <p>Trình duyệt này không cho lưu âm thanh. Hãy dùng Chrome, Edge hoặc Safari mới.</p>;
-  return got >= all ? <p class="good">Đã lưu đủ âm thanh. Bạn học được cả khi mất mạng.</p> : <><p>Bài học và bài ôn đã lưu sẵn. Tải thêm âm thanh (khoảng {Math.round(all * 0.07)} MB) để nghe và chấm giọng khi mất mạng.</p>{job ? <Bar v={Math.max(0, got) / all} label="Tải âm thanh" /> : <button class="btn soft" onClick={() => { download(); tell(); }}>{got > 0 ? "Tải tiếp" : "Tải âm thanh"} ({Math.max(0, got)}/{all})</button>}</>;
+  return got >= all ? <p class="good">Đã lưu đủ âm thanh. Bạn học được cả khi mất mạng.</p> : <><p>Bài học và bài ôn đã lưu sẵn. Tải thêm âm thanh (khoảng {Math.round(all * 0.16)} MB) để nghe và chấm giọng khi mất mạng.</p>{job ? <Bar v={Math.max(0, got) / all} label="Tải âm thanh" /> : <button class="btn soft" onClick={() => { download(); tell(); }}>{got > 0 ? "Tải tiếp" : "Tải âm thanh"} ({Math.max(0, got)}/{all})</button>}</>;
 }
 
 export function Settings() {
@@ -89,7 +89,7 @@ export function Sources() {
           <li>Danh sách từ JLPT của <A h="https://www.tanos.co.uk/jlpt/">Jonathan Waller</A>, qua <A h="https://github.com/stephenmk/yomitan-jlpt-vocab">yomitan-jlpt-vocab</A>, CC BY-SA 4.0.</li>
           <li><A h="https://www.edrdg.org/wiki/index.php/KANJIDIC_Project">KANJIDIC</A> của EDRDG (âm On, Kun), CC BY-SA 4.0.</li>
           <li>Âm Hán Việt: <A h="https://www.unicode.org/charts/unihan.html">Unihan</A> (giấy phép Unicode) và <A h="https://github.com/ph0ngp/hanviet-pinyin-wordlist">hanviet-pinyin-wordlist</A> (MIT), vài chữ tra thêm ở <A h="https://hvdic.thivien.net">Từ điển Hán Nôm Thi Viện</A>.</li>
-          <li>Giọng máy: <A h="http://open-jtalk.sourceforge.net">Open JTalk</A> với giọng Mei của <A h="http://www.mmdagent.jp">MMDAgent Project Team, Viện Công nghệ Nagoya</A>, CC BY 3.0. Cao thấp đã được chỉnh lại.</li>
+          <li>Giọng máy: <A h="https://voicevox.hiroshiba.jp">VOICEVOX:四国めたん</A>, vài kana là VOICEVOX:春日部つむぎ và VOICEVOX:青山龍星, đọc theo từ điển trọng âm. Phân tích câu: <A h="http://open-jtalk.sourceforge.net">Open JTalk</A>.</li>
           <li>Phông <A h="https://fonts.google.com/specimen/Be+Vietnam+Pro">Be Vietnam Pro</A>, OFL 1.1. Lịch ôn dùng <A h="https://github.com/open-spaced-repetition/ts-fsrs">ts-fsrs</A>, MIT. Giao diện dùng <A h="https://preactjs.com">Preact</A>, MIT.</li>
         </ul>
         <p>Phần dữ liệu lấy từ các nguồn CC BY-SA trong app cũng được chia sẻ lại theo CC BY-SA 4.0.</p>

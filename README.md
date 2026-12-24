@@ -38,7 +38,9 @@ Gói miễn phí của Workers AI có giới hạn mỗi ngày. Hết lượt th
 
 ## Dữ liệu
 
-Phần soạn tay nằm trong `data/src`. Muốn dựng lại, đặt các bộ dữ liệu mở vào thư mục `OPEN_DATA` rồi chạy `sh data/build.sh` (cần Python 3, ffmpeg, `pip install pyopenjtalk-plus pyworld numpy`).
+Phần soạn tay nằm trong `data/src`. Muốn dựng lại, đặt các bộ dữ liệu mở vào thư mục `OPEN_DATA` rồi chạy `sh data/build.sh` (cần Python 3, ffmpeg, `pip install pyopenjtalk-plus numpy`).
+
+Giọng máy do [VOICEVOX CORE](https://github.com/VOICEVOX/voicevox_core) 0.16.4 tạo ra. Cài tệp `.whl` ở trang phát hành của họ, rồi đặt `voicevox_onnxruntime`, `open_jtalk_dic_utf_8-1.11`, `0.vvm`, `15.vvm` (voicevox_vvm 0.16.1) vào thư mục `VOICEVOX_DIR`.
 
 Nghĩa tiếng Việt, câu mẫu, giải thích, truyện và hội thoại được soạn bằng AI, chưa có giáo viên hay người Nhật duyệt. Cách chấm phát âm chưa thử với giọng người Việt thật.
 

@@ -10,7 +10,8 @@ cpSync(S + "assets", D + "assets", { recursive: true, filter: (f) => !f.endsWith
 writeFileSync(D + "index.html", readFileSync(S + "index.html", "utf8").replace(/<link rel="(manifest|icon|apple-touch-icon)"[^>]*>\n?/g, ""));
 
 const course = JSON.parse(readFileSync(S + "data/course.json", "utf8"));
-const group = (p) => { const m = p.match(/^n(\d)-(\d+)-/); return m ? `n${m[1]}-${Math.ceil(m[2] / 20)}` : "chung"; };
+// mỗi lần bấm nghe phải tải trọn một gói, nên giữ gói nhỏ
+const group = (p) => { const m = p.match(/^n(\d)-(\d+)-/); return m ? `n${m[1]}-${Math.ceil(m[2] / 8)}` : p.startsWith("kana") ? "kana" : p.startsWith("st") ? `truyen-${Math.ceil(p.match(/\d+/)[0] / 10)}` : "hoithoai"; };
 const G = {};
 for (const p of course.packs) (G[group(p)] ??= []).push(p);
 const at = {}, names = [];

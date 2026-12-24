@@ -16,13 +16,12 @@ os.makedirs(OUT, exist_ok=True)
 def one(a):
     i, vid, kind, kana, acc, speed = a
     jt.SPEED = speed
-    f, lb, tk, M = jt.analyze(kana, acc)
-    x, sr, seg = jt.synth(lb, len(M))
+    info, tk, M = jt.analyze(kana, acc)
+    x, sr, seg = jt.synth(info, M)
     if len(M) != len(seg):
         return None
-    y, sr = jt.accentize(x, sr, seg, M)
     p = f"{OUT}/{i}.wav"
-    pcm = np.clip(y / max(1, abs(y).max()) * 28000, -32768, 32767).astype("<i2")
+    pcm = np.clip(x / max(1, abs(x).max()) * 28000, -32768, 32767).astype("<i2")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(sr), "-ac", "1", "-i", "-", "-ar", "24000", p], input=pcm.tobytes(), check=True)
     return dict(i=i, id=vid, kind=kind, kana=kana, acc=acc)
 

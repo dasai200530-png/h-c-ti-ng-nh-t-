@@ -69,31 +69,31 @@ def restore(tk, rep):
 
 
 OLD = {}
-VER = 4
+VER = 6
+# kana đọc rời: chữ -> [kiểu giọng, nguyên âm (giây), hệ số phụ âm]. Chọn bằng cách cho máy nhận dạng nghe thử.
+KANA = json.load(open(f"{SRC}/kana_voice.json", encoding="utf8"))["may"]
 
 
 def build(job):
     kind, text, acc, read = job
     say, rep = (text, []) if kind == "word" else respell(text)
-    key = hashlib.sha1(f"{VER}|{kind}|{text}|{acc}|{read}|{say}".encode()).hexdigest()[:12]
+    key = hashlib.sha1(f"{VER}|{kind}|{text}|{acc}|{read}|{say}|{KANA.get(text) if kind == 'kana' else None}".encode()).hexdigest()[:12]
     if key in OLD and os.path.exists(f"{WAV}/{key}.wav"):
         return OLD[key]
     ok = True
     if kind != "sent":
-        f, lb, tk, M = jt.analyze(say, acc)
+        info, tk, M = jt.analyze(say, acc)
         if jt.kata2hira("".join(t["r"] for t in tk)) != jt.kata2hira(read):
             say = read
-            f, lb, tk, M = jt.analyze(say, acc)
+            info, tk, M = jt.analyze(say, acc)
         ok = len(M) == len(jt.moras("".join(chr(ord(c) + 0x60) if "ぁ" <= c <= "ゖ" else c for c in read)))
     else:
-        f, lb, tk, M = jt.analyze(say)
+        info, tk, M = jt.analyze(say)
         tk = restore(tk, rep)
-    x, sr, seg = jt.synth(lb, len(M))
+    x, sr, seg = jt.synth_kana(info, M, *KANA.get(text, [jt.STYLE, 0.2, 1])) if kind == "kana" else jt.synth(info, M)
     full = len(M) == len(seg)
-    if full:
-        x, sr = jt.accentize(x, sr, seg, M)
-    # cắt lặng đầu cuối, chừa 60 ms
-    a = max(0, int((seg[0][0] - 0.06) * sr))
+    # cắt lặng đầu cuối, chừa 120 ms để loa kịp mở
+    a = max(0, int((seg[0][0] - 0.12) * sr))
     b = min(len(x), int((seg[-1][1] + 0.12) * sr))
     pcm = np.clip(x[a:b] / max(1, np.abs(x).max()) * 30000, -32768, 32767).astype("<i2")
     p = f"{WAV}/{key}.wav"

@@ -1,4 +1,5 @@
 """Ghép bài học. `plan` ghi packs.json cho bước nén; `final` ghi public/data/*.json."""
+import hashlib
 import re
 import sys
 from collections import Counter, defaultdict
@@ -162,11 +163,16 @@ def use_human(v):
     return None
 
 
+def href(f):
+    # đặt theo tên bản ghi, không theo số thứ tự từ: bước nén giữ lại tệp cũ nên đổi số là phát nhầm tiếng từ khác
+    return "h" + hashlib.sha1(f.encode()).hexdigest()[:12]
+
+
 def word_audio(v):
     it = WORD[(v["w"], v["k"], v["a"])]
     h = use_human(v)
     if h:
-        return "h" + v["id"], h["f"], h["seg"], it
+        return href(h["f"]), h["f"], h["seg"], it
     return it["key"], None, it["seg"], it
 
 
@@ -219,8 +225,11 @@ def add(pack, ref, hf=None):
         packs[pack].append(dict(ref=ref, human=hf) if hf else dict(ref=ref))
 
 
-for k, i in KANA.items():
-    add("kana", i["key"])
+# kana trùng âm với một từ một nhịp thì dùng luôn ghi âm người thật của từ đó
+KH = json.load(open(f"{SRC}/kana_voice.json", encoding="utf8"))["nguoi"]
+kref = lambda k: href(KH[k]) if k in KH else KANA[k]["key"]
+for k in KANA:
+    add("kana", kref(k), KH.get(k))
 PAIRS = []
 for l in open(f"{SRC}/pairs.txt", encoding="utf8"):
     if l[0] == "#":
@@ -325,7 +334,7 @@ for l in open(f"{SRC}/kana.txt", encoding="utf8"):
     else:
         c, r, m = l.split("|")
         cur["c"].append(dict(c=c, r=r, m=m, st=stroke_paths(c)))
-kaud = {k: idx[i["key"]] for k, i in KANA.items()}
+kaud = {k: idx[kref(k)] for k in KANA}
 wa = lambda i: dict(id="p:" + i["text"], w=i["text"], k=i["read"], ac=i["acc"], m=i["m"], h="".join(map(str, i["hl"])), g=segs(i["seg"]), a=idx[i["key"]])
 json.dump(dict(rows=rows, au=kaud, pairs=[dict(a=dict(wa(a), vi=va), b=dict(wa(b), vi=vb), n=n) for a, b, va, vb, n in PAIRS], pitch=[dict(wa(i), vi=m) for i, m in PITCH]), open(f"{OUTD}/kana.json", "w"), ensure_ascii=False, separators=(",", ":"))
 json.dump([dict(id=s["id"], lv=s["lv"], t=s["t"], vi=s["vi"], q=s["q"], o=s["o"], s=[dict(sent(x["j"]), vi=x["vi"]) for x in s["s"]]) for s in stories], open(f"{OUTD}/stories.json", "w"), ensure_ascii=False, separators=(",", ":"))
